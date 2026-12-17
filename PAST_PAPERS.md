@@ -2,7 +2,7 @@
 
 Open **Practice → Past papers by year**, the matching link in **Question bank** or **Examinations**, or `#/past-papers` directly. Desktop also has a Past papers navigation item.
 
-Choose JU, GST or NU, then the examination calendar year. The current ten-year window is **2017–2026**; academic sessions are shown separately. This is a growing catalogue, **not a complete ten-year question archive**.
+Choose NU or GST, then the examination calendar year. The catalogue spans **2017–2026** and shows academic sessions separately. The table lists the selections currently available.
 
 Opening the module or changing university selects the newest year with saved questions or an available local selection, so an empty current-year slot does not hide the existing material. You can still select every year manually.
 
@@ -10,11 +10,10 @@ Opening the module or changing university selects the newest year with saved que
 
 | Target | Claimed examination year | Academic session | Unit / set | Bundled questions |
 | --- | --- | --- | --- | --- |
-| JU | 2024 | 2023–24 | C / L | 3 selected excerpts |
 | GST | 2023 | 2022–23 | B | 9 selected excerpts |
 | NU | 2025 | 2024–25 | Humanities | 3 selected excerpts |
 
-These are the existing Satt personal-study selections, **not 15 additional questions**. Publisher paper/year/key claims have not been independently authenticated against original papers. Each question has its source link, source answer key and a separately written editorial explanation. Full source explanations are not copied. No full-paper reuse licence is claimed. Other supplementary packs do not become previous-year papers merely because they are useful preparation.
+These 12 excerpts come from the same Satt collection available in Question bank. Publisher paper, year and key claims remain unverified against original papers. Each question has its source link, source answer key and a separately written editorial explanation. Full source explanations are not copied. No full-paper reuse licence is claimed. Other supplementary packs do not become previous-year papers merely because they are useful preparation.
 
 Use **Load this selection**, then **View saved questions and explanations**, **Practise this year** or **Custom test from this year**. Imports are append-only, skip duplicates, and preserve bookmarks, attempts, progress, settings and completed exams. A saved active test must be resumed/submitted before starting another. Custom tests use personal marking settings, not an inferred official pattern. Preview lists show at most 50 questions; practice uses the full saved selection.
 
@@ -29,7 +28,7 @@ Historical references: [GST application launch, March 2021](https://www.dhakatri
 
 ## Adding real papers
 
-Use the JSON schema in [QUESTION_BANK.md](QUESTION_BANK.md). A question can have multiple `previousYears` entries; each must include the exact `targetId` (`ju`, `gst` or `nu`), `unit`, `group: "Humanities"`, numerical examination `examYear`, and a real source. Existing question identities can be reused across occurrences without copying records. The module uses these explicit links, not a guessed year or a generic preparation target. Imported source claims remain claims until independently checked. A claim conflicting with a not-held interval is shown with a warning.
+Use the JSON schema in [QUESTION_BANK.md](QUESTION_BANK.md). A question can have multiple `previousYears` entries. Each must include the exact `targetId` (`nu` or `gst`), `unit`, `group: "Humanities"`, numerical examination `examYear` and a real source. Existing question identities can be reused across occurrences without copying records. The module uses these explicit links to find questions for the chosen year. A claim conflicting with a historical gap is shown with a warning.
 
 For curated local selections, maintain `tools/build_past_paper_catalog.py` and rebuild `data/past-papers.json`. It references existing question IDs and preserves the original question metadata. Add only source-checked material with appropriate reuse permission, keep calendar year/session/unit/set separate, and update the cache version when shipping files. Do not fill missing years with generated questions or course-exam samples. The earlier linked official NU BA sample concerns honours course examinations; it must not be presented as an admission paper.
 

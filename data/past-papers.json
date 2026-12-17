@@ -6,19 +6,14 @@
   "yearMeaning": "Examination calendar year, not academic session. Session is displayed separately where supplied by the source.",
   "targets": [
     {
-      "id": "ju",
-      "name": "Jahangirnagar University (JU)",
-      "scope": "Humanities preparation; keep C/B/other units distinct."
+      "id": "nu",
+      "name": "National University (NU)",
+      "scope": "Regular affiliated-college honours Humanities admission."
     },
     {
       "id": "gst",
       "name": "GST Integrated Admission",
-      "scope": "Humanities / B unit; earlier separate-university examinations are not GST papers."
-    },
-    {
-      "id": "nu",
-      "name": "National University (NU)",
-      "scope": "Regular affiliated-college honours Humanities admission; not honours course examinations or separate on-campus programmes."
+      "scope": "Humanities / B unit in the combined admission test."
     }
   ],
   "gaps": [
@@ -41,37 +36,32 @@
   ],
   "sources": [
     {
-      "targetId": "ju",
-      "name": "JU Humanities — selected excerpts source listing",
-      "url": "https://sattacademy.com/জাহাঙ্গীরনগর-বিশ্ববিদ্যালয়-c-ইউনিট-মানবিক-শিক্ষাবর্ষ-২০২৩-২৪-সেট-l/all/mcq-questions"
+      "targetId": "nu",
+      "name": "NU Humanities — selected excerpts source listing",
+      "url": "https://sattacademy.com/জাতীয়-বিশ্ববিদ্যালয়-মানবিক-ইউনিট-শিক্ষাবর্ষ-২০২৪-২০২৫-31-05-2025/mcq"
     },
     {
       "targetId": "gst",
       "name": "GST Humanities — selected excerpts source listing",
       "url": "https://sattacademy.com/b-unit-মানবিক-২০২২-২০২৩-20-05-2023/mcq"
-    },
-    {
-      "targetId": "nu",
-      "name": "NU Humanities — selected excerpts source listing",
-      "url": "https://sattacademy.com/জাতীয়-বিশ্ববিদ্যালয়-মানবিক-ইউনিট-শিক্ষাবর্ষ-২০২৪-২০২৫-31-05-2025/mcq"
     }
   ],
   "papers": [
     {
-      "id": "ju-2024-selected",
-      "targetId": "ju",
-      "examYear": 2024,
-      "session": "2023–24",
-      "unit": "C",
-      "set": "L",
-      "title": "JU Humanities — selected excerpts",
+      "id": "nu-2025-selected",
+      "targetId": "nu",
+      "examYear": 2025,
+      "session": "2024–25",
+      "unit": "Humanities",
+      "set": "",
+      "title": "NU Humanities — selected excerpts",
       "questionIds": [
-        "fa090badd6086cca88f38d12a0a378e589f7f2b843f2871c19f0ab08a2da922f",
-        "761b5eee008cd051fbb59bfc615f8dae746507f263c94002ed06aa35b678934d",
-        "31ca9f35f4d8d93f89beb7ee3e068d2915297dd05fdc9a432167a2da579a11a1"
+        "d7b9f93063940f39781e3773e0a5d461d96f23f69cf9adc1d6b5517c7ff6b46f",
+        "6d8142d95fdb812306959054ccf04b612990289f42ee746134111b9be66111ca",
+        "f049432ddb7ace38cf3a3a5f78fd41a2546913a4cc2a8157aefcffc4af3522f4"
       ],
       "bundle": "data/satt-humanities.json",
-      "sourceURL": "https://sattacademy.com/জাহাঙ্গীরনগর-বিশ্ববিদ্যালয়-c-ইউনিট-মানবিক-শিক্ষাবর্ষ-২০২৩-২৪-সেট-l/all/mcq-questions",
+      "sourceURL": "https://sattacademy.com/জাতীয়-বিশ্ববিদ্যালয়-মানবিক-ইউনিট-শিক্ষাবর্ষ-২০২৪-২০২৫-31-05-2025/mcq",
       "sourceName": "Satt Academy",
       "verification": "publisher-claim",
       "coverage": "selected-excerpts",
@@ -99,27 +89,6 @@
       ],
       "bundle": "data/satt-humanities.json",
       "sourceURL": "https://sattacademy.com/b-unit-মানবিক-২০২২-২০২৩-20-05-2023/mcq",
-      "sourceName": "Satt Academy",
-      "verification": "publisher-claim",
-      "coverage": "selected-excerpts",
-      "answerStatus": "Source keys + editorial explanations",
-      "note": "Only the listed excerpts are bundled. The original full paper, examination year/session, set and answer key have NOT been independently authenticated."
-    },
-    {
-      "id": "nu-2025-selected",
-      "targetId": "nu",
-      "examYear": 2025,
-      "session": "2024–25",
-      "unit": "Humanities",
-      "set": "",
-      "title": "NU Humanities — selected excerpts",
-      "questionIds": [
-        "d7b9f93063940f39781e3773e0a5d461d96f23f69cf9adc1d6b5517c7ff6b46f",
-        "6d8142d95fdb812306959054ccf04b612990289f42ee746134111b9be66111ca",
-        "f049432ddb7ace38cf3a3a5f78fd41a2546913a4cc2a8157aefcffc4af3522f4"
-      ],
-      "bundle": "data/satt-humanities.json",
-      "sourceURL": "https://sattacademy.com/জাতীয়-বিশ্ববিদ্যালয়-মানবিক-ইউনিট-শিক্ষাবর্ষ-২০২৪-২০২৫-31-05-2025/mcq",
       "sourceName": "Satt Academy",
       "verification": "publisher-claim",
       "coverage": "selected-excerpts",

@@ -4,19 +4,19 @@ A personal, frontend-only offline study app for one Bangladeshi university admis
 
 ## Start studying
 
-**New: [Humanities past papers by university/year](PAST_PAPERS.md).** Open **Practice → Past papers by year**, or the matching link in Question bank / Examinations. Browse JU, GST and NU across 2017–2026, load a selected year's questions, read explanations, practise randomly or create a custom test. Current bundled coverage is **JU 2024: 3, GST 2023: 9, NU 2025: 3 selected excerpts**, reused from the existing 15-question Satt pack. This is not a complete ten-year archive; missing papers, historical no-exam years and unverified publisher claims are labelled explicitly. No new question count is claimed.
+**NU and GST Humanities** are the default admission targets. Open **Question bank** and load **এইচএসসি আইসিটি · বাংলা অনুশীলন** (108 questions) or **সাধারণ জ্ঞান · বাংলাদেশ** (78 questions). Both collections include original Bangla practice questions with explanations and linked references. [Question sources](QUESTION_SOURCES.md)
 
-For the small, target-associated Bangladeshi selection, open **Question bank → Load selected Satt Humanities (15 questions)**. It adds **JU 3 / GST 9 / NU 3** short public-page excerpts with source keys, Bangla editorial explanations and links. Original-paper/year claims remain unverified; these are not new authenticated past papers. This is a limited personal-study selection, not a full Satt bank or open redistribution licence. A further source option with a suspected book-title typo was excluded during final review. Existing records and study progress are preserved. The JSON can also be selected manually from `data/satt-humanities.json` using the existing file picker if a cached screen lacks the button.
+**Past papers by year** shows NU and GST Humanities across 2017–2026. It includes three NU 2025 excerpts and nine GST 2023 excerpts with publisher verification labels. Load a selection to read the explanations, practise or create a custom test. [Coverage and year labels](PAST_PAPERS.md)
 
 1. Serve this folder over HTTP locally or HTTPS on an ordinary static host.
 2. Open the app and wait for **Ready for offline study**. This confirms that the application files, fonts, icons, and testing bank have been cached.
 3. Open **Practice → Question bank** (also available from Home and Profile).
-4. Load the subject packs you want. New published-question packs include **Bangla (1,301)**, **Bangladesh affairs (785)**, **science (3,000)**, **mental arithmetic (1,500)**, **sociology (166)**, **ICT (45)**, **international history (51)** and **comparative government (32)**. BLUCK Bangla/BD packs have **source keys only, without detailed source rationales**. Other packs supply original support/worked solutions or mechanically selected textbook context. Earlier English vocabulary, GK/geography, Bangla reading and third-party packs remain available. These are shared JU/GST/NU Humanities preparation, not independently authenticated university past papers. See [exact coverage and limitations](SUBJECT_COVERAGE.md). The separate **16-question testing sample** is for learning the controls. Nothing is loaded automatically; repeat imports skip duplicates.
-5. Open **Practice**, choose your target/subject and optionally **Question collection** under the additional filters, keep Random order, then **Start practice**. For the reading supplement, answer using the supplied passage; its facts are not independently verified current affairs.
+4. Load the collections you want. The bank shows the number of questions available and saved for each collection. The separate 16-question testing sample is under **Add your own questions**. Repeat imports skip duplicates. [Subject coverage](SUBJECT_COVERAGE.md)
+5. Browse a saved collection and choose **Practise collection** or **Create a test**. You can also select the collection directly in Practice or Examinations.
 
 A fresh dashboard shows zero attempts, zero completed tests, and an empty accuracy value. There are no fictional progress statistics. Samples are labeled original testing examples, not historical university questions. If you answer sample questions, those actual attempts count in your saved progress.
 
-After an app update downloads, close all app tabs/windows and reopen online, then wait for **Ready for offline study** before loading the new packs. The **Update ready** status now remains visible until the waiting update is applied. Loading all packs gives **12,743 study questions**, or **12,759 including testing samples**, including the new 15-question Satt selection. Choose your university target and **Question collection** in Practice or Examinations to use the new packs immediately; leave the content type at Preparation + common questions rather than Previous-year-only. No official units or marking rules are inferred. Full backup/restore and question exports retain source labels and applicable license notices. Large bank exports offer separate **Download part N / M** buttons; download/import every part. See [question sources](QUESTION_SOURCES.md) and [reuse notices](THIRD_PARTY_NOTICES.md). A separately hosted website needs a fresh deployment of these project files; local edits do not update that host automatically. Never clear site data to apply an app update.
+After an app update downloads, close all app tabs and windows, then reopen online. Wait for **Ready for offline study** before loading new collections. The app bundles **12,809 study questions plus 16 testing samples**. Previously saved JU-only and retired world geography and U.S. history/government questions stay in exports and full backups. Saved test results, bookmarks and progress stay in the local database. If a large export produces several parts, download and import each part. A hosted copy needs a new deployment of the static package. [Reuse notices](THIRD_PARTY_NOTICES.md)
 
 ## Run locally
 
@@ -44,38 +44,20 @@ Use a consistent hostname and port: localhost, 127.0.0.1, a different port, and 
 
 ## Deploy to free HTTPS hosting
 
-### GitHub Pages (recommended for this project)
+### GitHub Pages
 
-The application already is plain static **HTML + CSS + JavaScript + local JSON**. No conversion, npm install, build framework, backend, API key or database server is required. Question collections, their answers/explanations and source labels stay bundled. The collection selector is visible in Question bank, Practice and Examinations. Importing a pack saves it in that browser's IndexedDB; deployment does not automatically import every pack.
+This folder is the complete static site. Keep `index.html`, `manifest.json`, `service-worker.js` and `.nojekyll` at the repository root alongside `assets`, `css`, `data` and `js`.
 
-**Simplest upload — ready-to-host files:**
+1. Review and commit the changed files in this repository. Push the commit to the branch that publishes your existing Pages site.
+2. For a first deployment, open **Settings → Pages** in GitHub, select **Deploy from a branch**, and select your branch and **/(root)**. [GitHub Pages publishing sources](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site)
+3. When deployment finishes, open your Pages address online. Once the update downloads, close all app tabs and installed windows, then reopen and wait for **Ready for offline study**.
+4. Open **Question bank** and load the collections you want. When updating, keep the same Pages address and browser profile to keep your existing study data.
 
-1. Generate the deployment folder with `python tools/package_static.py` (or `py tools/package_static.py` on Windows). This also creates `admission-companion-static.zip`. On this workstation use the bundled Python path shown under Run locally if necessary. Python only copies files; it is not needed by the hosted app.
-2. Unzip `admission-companion-static.zip`. Create a GitHub repository, for example `admission-companion`. For GitHub Free Pages, use a public repository. Upload the **contents** of the extracted directory to the repository root, keeping `assets`, `css`, `js` and `data` intact. `index.html`, `manifest.json` and `service-worker.js` must be at the root, not inside another `site` folder. Keep `.nojekyll` too.
-3. In the repository open **Settings → Pages → Build and deployment → Source: Deploy from a branch → Branch: main / (root) → Save**. Select your actual default branch if it has a different name.
-4. Wait for deployment to finish. Open the Pages address shown there, normally `https://YOUR-USERNAME.github.io/admission-companion/`. Use the trailing slash. Hash routes such as `#/past-papers` work without server rewrites.
-5. Wait for **Ready for offline study**. Open Question bank and load the collections you want, or restore your previous full backup as explained below. Select the collection in Practice or Examinations.
+If you are moving from local testing to GitHub Pages, use **Settings → Download full backup** at the old address. At the new address use **Settings → Restore a full backup → Validate backup**. Restore replaces the current data at the new address, so back up any study there first.
 
-**Automatic deployment — full development repository:**
+### Netlify
 
-Commit the project including `.github/workflows/pages.yml` and `tools/package_static.py`. In **Settings → Pages**, select **GitHub Actions** as the source. Push to `main` or `master`, or run **Actions → Deploy Admission Companion → Run workflow**. The workflow copies the app into `site/`, uploads that static artifact and deploys it; the phone only receives HTML/CSS/JS/JSON and assets. It does not publish research archives, tests or temporary files in the Pages artifact. If your branch has another name, change the workflow's branch list. Use this method instead of branch-based publishing for the development repository.
-
-For updates, regenerate and replace the static files in the **same repository**, or push a source change with the workflow. Bump the `CACHE` version in `service-worker.js` whenever shipped app files change. After deployment, open online, wait for the update to download, close **all** app tabs/windows, reopen and wait for **Ready for offline study**. Do not clear site data. Question IDs, collection labels and existing student records are preserved by the import/update logic.
-
-**Move existing study progress:** localhost and GitHub Pages are different origins. Before moving, use **Settings → Download full backup** on the old address. Open the new HTTPS address → **Settings → Restore a full backup → Validate backup**, review the counts and choose **Replace data and restore**. This transfers collections, questions, bookmarks, attempts, progress, completed exams and settings. Restore replaces data on the destination; back up that destination first if you have already studied there. A question-only export does not transfer progress. Browser data and backups are not included in the deployment package.
-
-Deployment references: [GitHub Pages publishing sources](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site), [custom Actions workflows](https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages).
-
-### Other static hosts
-
-One simple option is Netlify's Free plan (subject to its usage limits). No build command or backend is needed.
-
-1. Sign in at [Netlify Drop](https://app.netlify.com/drop).
-2. Generate `site/` with `python tools/package_static.py`, then drag that **site folder** into the upload area. `index.html`, `manifest.json`, and `service-worker.js` must be at the uploaded folder's top level, alongside `js`, `css`, `assets`, and `data`. The generated folder contains the complete offline app and bundled collections.
-3. Open the assigned **HTTPS** site address and check that it says **Ready for offline study**. Keep this production address for your brother.
-4. For later updates, regenerate `site/`, open the **same project's Deploys page** and upload the updated folder there. Keep the same hostname; creating a different site gives it separate student storage. No redirects or SPA rewrite rules are needed for hash routes.
-
-See [Netlify's manual deployment instructions](https://docs.netlify.com/manage/projects/add-new-project/) and [Free plan limits](https://www.netlify.com/pricing/). Hosting serves public application files; imported bank/progress data stays on the phone.
+Upload these static site files with [Netlify Drop](https://app.netlify.com/drop). Keep the app files at the top level and omit Git metadata. For updates, upload to the same site so returning students use the same browser storage. [Netlify manual deployment](https://docs.netlify.com/manage/projects/add-new-project/)
 
 ## Install on Android using Chrome
 
@@ -156,7 +138,7 @@ Question Bank supports subject/difficulty and chapter/topic/university/unit/year
 
 ## Admission targets
 
-JU, GST, NU and expandable Other universities are separate preparation categories with Humanities primary. Bank, Practice and Examinations expose target/group/unit selectors. Questions can link to several targets or be explicitly common without duplicating records. Sourced previous-year occurrences are separate from preparation links. Existing IDs and student records are preserved.
+NU and GST are the default Humanities preparation targets. Bank, Practice and Examinations expose target/group/unit selectors and support additional configured universities. Questions can serve multiple targets through links or common preparation. Sourced previous-year records use separate fields. Existing question IDs and student records are preserved.
 
 See [ADMISSION_TARGETS.md](ADMISSION_TARGETS.md) for link/import fields, local configuration of units/groups and independent subject distributions/marking, and model-test generation. No official exam patterns are prefilled. See [QUESTION_SOURCES.md](QUESTION_SOURCES.md) for researched official portals and third-party question sources, including what could not be authenticated.
 
@@ -166,7 +148,7 @@ See [ADMISSION_TARGETS.md](ADMISSION_TARGETS.md) for link/import fields, local c
 
 **Mistake Book:** Automatically includes any question whose latest saved attempt was incorrect, including submitted model-test attempts. A correct retry removes it from the active mistake book while preserving the full history. Review it from Practice, Home, or Profile. Bookmarks have a separate practice view.
 
-**Model tests:** Select subject, question count (up to the available bank), 1–180 minutes, and a wrong-answer penalty (0, 0.25, 0.5, or 1). Questions are chosen randomly without repetition. Navigate by question number or Previous/Next; change or clear answers. Submission asks you to confirm the unanswered count. Custom tests default to 1 mark per correct answer and allow a positive personal mark value; configured patterns can set section-specific marks and penalties. Wrong answers lose the saved penalty; unanswered questions earn 0. Negative total scores are allowed. Detailed review shows all correct options, your answers, and explanations.
+**Model tests.** Choose your questions, time limit and marking in **Examinations → Start model test**. The test opens on a dedicated screen with a countdown, large answer choices, Previous and Next controls and a question navigator. Tap **Questions** to open the navigator on a phone. Answers and the current question are saved as you go. If you exit, **Resume test** in Examinations returns you to the saved question. The countdown uses the original deadline. Check your unanswered count before you submit, then view your score, answers and explanations on the results page. Each test keeps its original questions and marking rules.
 
 One active test is saved with question snapshots, answers, and an absolute deadline. Reloading or navigating away does not reset or pause the timer. If time expires while the app is closed, reopening Exams submits it automatically. A unique result ID prevents duplicate results/history on repeated submissions. Use one app tab for an active test; simultaneous editing across tabs is not supported.
 
@@ -242,4 +224,4 @@ Automated desktop checks pass for the documented flows; the physical Android che
 
 ## Larger reading supplement
 
-The bundled collections now offer **12,743 non-sample study records**, including the **6,880 published-question additions** described in [SUBJECT_COVERAGE.md](SUBJECT_COVERAGE.md), the earlier 5,848 study records and 15 selected Satt Humanities excerpts. This is preparation material, not an authenticated JU/GST/NU past-paper archive. Original source answer keys are retained where supplied; BLUCK provides no detailed rationales, so those records explicitly say source-key-only. Source references, copyright/license attribution and verification limits accompany each record. Collections are separately filterable in Bank, Practice and Examinations. The packs total roughly 34 MiB before audits and other app assets; allow the larger initial download to finish. Physical Android performance remains to be checked.
+The bundled collections include published MCQs, worked solutions, reading practice, source keys and selected admission excerpts. See [Subject coverage](SUBJECT_COVERAGE.md) for counts and provenance. Wait for the initial offline download before trying the app without an Internet connection.

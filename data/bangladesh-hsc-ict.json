@@ -1,0 +1,3502 @@
+{
+  "questions": [
+    {
+      "subject": "ICT",
+      "chapter": "তথ্য ও যোগাযোগ প্রযুক্তি: বিশ্ব ও বাংলাদেশ প্রেক্ষিত",
+      "topic": "ক্লাউড কম্পিউটিং",
+      "collection": "HSC ICT — বাংলা অনুশীলন",
+      "question": "কলেজের শিক্ষার্থীরা ইন্টারনেটের মাধ্যমে একই অনলাইন ড্রাইভে নথি রাখে। এই ব্যবস্থার প্রধান প্রযুক্তি কোনটি?",
+      "options": [
+        "লোকাল হার্ডডিস্ক",
+        "অফলাইন ক্যাশ",
+        "অপটিক্যাল ডিস্ক",
+        "ক্লাউড স্টোরেজ"
+      ],
+      "correctAnswer": 3,
+      "explanation": "ক্লাউড স্টোরেজে নথি সেবা প্রদানকারীর সার্ভারে থাকে এবং নেটওয়ার্কের মাধ্যমে অনুমতিপ্রাপ্ত ব্যবহারকারীরা তা ব্যবহার করেন।",
+      "source": "Admission Companion — নতুন অনুশীলনী। বিষয়বস্তুর তথ্যসূত্র: NIST SP 800-145 https://csrc.nist.gov/pubs/sp/800/145/final",
+      "language": "bn",
+      "difficulty": "easy",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "examYear": null
+    },
+    {
+      "subject": "ICT",
+      "chapter": "তথ্য ও যোগাযোগ প্রযুক্তি: বিশ্ব ও বাংলাদেশ প্রেক্ষিত",
+      "topic": "ক্লাউড সেবা",
+      "collection": "HSC ICT — বাংলা অনুশীলন",
+      "question": "ব্রাউজার থেকে কোনো প্রস্তুত অনলাইন ওয়ার্ড প্রসেসর ব্যবহার করা কোন ধরনের ক্লাউড সেবার উদাহরণ?",
+      "options": [
+        "PaaS",
+        "IaaS",
+        "LAN",
+        "SaaS"
+      ],
+      "correctAnswer": 3,
+      "explanation": "SaaS-এ ব্যবহারকারী সেবা প্রদানকারীর অ্যাপ্লিকেশন ব্যবহার করেন। অ্যাপের সার্ভার বা প্ল্যাটফর্ম পরিচালনার দায়িত্ব প্রদানকারীর।",
+      "source": "Admission Companion — নতুন অনুশীলনী। বিষয়বস্তুর তথ্যসূত্র: NIST SP 800-145 https://csrc.nist.gov/pubs/sp/800/145/final",
+      "language": "bn",
+      "difficulty": "medium",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "examYear": null
+    },
+    {
+      "subject": "ICT",
+      "chapter": "তথ্য ও যোগাযোগ প্রযুক্তি: বিশ্ব ও বাংলাদেশ প্রেক্ষিত",
+      "topic": "ভার্চুয়াল রিয়েলিটি",
+      "collection": "HSC ICT — বাংলা অনুশীলন",
+      "question": "হেডসেট পরে একটি সম্পূর্ণ কম্পিউটার নির্মিত বিজ্ঞানাগার ঘুরে দেখার অভিজ্ঞতা কোন প্রযুক্তির উদাহরণ?",
+      "options": [
+        "জিপিএস",
+        "ভার্চুয়াল রিয়েলিটি",
+        "অগমেন্টেড রিয়েলিটি",
+        "ক্লাউড স্টোরেজ"
+      ],
+      "correctAnswer": 1,
+      "explanation": "ভার্চুয়াল রিয়েলিটিতে ব্যবহারকারী কৃত্রিম পরিবেশে উপস্থিতির মতো অভিজ্ঞতা পান। বাস্তব দৃশ্যের ওপর ডিজিটাল বস্তু বসানো অগমেন্টেড রিয়েলিটির উদাহরণ।",
+      "source": "Admission Companion — নতুন অনুশীলনী। বিষয়বস্তুর তথ্যসূত্র: ITU technology review https://www.itu.int/dms_pub/itu-t/opb/fg/T-FG-AI4EE-2022-D%2CWG1.01-PDF-E.pdf",
+      "language": "bn",
+      "difficulty": "easy",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "examYear": null
+    },
+    {
+      "subject": "ICT",
+      "chapter": "তথ্য ও যোগাযোগ প্রযুক্তি: বিশ্ব ও বাংলাদেশ প্রেক্ষিত",
+      "topic": "বায়োমেট্রিক্স",
+      "collection": "HSC ICT — বাংলা অনুশীলন",
+      "question": "আঙুলের ছাপ মিলিয়ে কোনো শিক্ষার্থীর পরিচয় যাচাই করার পদ্ধতিকে কী বলে?",
+      "options": [
+        "ডেটা সংকোচন",
+        "বায়োমেট্রিক যাচাই",
+        "ডিজিটাল প্রকাশনা",
+        "বারকোড স্ক্যানিং"
+      ],
+      "correctAnswer": 1,
+      "explanation": "বায়োমেট্রিক পদ্ধতিতে আঙুলের ছাপের মতো ব্যক্তির শারীরিক বা আচরণগত বৈশিষ্ট্য ব্যবহার করে পরিচয় যাচাই করা হয়।",
+      "source": "Admission Companion — নতুন অনুশীলনী। বিষয়বস্তুর তথ্যসূত্র: NIST biometrics glossary https://csrc.nist.gov/glossary/term/biometrics",
+      "language": "bn",
+      "difficulty": "easy",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "examYear": null
+    },
+    {
+      "subject": "ICT",
+      "chapter": "তথ্য ও যোগাযোগ প্রযুক্তি: বিশ্ব ও বাংলাদেশ প্রেক্ষিত",
+      "topic": "প্রাকৃতিক ভাষা প্রক্রিয়াকরণ",
+      "collection": "HSC ICT — বাংলা অনুশীলন",
+      "question": "বাংলা বাক্য বিশ্লেষণ করে স্বয়ংক্রিয়ভাবে তার বিষয়বস্তু শনাক্ত করে যে প্রযুক্তি, সেটি কোন ক্ষেত্রের উদাহরণ?",
+      "options": [
+        "প্রাকৃতিক ভাষা প্রক্রিয়াকরণ",
+        "কম্পিউটার গ্রাফিক্স",
+        "ডেটাবেজ ইনডেক্সিং",
+        "অপটিক্যাল ফাইবার"
+      ],
+      "correctAnswer": 0,
+      "explanation": "প্রাকৃতিক ভাষা প্রক্রিয়াকরণ বা NLP মানুষের ভাষার লেখা বা কথার ধরন বিশ্লেষণ করে।",
+      "source": "Admission Companion — নতুন অনুশীলনী। বিষয়বস্তুর তথ্যসূত্র: ITU technology review https://www.itu.int/dms_pub/itu-t/opb/fg/T-FG-AI4EE-2022-D%2CWG1.01-PDF-E.pdf",
+      "language": "bn",
+      "difficulty": "medium",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "examYear": null
+    },
+    {
+      "subject": "ICT",
+      "chapter": "তথ্য ও যোগাযোগ প্রযুক্তি: বিশ্ব ও বাংলাদেশ প্রেক্ষিত",
+      "topic": "টেলিমেডিসিন",
+      "collection": "HSC ICT — বাংলা অনুশীলন",
+      "question": "দূরের রোগী ভিডিও সংযোগের মাধ্যমে চিকিৎসকের পরামর্শ নিলে সেটি কোন ICT সেবা?",
+      "options": [
+        "ই-ব্যাংকিং",
+        "ই-কমার্স",
+        "টেলিকনফারেন্সভিত্তিক পরীক্ষণ",
+        "টেলিমেডিসিন"
+      ],
+      "correctAnswer": 3,
+      "explanation": "টেলিমেডিসিনে দূর থেকে যোগাযোগ প্রযুক্তির মাধ্যমে চিকিৎসাসেবা বা ক্লিনিক্যাল পরামর্শ দেওয়া হয়।",
+      "source": "Admission Companion — নতুন অনুশীলনী। বিষয়বস্তুর তথ্যসূত্র: WHO telemedicine guide https://www.who.int/publications-detail-redirect/9789240059184",
+      "language": "bn",
+      "difficulty": "easy",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "examYear": null
+    },
+    {
+      "subject": "ICT",
+      "chapter": "তথ্য ও যোগাযোগ প্রযুক্তি: বিশ্ব ও বাংলাদেশ প্রেক্ষিত",
+      "topic": "ই-সেবা",
+      "collection": "HSC ICT — বাংলা অনুশীলন",
+      "question": "শিক্ষার্থী নিজ জেলার সরকারি কার্যালয়ের ওয়েবসাইট থেকে সেবার নির্দেশনা খুঁজে পেল। এটি ICT-এর কোন ব্যবহারের উদাহরণ?",
+      "options": [
+        "কম্পিউটার গেম",
+        "ডিজিটাল জনসেবা",
+        "ফাইল কম্প্রেশন",
+        "ই-মেইল ফিল্টারিং"
+      ],
+      "correctAnswer": 1,
+      "explanation": "জাতীয় তথ্য বাতায়ন সরকারি কার্যালয় ও সেবার তথ্য অনলাইনে খুঁজে পেতে সাহায্য করে।",
+      "source": "Admission Companion — নতুন অনুশীলনী। বিষয়বস্তুর তথ্যসূত্র: বাংলাদেশ জাতীয় তথ্য বাতায়ন https://bangladesh.gov.bd/",
+      "language": "bn",
+      "difficulty": "easy",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "examYear": null
+    },
+    {
+      "subject": "ICT",
+      "chapter": "তথ্য ও যোগাযোগ প্রযুক্তি: বিশ্ব ও বাংলাদেশ প্রেক্ষিত",
+      "topic": "ইন্টারনেট অব থিংস",
+      "collection": "HSC ICT — বাংলা অনুশীলন",
+      "question": "খেতের মাটির আর্দ্রতা মাপার যন্ত্রটি নেটওয়ার্কে যুক্ত হয়ে নিয়মিত ফল পাঠায়। এটি কোন ধারণার সঙ্গে মেলে?",
+      "options": [
+        "শুধু ওয়ার্ড প্রসেসিং",
+        "স্থির ওয়েব পেজ",
+        "ভার্চুয়াল রিয়েলিটি",
+        "ইন্টারনেট অব থিংস"
+      ],
+      "correctAnswer": 3,
+      "explanation": "নেটওয়ার্কে যুক্ত সেন্সর বাস্তব পরিবেশের তথ্য সংগ্রহ ও আদান-প্রদান করে। এ ধরনের সংযুক্ত যন্ত্র IoT ব্যবস্থার অংশ।",
+      "source": "Admission Companion — নতুন অনুশীলনী। বিষয়বস্তুর তথ্যসূত্র: ITU technology review https://www.itu.int/dms_pub/itu-t/opb/fg/T-FG-AI4EE-2022-D%2CWG1.01-PDF-E.pdf",
+      "language": "bn",
+      "difficulty": "medium",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "examYear": null
+    },
+    {
+      "subject": "ICT",
+      "chapter": "তথ্য ও যোগাযোগ প্রযুক্তি: বিশ্ব ও বাংলাদেশ প্রেক্ষিত",
+      "topic": "দ্বি-ধাপ যাচাই",
+      "collection": "HSC ICT — বাংলা অনুশীলন",
+      "question": "কোন জোড়াটি দুই ভিন্ন ধরনের পরিচয় যাচাই উপাদান ব্যবহার করে?",
+      "options": [
+        "দুটি পাসওয়ার্ড",
+        "পাসওয়ার্ড ও PIN",
+        "দুটি PIN",
+        "পাসওয়ার্ড ও হার্ডওয়্যার নিরাপত্তা চাবি"
+      ],
+      "correctAnswer": 3,
+      "explanation": "পাসওয়ার্ড জানা তথ্য, আর নিরাপত্তা চাবি ব্যবহারকারীর কাছে থাকা বস্তু। দুটি জানা তথ্য ব্যবহার করলে যাচাইয়ের উপাদানের ধরন বদলায় না।",
+      "source": "Admission Companion — নতুন অনুশীলনী। বিষয়বস্তুর তথ্যসূত্র: NIST SP 800-63B https://pages.nist.gov/800-63-4/sp800-63b.html",
+      "language": "bn",
+      "difficulty": "medium",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "examYear": null
+    },
+    {
+      "subject": "ICT",
+      "chapter": "তথ্য ও যোগাযোগ প্রযুক্তি: বিশ্ব ও বাংলাদেশ প্রেক্ষিত",
+      "topic": "ইউনিকোড",
+      "collection": "HSC ICT — বাংলা অনুশীলন",
+      "question": "বিভিন্ন যন্ত্র ও সফটওয়্যারে বাংলা বর্ণের জন্য অভিন্ন কোড নির্ধারণের মান কোনটি?",
+      "options": [
+        "HTML",
+        "ASCII",
+        "Unicode",
+        "USB"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Unicode বিভিন্ন ভাষার অক্ষরকে কোড পয়েন্ট দেয়। মৌলিক ASCII-তে বাংলা বর্ণের কোড নেই।",
+      "source": "Admission Companion — নতুন অনুশীলনী। বিষয়বস্তুর তথ্যসূত্র: The Unicode Standard https://www.unicode.org/standard/standard.html",
+      "language": "bn",
+      "difficulty": "easy",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "examYear": null
+    },
+    {
+      "subject": "ICT",
+      "chapter": "তথ্য ও যোগাযোগ প্রযুক্তি: বিশ্ব ও বাংলাদেশ প্রেক্ষিত",
+      "topic": "চরিত্র এনকোডিং",
+      "collection": "HSC ICT — বাংলা অনুশীলন",
+      "question": "বাংলা লেখা থাকা ওয়েব পেজকে Unicode-ভিত্তিক কোন এনকোডিংয়ে সংরক্ষণ করা যায়?",
+      "options": [
+        "UTF-8",
+        "শুধু ISO-8859-1",
+        "ASCII-only",
+        "BCD"
+      ],
+      "correctAnswer": 0,
+      "explanation": "UTF-8 Unicode কোড পয়েন্টকে বাইটে প্রকাশ করে এবং বাংলা বর্ণ সংরক্ষণ করতে পারে।",
+      "source": "Admission Companion — নতুন অনুশীলনী। বিষয়বস্তুর তথ্যসূত্র: The Unicode Standard https://www.unicode.org/standard/standard.html",
+      "language": "bn",
+      "difficulty": "medium",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "examYear": null
+    },
+    {
+      "subject": "ICT",
+      "chapter": "তথ্য ও যোগাযোগ প্রযুক্তি: বিশ্ব ও বাংলাদেশ প্রেক্ষিত",
+      "topic": "ভিডিও যোগাযোগ",
+      "collection": "HSC ICT — বাংলা অনুশীলন",
+      "question": "দুই কলেজের শিক্ষার্থীরা সরাসরি ভিডিও আলোচনায় অংশ নিচ্ছে। শুধু আগে রেকর্ড করা ভিডিও দেখার তুলনায় কোন বৈশিষ্ট্যটি এখানে যোগ হয়েছে?",
+      "options": [
+        "শুধু একমুখী সম্প্রচার",
+        "ডেটা স্থায়ীভাবে মুছে ফেলা",
+        "তাৎক্ষণিক দ্বিমুখী যোগাযোগ",
+        "কেবল ছবি সম্পাদনা"
+      ],
+      "correctAnswer": 2,
+      "explanation": "ভিডিও আলোচনায় দুই প্রান্তই একই সেশনে কথা ও ছবি পাঠাতে এবং গ্রহণ করতে পারে।",
+      "source": "Admission Companion — নতুন অনুশীলনী। বিষয়বস্তুর তথ্যসূত্র: ITU technology review https://www.itu.int/dms_pub/itu-t/opb/fg/T-FG-AI4EE-2022-D%2CWG1.01-PDF-E.pdf",
+      "language": "bn",
+      "difficulty": "medium",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "examYear": null
+    },
+    {
+      "subject": "ICT",
+      "chapter": "কমিউনিকেশন সিস্টেমস ও নেটওয়ার্কিং",
+      "topic": "নেটওয়ার্কের ধরন",
+      "collection": "HSC ICT — বাংলা অনুশীলন",
+      "question": "একটি কলেজের একই ভবনের কম্পিউটার ল্যাব ও গ্রন্থাগারকে যুক্ত করা নেটওয়ার্ক সাধারণত কী?",
+      "options": [
+        "MAN",
+        "স্যাটেলাইট নেটওয়ার্ক",
+        "WAN",
+        "LAN"
+      ],
+      "correctAnswer": 3,
+      "explanation": "LAN একটি সীমিত এলাকায় যন্ত্রগুলোর মধ্যে যোগাযোগের ব্যবস্থা করে।",
+      "source": "Admission Companion — নতুন অনুশীলনী। বিষয়বস্তুর তথ্যসূত্র: IBM Computer networking https://www.ibm.com/think/topics/networking",
+      "language": "bn",
+      "difficulty": "easy",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "examYear": null
+    },
+    {
+      "subject": "ICT",
+      "chapter": "কমিউনিকেশন সিস্টেমস ও নেটওয়ার্কিং",
+      "topic": "নেটওয়ার্কের ধরন",
+      "collection": "HSC ICT — বাংলা অনুশীলন",
+      "question": "চট্টগ্রাম ও রাজশাহীর দুই কার্যালয়ের স্থানীয় নেটওয়ার্ক দূরপাল্লায় যুক্ত করতে কোন শ্রেণির নেটওয়ার্ক দরকার?",
+      "options": [
+        "এক কক্ষের LAN",
+        "PAN",
+        "শুধু USB সংযোগ",
+        "WAN"
+      ],
+      "correctAnswer": 3,
+      "explanation": "WAN বড় ভৌগোলিক এলাকায় একাধিক স্থানীয় নেটওয়ার্ক বা ব্যবহারকারীকে যুক্ত করতে পারে।",
+      "source": "Admission Companion — নতুন অনুশীলনী। বিষয়বস্তুর তথ্যসূত্র: IBM Computer networking https://www.ibm.com/think/topics/networking",
+      "language": "bn",
+      "difficulty": "easy",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "examYear": null
+    },
+    {
+      "subject": "ICT",
+      "chapter": "কমিউনিকেশন সিস্টেমস ও নেটওয়ার্কিং",
+      "topic": "যোগাযোগের দিক",
+      "collection": "HSC ICT — বাংলা অনুশীলন",
+      "question": "একটি সাধারণ FM রেডিও সম্প্রচারে শ্রোতার রিসিভার শুধু অনুষ্ঠান গ্রহণ করে। সম্প্রচারের এই দিকটি কোন ধরনের?",
+      "options": [
+        "Multiplex",
+        "Half-duplex",
+        "Full-duplex",
+        "Simplex"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Simplex-এ ডেটা একদিকে যায়। সাধারণ রেডিও শ্রোতার রিসিভার সম্প্রচারকেন্দ্রে উত্তর পাঠায় না।",
+      "source": "Admission Companion — নতুন অনুশীলনী। বিষয়বস্তুর তথ্যসূত্র: University of Virginia, communication modes https://www.cs.virginia.edu/~cr4bd/3130/S2026/readings/bus.html",
+      "language": "bn",
+      "difficulty": "easy",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "examYear": null
+    },
+    {
+      "subject": "ICT",
+      "chapter": "কমিউনিকেশন সিস্টেমস ও নেটওয়ার্কিং",
+      "topic": "যোগাযোগের দিক",
+      "collection": "HSC ICT — বাংলা অনুশীলন",
+      "question": "ওয়াকিটকিতে একজন কথা বলার সময় অন্যজনকে অপেক্ষা করতে হয়। এটি কোন যোগাযোগ পদ্ধতি?",
+      "options": [
+        "Simplex",
+        "Broadcast only",
+        "Half-duplex",
+        "Full-duplex"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Half-duplex-এ দুই দিকে যোগাযোগ সম্ভব, তবে একই মুহূর্তে দুই দিকে পাঠানো হয় না।",
+      "source": "Admission Companion — নতুন অনুশীলনী। বিষয়বস্তুর তথ্যসূত্র: University of Virginia, communication modes https://www.cs.virginia.edu/~cr4bd/3130/S2026/readings/bus.html",
+      "language": "bn",
+      "difficulty": "easy",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "examYear": null
+    },
+    {
+      "subject": "ICT",
+      "chapter": "কমিউনিকেশন সিস্টেমস ও নেটওয়ার্কিং",
+      "topic": "যোগাযোগের দিক",
+      "collection": "HSC ICT — বাংলা অনুশীলন",
+      "question": "ভয়েস কলে দুই প্রান্তের কথা একই সময়ে পাঠানো ও গ্রহণ করা গেলে সেটি কোন পদ্ধতি?",
+      "options": [
+        "Full-duplex",
+        "Simplex",
+        "শুধু অফলাইন যোগাযোগ",
+        "Half-duplex"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Full-duplex-এ প্রেরণ ও গ্রহণ একসঙ্গে চলতে পারে।",
+      "source": "Admission Companion — নতুন অনুশীলনী। বিষয়বস্তুর তথ্যসূত্র: University of Virginia, communication modes https://www.cs.virginia.edu/~cr4bd/3130/S2026/readings/bus.html",
+      "language": "bn",
+      "difficulty": "easy",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "examYear": null
+    },
+    {
+      "subject": "ICT",
+      "chapter": "কমিউনিকেশন সিস্টেমস ও নেটওয়ার্কিং",
+      "topic": "তারযুক্ত মাধ্যম",
+      "collection": "HSC ICT — বাংলা অনুশীলন",
+      "question": "অপটিক্যাল ফাইবারে ডেটা বহন করে কী?",
+      "options": [
+        "আলোর পালস",
+        "বৈদ্যুতিক DC প্রবাহ",
+        "স্থির চৌম্বক ক্ষেত্র",
+        "শব্দ তরঙ্গ"
+      ],
+      "correctAnswer": 0,
+      "explanation": "ফাইবারের ভেতর দিয়ে আলোক সংকেত পাঠিয়ে তথ্য বহন করা হয়।",
+      "source": "Admission Companion — নতুন অনুশীলনী। বিষয়বস্তুর তথ্যসূত্র: IBM Fiber Optic Information Transfer https://www.ibm.com/docs/en/systems-hardware/zsystems/3932-AGZ?topic=introduction-fiber-optic-information-transfer",
+      "language": "bn",
+      "difficulty": "easy",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "examYear": null
+    },
+    {
+      "subject": "ICT",
+      "chapter": "কমিউনিকেশন সিস্টেমস ও নেটওয়ার্কিং",
+      "topic": "তারহীন মাধ্যম",
+      "collection": "HSC ICT — বাংলা অনুশীলন",
+      "question": "একটি ফোন তার ছাড়া কলেজের লোকাল নেটওয়ার্কে যুক্ত হলো। লোকাল সংযোগের সবচেয়ে উপযুক্ত প্রযুক্তি কোনটি?",
+      "options": [
+        "কোঅ্যাক্সিয়াল কেবল",
+        "Wi-Fi",
+        "কপার ইথারনেট কেবল",
+        "ফাইবার জাম্পার"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Wi-Fi রেডিও তরঙ্গ ব্যবহার করে তারহীন স্থানীয় নেটওয়ার্ক সংযোগ দেয়।",
+      "source": "Admission Companion — নতুন অনুশীলনী। বিষয়বস্তুর তথ্যসূত্র: IBM Computer networking https://www.ibm.com/think/topics/networking",
+      "language": "bn",
+      "difficulty": "easy",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "examYear": null
+    },
+    {
+      "subject": "ICT",
+      "chapter": "কমিউনিকেশন সিস্টেমস ও নেটওয়ার্কিং",
+      "topic": "নেটওয়ার্ক যন্ত্র",
+      "collection": "HSC ICT — বাংলা অনুশীলন",
+      "question": "দুটি পৃথক IP নেটওয়ার্কের মধ্যে প্যাকেট পাঠাতে কোন যন্ত্র লাগে?",
+      "options": [
+        "রাউটার",
+        "কিবোর্ড",
+        "প্রিন্টার",
+        "সাধারণ নেটওয়ার্ক হাব"
+      ],
+      "correctAnswer": 0,
+      "explanation": "রাউটার গন্তব্য IP ঠিকানা অনুযায়ী প্যাকেটকে অন্য নেটওয়ার্কে পাঠায়।",
+      "source": "Admission Companion — নতুন অনুশীলনী। বিষয়বস্তুর তথ্যসূত্র: IBM Computer networking https://www.ibm.com/think/topics/networking",
+      "language": "bn",
+      "difficulty": "easy",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "examYear": null
+    },
+    {
+      "subject": "ICT",
+      "chapter": "কমিউনিকেশন সিস্টেমস ও নেটওয়ার্কিং",
+      "topic": "নেটওয়ার্ক যন্ত্র",
+      "collection": "HSC ICT — বাংলা অনুশীলন",
+      "question": "একটি ইথারনেট LAN-এ গন্তব্য MAC ঠিকানা দেখে নির্দিষ্ট পোর্টে ফ্রেম পাঠায় কোন যন্ত্র?",
+      "options": [
+        "কিবোর্ড",
+        "সাধারণ হাব",
+        "সুইচ",
+        "কোঅ্যাক্সিয়াল সংযোগকারী"
+      ],
+      "correctAnswer": 2,
+      "explanation": "সুইচ MAC ঠিকানা শিখে পরিচিত গন্তব্যের ফ্রেম সংশ্লিষ্ট পোর্টে পাঠায়। হাব সিগন্যাল সব পোর্টে ছড়ায়।",
+      "source": "Admission Companion — নতুন অনুশীলনী। বিষয়বস্তুর তথ্যসূত্র: IBM Computer networking https://www.ibm.com/think/topics/networking",
+      "language": "bn",
+      "difficulty": "medium",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "examYear": null
+    },
+    {
+      "subject": "ICT",
+      "chapter": "কমিউনিকেশন সিস্টেমস ও নেটওয়ার্কিং",
+      "topic": "টপোলজি",
+      "collection": "HSC ICT — বাংলা অনুশীলন",
+      "question": "কম্পিউটারগুলোর প্রত্যেকটি একটি কেন্দ্রীয় সুইচে আলাদা তারে যুক্ত। এটি কোন টপোলজি?",
+      "options": [
+        "রিং",
+        "ফুল মেশ",
+        "বাস",
+        "স্টার"
+      ],
+      "correctAnswer": 3,
+      "explanation": "স্টার টপোলজিতে প্রতিটি প্রান্তীয় যন্ত্র একটি কেন্দ্রীয় যন্ত্রের সঙ্গে সরাসরি যুক্ত।",
+      "source": "Admission Companion — নতুন অনুশীলনী। বিষয়বস্তুর তথ্যসূত্র: IBM Network topology https://www.ibm.com/think/topics/network-topology",
+      "language": "bn",
+      "difficulty": "easy",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "examYear": null
+    },
+    {
+      "subject": "ICT",
+      "chapter": "কমিউনিকেশন সিস্টেমস ও নেটওয়ার্কিং",
+      "topic": "টপোলজি",
+      "collection": "HSC ICT — বাংলা অনুশীলন",
+      "question": "স্টার টপোলজিতে শুধু একটি কম্পিউটারের সংযোগ তার ছিঁড়ে গেলে সাধারণত কী ঘটে?",
+      "options": [
+        "নেটওয়ার্ক স্বয়ংক্রিয়ভাবে রিং হয়",
+        "শুধু ওই কম্পিউটার বিচ্ছিন্ন হয়",
+        "সব যন্ত্রের MAC ঠিকানা বদলে যায়",
+        "সব কম্পিউটার একসঙ্গে বিচ্ছিন্ন হয়"
+      ],
+      "correctAnswer": 1,
+      "explanation": "স্টারে প্রান্তীয় যন্ত্রের আলাদা সংযোগ থাকে। কেন্দ্রীয় সুইচ সচল থাকলে অন্য তারের যন্ত্রগুলো যোগাযোগ চালাতে পারে।",
+      "source": "Admission Companion — নতুন অনুশীলনী। বিষয়বস্তুর তথ্যসূত্র: IBM Network topology https://www.ibm.com/think/topics/network-topology",
+      "language": "bn",
+      "difficulty": "medium",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "examYear": null
+    },
+    {
+      "subject": "ICT",
+      "chapter": "কমিউনিকেশন সিস্টেমস ও নেটওয়ার্কিং",
+      "topic": "টপোলজি",
+      "collection": "HSC ICT — বাংলা অনুশীলন",
+      "question": "ফুল মেশ টপোলজিতে চারটি নোডের মধ্যে কতটি পৃথক সরাসরি লিংক লাগে?",
+      "options": [
+        "৮টি",
+        "৬টি",
+        "৪টি",
+        "১২টি"
+      ],
+      "correctAnswer": 1,
+      "explanation": "প্রতিটি নোডের সঙ্গে অন্য তিনটির লিংক ধরলে ৪×৩ হয়। একই জোড়া দুইবার গণনা হওয়ায় ২ দিয়ে ভাগ করলে ৬টি লিংক হয়।",
+      "source": "Admission Companion — নতুন অনুশীলনী। বিষয়বস্তুর তথ্যসূত্র: IBM Network topology https://www.ibm.com/think/topics/network-topology",
+      "language": "bn",
+      "difficulty": "easy",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "examYear": null
+    },
+    {
+      "subject": "ICT",
+      "chapter": "কমিউনিকেশন সিস্টেমস ও নেটওয়ার্কিং",
+      "topic": "ডেটা গতি",
+      "collection": "HSC ICT — বাংলা অনুশীলন",
+      "question": "কোনো অতিরিক্ত ডেটা বা বিলম্ব ধরা না হলে ১৬ মেগাবিট ফাইল ৪ মেগাবিট/সেকেন্ড সংযোগে পাঠাতে কত সেকেন্ড লাগে?",
+      "options": [
+        "৬৪ সেকেন্ড",
+        "৪ সেকেন্ড",
+        "২ সেকেন্ড",
+        "৮ সেকেন্ড"
+      ],
+      "correctAnswer": 1,
+      "explanation": "সময় = ডেটার পরিমাণ ÷ প্রতি সেকেন্ডে ডেটার হার। এখানে ১৬ ÷ ৪ = ৪ সেকেন্ড।",
+      "source": "Admission Companion — নতুন অনুশীলনী। বিষয়বস্তুর তথ্যসূত্র: NIST bit and byte units https://physics.nist.gov/cuu/Units/binary.html",
+      "language": "bn",
+      "difficulty": "medium",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "examYear": null
+    },
+    {
+      "subject": "ICT",
+      "chapter": "কমিউনিকেশন সিস্টেমস ও নেটওয়ার্কিং",
+      "topic": "ডেটা গতি",
+      "collection": "HSC ICT — বাংলা অনুশীলন",
+      "question": "কার্যকর গতি ৮০ মেগাবিট/সেকেন্ড হলে সেটি কত মেগাবাইট/সেকেন্ড?",
+      "options": [
+        "৬৪০",
+        "১০",
+        "৮০",
+        "৮"
+      ],
+      "correctAnswer": 1,
+      "explanation": "১ বাইট = ৮ বিট। তাই একই মেগা গুণক ব্যবহার করে ৮০ মেগাবিট/সেকেন্ডকে ৮ দিয়ে ভাগ করলে ১০ মেগাবাইট/সেকেন্ড হয়।",
+      "source": "Admission Companion — নতুন অনুশীলনী। বিষয়বস্তুর তথ্যসূত্র: NIST bit and byte units https://physics.nist.gov/cuu/Units/binary.html",
+      "language": "bn",
+      "difficulty": "medium",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "examYear": null
+    },
+    {
+      "subject": "ICT",
+      "chapter": "কমিউনিকেশন সিস্টেমস ও নেটওয়ার্কিং",
+      "topic": "ডোমেইন নাম",
+      "collection": "HSC ICT — বাংলা অনুশীলন",
+      "question": "ওয়েবসাইটের ডোমেইন নাম থেকে IP ঠিকানা খুঁজে পাওয়ার কাজে কোন ব্যবস্থা ব্যবহৃত হয়?",
+      "options": [
+        "DNS",
+        "SMTP",
+        "HTML",
+        "USB"
+      ],
+      "correctAnswer": 0,
+      "explanation": "DNS ডোমেইন নামের সঙ্গে সংশ্লিষ্ট রেকর্ডের উত্তর দেয়। A ও AAAA রেকর্ড যথাক্রমে IPv4 ও IPv6 ঠিকানা দেয়।",
+      "source": "Admission Companion — নতুন অনুশীলনী। বিষয়বস্তুর তথ্যসূত্র: IETF RFC 1034 https://www.rfc-editor.org/rfc/rfc1034",
+      "language": "bn",
+      "difficulty": "easy",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "examYear": null
+    },
+    {
+      "subject": "ICT",
+      "chapter": "কমিউনিকেশন সিস্টেমস ও নেটওয়ার্কিং",
+      "topic": "নেটওয়ার্কের ধরন",
+      "collection": "HSC ICT — বাংলা অনুশীলন",
+      "question": "ফোনের সঙ্গে কাছের একটি Bluetooth হেডফোনের ব্যক্তিগত সংযোগ কোন শ্রেণির নেটওয়ার্কের উদাহরণ?",
+      "options": [
+        "LAN",
+        "WAN",
+        "MAN",
+        "PAN"
+      ],
+      "correctAnswer": 3,
+      "explanation": "ব্যক্তির খুব কাছের যন্ত্রগুলোকে যুক্ত করা নেটওয়ার্ককে Personal Area Network বা PAN বলা হয়।",
+      "source": "Admission Companion — নতুন অনুশীলনী। বিষয়বস্তুর তথ্যসূত্র: IBM Computer networking https://www.ibm.com/think/topics/networking",
+      "language": "bn",
+      "difficulty": "easy",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "examYear": null
+    },
+    {
+      "subject": "ICT",
+      "chapter": "সংখ্যা পদ্ধতি ও ডিজিটাল ডিভাইস",
+      "topic": "বাইনারি ও দশমিক",
+      "collection": "HSC ICT — বাংলা অনুশীলন",
+      "question": "(10110)₂ সংখ্যাটির দশমিক মান কত?",
+      "options": [
+        "২৪",
+        "২০",
+        "২৬",
+        "২২"
+      ],
+      "correctAnswer": 3,
+      "explanation": "স্থানের ওজন ধরে ১×১৬ + ১×৪ + ১×২ = ২২।",
+      "source": "Admission Companion — নতুন অনুশীলনী। বিষয়বস্তুর তথ্যসূত্র: OpenStax Machine-Level Information Representation https://openstax.org/books/introduction-computer-science/pages/5-3-machine-level-information-representation",
+      "language": "bn",
+      "difficulty": "easy",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "examYear": null
+    },
+    {
+      "subject": "ICT",
+      "chapter": "সংখ্যা পদ্ধতি ও ডিজিটাল ডিভাইস",
+      "topic": "দশমিক ও বাইনারি",
+      "collection": "HSC ICT — বাংলা অনুশীলন",
+      "question": "দশমিক ৪৫-এর বাইনারি রূপ কোনটি?",
+      "options": [
+        "101011₂",
+        "110101₂",
+        "101101₂",
+        "100101₂"
+      ],
+      "correctAnswer": 2,
+      "explanation": "৪৫ = ৩২ + ৮ + ৪ + ১। এই চার স্থানে ১ বসালে 101101₂ পাওয়া যায়।",
+      "source": "Admission Companion — নতুন অনুশীলনী। বিষয়বস্তুর তথ্যসূত্র: OpenStax Machine-Level Information Representation https://openstax.org/books/introduction-computer-science/pages/5-3-machine-level-information-representation",
+      "language": "bn",
+      "difficulty": "easy",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "examYear": null
+    },
+    {
+      "subject": "ICT",
+      "chapter": "সংখ্যা পদ্ধতি ও ডিজিটাল ডিভাইস",
+      "topic": "অকটাল",
+      "collection": "HSC ICT — বাংলা অনুশীলন",
+      "question": "(157)₈-এর দশমিক মান কত?",
+      "options": [
+        "১০৫",
+        "১২৭",
+        "১১৭",
+        "১১১"
+      ],
+      "correctAnswer": 3,
+      "explanation": "অকটালে ডান দিকের ওজন ১, ৮ ও ৬৪। তাই ১×৬৪ + ৫×৮ + ৭ = ১১১।",
+      "source": "Admission Companion — নতুন অনুশীলনী। বিষয়বস্তুর তথ্যসূত্র: OpenStax Machine-Level Information Representation https://openstax.org/books/introduction-computer-science/pages/5-3-machine-level-information-representation",
+      "language": "bn",
+      "difficulty": "easy",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "examYear": null
+    },
+    {
+      "subject": "ICT",
+      "chapter": "সংখ্যা পদ্ধতি ও ডিজিটাল ডিভাইস",
+      "topic": "হেক্সাডেসিমেল",
+      "collection": "HSC ICT — বাংলা অনুশীলন",
+      "question": "(2B)₁₆-এর দশমিক মান কত?",
+      "options": [
+        "৪১",
+        "৩৭",
+        "৪৩",
+        "৪৮"
+      ],
+      "correctAnswer": 2,
+      "explanation": "হেক্সাডেসিমেলে B = ১১। তাই ২×১৬ + ১১ = ৪৩।",
+      "source": "Admission Companion — নতুন অনুশীলনী। বিষয়বস্তুর তথ্যসূত্র: OpenStax Machine-Level Information Representation https://openstax.org/books/introduction-computer-science/pages/5-3-machine-level-information-representation",
+      "language": "bn",
+      "difficulty": "easy",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "examYear": null
+    },
+    {
+      "subject": "ICT",
+      "chapter": "সংখ্যা পদ্ধতি ও ডিজিটাল ডিভাইস",
+      "topic": "বাইনারি থেকে হেক্সাডেসিমেল",
+      "collection": "HSC ICT — বাংলা অনুশীলন",
+      "question": "(10101111)₂-এর হেক্সাডেসিমেল রূপ কোনটি?",
+      "options": [
+        "FA₁₆",
+        "BF₁₆",
+        "AF₁₆",
+        "AE₁₆"
+      ],
+      "correctAnswer": 2,
+      "explanation": "ডান দিক থেকে চার বিট করে ভাগ করলে 1010 ও 1111 হয়। এদের মান যথাক্রমে A ও F।",
+      "source": "Admission Companion — নতুন অনুশীলনী। বিষয়বস্তুর তথ্যসূত্র: OpenStax Machine-Level Information Representation https://openstax.org/books/introduction-computer-science/pages/5-3-machine-level-information-representation",
+      "language": "bn",
+      "difficulty": "medium",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "examYear": null
+    },
+    {
+      "subject": "ICT",
+      "chapter": "সংখ্যা পদ্ধতি ও ডিজিটাল ডিভাইস",
+      "topic": "হেক্সাডেসিমেল থেকে বাইনারি",
+      "collection": "HSC ICT — বাংলা অনুশীলন",
+      "question": "(3C)₁₆ বাইনারিতে কত?",
+      "options": [
+        "11000011₂",
+        "00110110₂",
+        "00111100₂",
+        "00111010₂"
+      ],
+      "correctAnswer": 2,
+      "explanation": "হেক্সাডেসিমেলের 3 হলো 0011 এবং C হলো 1100। একই ক্রমে বসালে 00111100₂ পাওয়া যায়।",
+      "source": "Admission Companion — নতুন অনুশীলনী। বিষয়বস্তুর তথ্যসূত্র: OpenStax Machine-Level Information Representation https://openstax.org/books/introduction-computer-science/pages/5-3-machine-level-information-representation",
+      "language": "bn",
+      "difficulty": "medium",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "examYear": null
+    },
+    {
+      "subject": "ICT",
+      "chapter": "সংখ্যা পদ্ধতি ও ডিজিটাল ডিভাইস",
+      "topic": "বাইনারি থেকে অকটাল",
+      "collection": "HSC ICT — বাংলা অনুশীলন",
+      "question": "(110101)₂-এর অকটাল রূপ কত?",
+      "options": [
+        "75₈",
+        "65₈",
+        "56₈",
+        "53₈"
+      ],
+      "correctAnswer": 1,
+      "explanation": "ডান দিক থেকে তিন বিট করে 110 ও 101 পাওয়া যায়। এদের অকটাল অঙ্ক ৬ ও ৫।",
+      "source": "Admission Companion — নতুন অনুশীলনী। বিষয়বস্তুর তথ্যসূত্র: OpenStax Machine-Level Information Representation https://openstax.org/books/introduction-computer-science/pages/5-3-machine-level-information-representation",
+      "language": "bn",
+      "difficulty": "medium",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "examYear": null
+    },
+    {
+      "subject": "ICT",
+      "chapter": "সংখ্যা পদ্ধতি ও ডিজিটাল ডিভাইস",
+      "topic": "দশমিক থেকে অকটাল",
+      "collection": "HSC ICT — বাংলা অনুশীলন",
+      "question": "দশমিক ৮৩-এর অকটাল রূপ কোনটি?",
+      "options": [
+        "133₈",
+        "113₈",
+        "132₈",
+        "123₈"
+      ],
+      "correctAnswer": 3,
+      "explanation": "১২৩₈-এর মান ১×৬৪ + ২×৮ + ৩ = ৮৩।",
+      "source": "Admission Companion — নতুন অনুশীলনী। বিষয়বস্তুর তথ্যসূত্র: OpenStax Machine-Level Information Representation https://openstax.org/books/introduction-computer-science/pages/5-3-machine-level-information-representation",
+      "language": "bn",
+      "difficulty": "medium",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "examYear": null
+    },
+    {
+      "subject": "ICT",
+      "chapter": "সংখ্যা পদ্ধতি ও ডিজিটাল ডিভাইস",
+      "topic": "বৈধ অঙ্ক",
+      "collection": "HSC ICT — বাংলা অনুশীলন",
+      "question": "অকটাল সংখ্যা হিসেবে কোনটি অবৈধ?",
+      "options": [
+        "234₈",
+        "728₈",
+        "157₈",
+        "706₈"
+      ],
+      "correctAnswer": 1,
+      "explanation": "অকটালের অঙ্ক ০ থেকে ৭। 728₈-এ ৮ থাকায় সেটি অকটাল সংখ্যা হতে পারে না।",
+      "source": "Admission Companion — নতুন অনুশীলনী। বিষয়বস্তুর তথ্যসূত্র: OpenStax Machine-Level Information Representation https://openstax.org/books/introduction-computer-science/pages/5-3-machine-level-information-representation",
+      "language": "bn",
+      "difficulty": "easy",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "examYear": null
+    },
+    {
+      "subject": "ICT",
+      "chapter": "সংখ্যা পদ্ধতি ও ডিজিটাল ডিভাইস",
+      "topic": "বাইনারি ভগ্নাংশ",
+      "collection": "HSC ICT — বাংলা অনুশীলন",
+      "question": "(10.101)₂-এর দশমিক মান কত?",
+      "options": [
+        "২.৬২৫",
+        "২.৫০",
+        "২.৭৫",
+        "২.১২৫"
+      ],
+      "correctAnswer": 0,
+      "explanation": "পূর্ণাংশ 10₂ = ২। ভগ্নাংশের মান ১/২ + ০/৪ + ১/৮ = ০.৬২৫।",
+      "source": "Admission Companion — নতুন অনুশীলনী। বিষয়বস্তুর তথ্যসূত্র: OpenStax Machine-Level Information Representation https://openstax.org/books/introduction-computer-science/pages/5-3-machine-level-information-representation",
+      "language": "bn",
+      "difficulty": "medium",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "examYear": null
+    },
+    {
+      "subject": "ICT",
+      "chapter": "সংখ্যা পদ্ধতি ও ডিজিটাল ডিভাইস",
+      "topic": "বাইনারি যোগ",
+      "collection": "HSC ICT — বাংলা অনুশীলন",
+      "question": "(1011)₂ + (110)₂-এর যোগফল কোনটি?",
+      "options": [
+        "10000₂",
+        "10101₂",
+        "1111₂",
+        "10001₂"
+      ],
+      "correctAnswer": 3,
+      "explanation": "1011₂ = ১১ এবং 110₂ = ৬। যোগফল ১৭, যার বাইনারি রূপ 10001₂।",
+      "source": "Admission Companion — নতুন অনুশীলনী। বিষয়বস্তুর তথ্যসূত্র: OpenStax Machine-Level Information Representation https://openstax.org/books/introduction-computer-science/pages/5-3-machine-level-information-representation",
+      "language": "bn",
+      "difficulty": "medium",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "examYear": null
+    },
+    {
+      "subject": "ICT",
+      "chapter": "সংখ্যা পদ্ধতি ও ডিজিটাল ডিভাইস",
+      "topic": "বাইনারি বিয়োগ",
+      "collection": "HSC ICT — বাংলা অনুশীলন",
+      "question": "(11010)₂ − (01011)₂-এর ফল কোনটি?",
+      "options": [
+        "10111₂",
+        "01101₂",
+        "10001₂",
+        "01111₂"
+      ],
+      "correctAnswer": 3,
+      "explanation": "এখানে 11010₂ = ২৬ এবং 01011₂ = ১১। ২৬ − ১১ = ১৫ বা 01111₂।",
+      "source": "Admission Companion — নতুন অনুশীলনী। বিষয়বস্তুর তথ্যসূত্র: OpenStax Machine-Level Information Representation https://openstax.org/books/introduction-computer-science/pages/5-3-machine-level-information-representation",
+      "language": "bn",
+      "difficulty": "medium",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "examYear": null
+    },
+    {
+      "subject": "ICT",
+      "chapter": "সংখ্যা পদ্ধতি ও ডিজিটাল ডিভাইস",
+      "topic": "পরিপূরক",
+      "collection": "HSC ICT — বাংলা অনুশীলন",
+      "question": "৮ বিটের 00101100-এর ১-এর পরিপূরক কোনটি?",
+      "options": [
+        "10101100",
+        "00110011",
+        "11010100",
+        "11010011"
+      ],
+      "correctAnswer": 3,
+      "explanation": "১-এর পরিপূরকে প্রতিটি ০-এর জায়গায় ১ এবং প্রতিটি ১-এর জায়গায় ০ বসে।",
+      "source": "Admission Companion — নতুন অনুশীলনী। বিষয়বস্তুর তথ্যসূত্র: OpenStax Machine-Level Information Representation https://openstax.org/books/introduction-computer-science/pages/5-3-machine-level-information-representation",
+      "language": "bn",
+      "difficulty": "medium",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "examYear": null
+    },
+    {
+      "subject": "ICT",
+      "chapter": "সংখ্যা পদ্ধতি ও ডিজিটাল ডিভাইস",
+      "topic": "পরিপূরক",
+      "collection": "HSC ICT — বাংলা অনুশীলন",
+      "question": "৮ বিটের ২-এর পরিপূরক পদ্ধতিতে −৯ কীভাবে লেখা হয়?",
+      "options": [
+        "11110111",
+        "10001001",
+        "11110110",
+        "00001001"
+      ],
+      "correctAnswer": 0,
+      "explanation": "+৯ হলো 00001001। বিট উল্টে 11110110 পাওয়া যায়, তাতে ১ যোগ করলে 11110111।",
+      "source": "Admission Companion — নতুন অনুশীলনী। বিষয়বস্তুর তথ্যসূত্র: OpenStax Machine-Level Information Representation https://openstax.org/books/introduction-computer-science/pages/5-3-machine-level-information-representation",
+      "language": "bn",
+      "difficulty": "medium",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "examYear": null
+    },
+    {
+      "subject": "ICT",
+      "chapter": "সংখ্যা পদ্ধতি ও ডিজিটাল ডিভাইস",
+      "topic": "সাইনড সংখ্যা",
+      "collection": "HSC ICT — বাংলা অনুশীলন",
+      "question": "৮ বিটের ২-এর পরিপূরক পদ্ধতিতে 11100101-এর দশমিক মান কত?",
+      "options": [
+        "২২৯",
+        "−২৬",
+        "−২৭",
+        "−১০১"
+      ],
+      "correctAnswer": 2,
+      "explanation": "সাইন বিট ১ হওয়ায় মান ঋণাত্মক। বিট উল্টে তাতে ১ যোগ করলে 00011011 = ২৭; সুতরাং মান −২৭।",
+      "source": "Admission Companion — নতুন অনুশীলনী। বিষয়বস্তুর তথ্যসূত্র: OpenStax Machine-Level Information Representation https://openstax.org/books/introduction-computer-science/pages/5-3-machine-level-information-representation",
+      "language": "bn",
+      "difficulty": "hard",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "examYear": null
+    },
+    {
+      "subject": "ICT",
+      "chapter": "সংখ্যা পদ্ধতি ও ডিজিটাল ডিভাইস",
+      "topic": "বিটের পরিসর",
+      "collection": "HSC ICT — বাংলা অনুশীলন",
+      "question": "৮ বিটের unsigned পূর্ণসংখ্যার সর্বোচ্চ মান কত?",
+      "options": [
+        "২৫৬",
+        "৫১২",
+        "১২৭",
+        "২৫৫"
+      ],
+      "correctAnswer": 3,
+      "explanation": "৮ বিটে ২⁸ = ২৫৬টি ভিন্ন মান থাকে। ০ থেকে গণনা শুরু হওয়ায় সর্বোচ্চ মান ২৫৫।",
+      "source": "Admission Companion — নতুন অনুশীলনী। বিষয়বস্তুর তথ্যসূত্র: OpenStax Machine-Level Information Representation https://openstax.org/books/introduction-computer-science/pages/5-3-machine-level-information-representation",
+      "language": "bn",
+      "difficulty": "medium",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "examYear": null
+    },
+    {
+      "subject": "ICT",
+      "chapter": "সংখ্যা পদ্ধতি ও ডিজিটাল ডিভাইস",
+      "topic": "বিটের পরিসর",
+      "collection": "HSC ICT — বাংলা অনুশীলন",
+      "question": "৮ বিটের ২-এর পরিপূরক সাইনড পূর্ণসংখ্যার পরিসর কত?",
+      "options": [
+        "−২৫৬ থেকে ২৫৫",
+        "−১২৮ থেকে ১২৭",
+        "−১২৭ থেকে ১২৮",
+        "০ থেকে ২৫৫"
+      ],
+      "correctAnswer": 1,
+      "explanation": "সাইনড ৮ বিটে ঋণাত্মক প্রান্ত −২⁷ এবং ধনাত্মক প্রান্ত ২⁷−১।",
+      "source": "Admission Companion — নতুন অনুশীলনী। বিষয়বস্তুর তথ্যসূত্র: OpenStax Machine-Level Information Representation https://openstax.org/books/introduction-computer-science/pages/5-3-machine-level-information-representation",
+      "language": "bn",
+      "difficulty": "medium",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "examYear": null
+    },
+    {
+      "subject": "ICT",
+      "chapter": "সংখ্যা পদ্ধতি ও ডিজিটাল ডিভাইস",
+      "topic": "BCD",
+      "collection": "HSC ICT — বাংলা অনুশীলন",
+      "question": "৮৪২১ BCD-তে দশমিক ৫৯-এর প্রকাশ কোনটি?",
+      "options": [
+        "0101 1001",
+        "0101 1010",
+        "0011 1011",
+        "1001 0101"
+      ],
+      "correctAnswer": 0,
+      "explanation": "BCD-তে প্রতিটি দশমিক অঙ্ক আলাদা করে চার বিটে লেখা হয়। ৫ হলো 0101, আর ৯ হলো 1001।",
+      "source": "Admission Companion — নতুন অনুশীলনী। বিষয়বস্তুর তথ্যসূত্র: OpenStax Machine-Level Information Representation https://openstax.org/books/introduction-computer-science/pages/5-3-machine-level-information-representation",
+      "language": "bn",
+      "difficulty": "medium",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "examYear": null
+    },
+    {
+      "subject": "ICT",
+      "chapter": "সংখ্যা পদ্ধতি ও ডিজিটাল ডিভাইস",
+      "topic": "হেক্সাডেসিমেল যোগ",
+      "collection": "HSC ICT — বাংলা অনুশীলন",
+      "question": "(1F)₁₆-এর সঙ্গে (1)₁₆ যোগ করলে কত হয়?",
+      "options": [
+        "20₁₆",
+        "10₁₆",
+        "2F₁₆",
+        "1A₁₆"
+      ],
+      "correctAnswer": 0,
+      "explanation": "F-এর মান ১৫। তাতে ১ যোগ করলে নিম্ন স্থানে ০ এবং পরের স্থানে ১ ক্যারি যায়।",
+      "source": "Admission Companion — নতুন অনুশীলনী। বিষয়বস্তুর তথ্যসূত্র: OpenStax Machine-Level Information Representation https://openstax.org/books/introduction-computer-science/pages/5-3-machine-level-information-representation",
+      "language": "bn",
+      "difficulty": "medium",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "examYear": null
+    },
+    {
+      "subject": "ICT",
+      "chapter": "সংখ্যা পদ্ধতি ও ডিজিটাল ডিভাইস",
+      "topic": "লজিক গেট",
+      "collection": "HSC ICT — বাংলা অনুশীলন",
+      "question": "দুই ইনপুটের XOR গেট কোন অবস্থায় ১ দেয়?",
+      "options": [
+        "ইনপুট দুটি ভিন্ন হলে",
+        "ইনপুট দুটি সমান হলে",
+        "শুধু দুটি ইনপুটই ০ হলে",
+        "শুধু দুটি ইনপুটই ১ হলে"
+      ],
+      "correctAnswer": 0,
+      "explanation": "XOR ঠিক একটি ইনপুট ১ হলে ১ দেয়। তাই ০,১ এবং ১,০ জোড়ায় আউটপুট ১।",
+      "source": "Admission Companion — নতুন অনুশীলনী। বিষয়বস্তুর তথ্যসূত্র: শিক্ষক বাতায়ন, লজিক গেট https://stage.teachers.gov.bd/content/details/1228377",
+      "language": "bn",
+      "difficulty": "easy",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "examYear": null
+    },
+    {
+      "subject": "ICT",
+      "chapter": "সংখ্যা পদ্ধতি ও ডিজিটাল ডিভাইস",
+      "topic": "লজিক গেট",
+      "collection": "HSC ICT — বাংলা অনুশীলন",
+      "question": "A=১ ও B=১ হলে NAND গেটের আউটপুট কত?",
+      "options": [
+        "০",
+        "B",
+        "A",
+        "১"
+      ],
+      "correctAnswer": 0,
+      "explanation": "NAND হলো AND-এর বিপরীত। দুই ইনপুটই ১ হলে AND ১, তাই NAND ০।",
+      "source": "Admission Companion — নতুন অনুশীলনী। বিষয়বস্তুর তথ্যসূত্র: শিক্ষক বাতায়ন, লজিক গেট https://stage.teachers.gov.bd/content/details/1228377",
+      "language": "bn",
+      "difficulty": "easy",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "examYear": null
+    },
+    {
+      "subject": "ICT",
+      "chapter": "সংখ্যা পদ্ধতি ও ডিজিটাল ডিভাইস",
+      "topic": "লজিক গেট",
+      "collection": "HSC ICT — বাংলা অনুশীলন",
+      "question": "NOR গেটের আউটপুট কখন ১ হয়?",
+      "options": [
+        "অন্তত একটি ইনপুট ১ হলে",
+        "দুই ইনপুটই ০ হলে",
+        "ঠিক একটি ইনপুট ১ হলে",
+        "দুই ইনপুটই ১ হলে"
+      ],
+      "correctAnswer": 1,
+      "explanation": "NOR হলো OR-এর বিপরীত। OR কেবল ০,০ জোড়ায় ০ দেয়, তাই সেই জোড়ায় NOR ১।",
+      "source": "Admission Companion — নতুন অনুশীলনী। বিষয়বস্তুর তথ্যসূত্র: শিক্ষক বাতায়ন, লজিক গেট https://stage.teachers.gov.bd/content/details/1228377",
+      "language": "bn",
+      "difficulty": "easy",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "examYear": null
+    },
+    {
+      "subject": "ICT",
+      "chapter": "সংখ্যা পদ্ধতি ও ডিজিটাল ডিভাইস",
+      "topic": "লজিক গেট",
+      "collection": "HSC ICT — বাংলা অনুশীলন",
+      "question": "একটি NAND গেটের দুই ইনপুটেই A দিলে আউটপুট কোন গেটের সমতুল্য?",
+      "options": [
+        "XOR",
+        "NOT",
+        "BUFFER",
+        "OR"
+      ],
+      "correctAnswer": 1,
+      "explanation": "NAND(A,A) = NOT(A AND A)। A AND A হলো A, তাই আউটপুট NOT A।",
+      "source": "Admission Companion — নতুন অনুশীলনী। বিষয়বস্তুর তথ্যসূত্র: শিক্ষক বাতায়ন, লজিক গেট https://stage.teachers.gov.bd/content/details/1228377",
+      "language": "bn",
+      "difficulty": "medium",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "examYear": null
+    },
+    {
+      "subject": "ICT",
+      "chapter": "সংখ্যা পদ্ধতি ও ডিজিটাল ডিভাইস",
+      "topic": "বুলিয়ান বীজগণিত",
+      "collection": "HSC ICT — বাংলা অনুশীলন",
+      "question": "ডি মরগ্যানের সূত্র অনুযায়ী NOT(A AND B)-এর সমান কোনটি?",
+      "options": [
+        "A OR B",
+        "(NOT A) AND (NOT B)",
+        "(NOT A) OR (NOT B)",
+        "NOT(A OR B)"
+      ],
+      "correctAnswer": 2,
+      "explanation": "AND-এর পুরো ফল উল্টালে প্রতিটি চলকের পূরক নিয়ে OR করতে হয়।",
+      "source": "Admission Companion — নতুন অনুশীলনী। বিষয়বস্তুর তথ্যসূত্র: শিক্ষক বাতায়ন, লজিক গেট https://stage.teachers.gov.bd/content/details/1228377",
+      "language": "bn",
+      "difficulty": "medium",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "examYear": null
+    },
+    {
+      "subject": "ICT",
+      "chapter": "সংখ্যা পদ্ধতি ও ডিজিটাল ডিভাইস",
+      "topic": "বুলিয়ান বীজগণিত",
+      "collection": "HSC ICT — বাংলা অনুশীলন",
+      "question": "A OR (A AND B)-কে সরল করলে কী থাকে?",
+      "options": [
+        "B",
+        "A",
+        "A XOR B",
+        "A AND B"
+      ],
+      "correctAnswer": 1,
+      "explanation": "A=০ হলে দুই অংশই ০। A=১ হলে OR-এর প্রথম অংশই ১। তাই ফল সব সময় A।",
+      "source": "Admission Companion — নতুন অনুশীলনী। বিষয়বস্তুর তথ্যসূত্র: শিক্ষক বাতায়ন, লজিক গেট https://stage.teachers.gov.bd/content/details/1228377",
+      "language": "bn",
+      "difficulty": "medium",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "examYear": null
+    },
+    {
+      "subject": "ICT",
+      "chapter": "সংখ্যা পদ্ধতি ও ডিজিটাল ডিভাইস",
+      "topic": "অ্যাডার",
+      "collection": "HSC ICT — বাংলা অনুশীলন",
+      "question": "হাফ অ্যাডারের Sum ও Carry তৈরির গেট যথাক্রমে কোন দুটি?",
+      "options": [
+        "OR ও XOR",
+        "XOR ও AND",
+        "XNOR ও OR",
+        "AND ও NOR"
+      ],
+      "correctAnswer": 1,
+      "explanation": "হাফ অ্যাডারে ইনপুট দুটি ভিন্ন হলে Sum ১। দুটি ইনপুটই ১ হলে Carry ১ হয়।",
+      "source": "Admission Companion — নতুন অনুশীলনী। বিষয়বস্তুর তথ্যসূত্র: শিক্ষক বাতায়ন, হাফ ও ফুল অ্যাডার https://teachers.gov.bd/index.php/content/details/1542246",
+      "language": "bn",
+      "difficulty": "medium",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "examYear": null
+    },
+    {
+      "subject": "ICT",
+      "chapter": "সংখ্যা পদ্ধতি ও ডিজিটাল ডিভাইস",
+      "topic": "অ্যাডার",
+      "collection": "HSC ICT — বাংলা অনুশীলন",
+      "question": "হাফ অ্যাডারের A=১ ও B=১ হলে (Sum, Carry) কত?",
+      "options": [
+        "(০, ১)",
+        "(০, ০)",
+        "(১, ১)",
+        "(১, ০)"
+      ],
+      "correctAnswer": 0,
+      "explanation": "বাইনারি ১ + ১ = ১০। ডান দিকের বিট Sum ০ এবং বাম দিকের Carry ১।",
+      "source": "Admission Companion — নতুন অনুশীলনী। বিষয়বস্তুর তথ্যসূত্র: শিক্ষক বাতায়ন, হাফ ও ফুল অ্যাডার https://teachers.gov.bd/index.php/content/details/1542246",
+      "language": "bn",
+      "difficulty": "medium",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "examYear": null
+    },
+    {
+      "subject": "ICT",
+      "chapter": "সংখ্যা পদ্ধতি ও ডিজিটাল ডিভাইস",
+      "topic": "অ্যাডার",
+      "collection": "HSC ICT — বাংলা অনুশীলন",
+      "question": "ফুল অ্যাডারের A=১, B=০ ও carry-in=১ হলে (Sum, carry-out) কত?",
+      "options": [
+        "(১, ১)",
+        "(০, ১)",
+        "(০, ০)",
+        "(১, ০)"
+      ],
+      "correctAnswer": 1,
+      "explanation": "তিনটি ইনপুট যোগ করলে ১ + ০ + ১ = ২ = ১০₂। ফলে Sum ০, carry-out ১।",
+      "source": "Admission Companion — নতুন অনুশীলনী। বিষয়বস্তুর তথ্যসূত্র: শিক্ষক বাতায়ন, হাফ ও ফুল অ্যাডার https://teachers.gov.bd/index.php/content/details/1542246",
+      "language": "bn",
+      "difficulty": "hard",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "examYear": null
+    },
+    {
+      "subject": "ICT",
+      "chapter": "ওয়েব ডিজাইন পরিচিতি ও HTML",
+      "topic": "হাইপারলিংক",
+      "collection": "HSC ICT — বাংলা অনুশীলন",
+      "question": "<a> উপাদানে লিংকের গন্তব্য ঠিকানা কোন অ্যাট্রিবিউটে লেখা হয়?",
+      "options": [
+        "alt",
+        "href",
+        "id",
+        "src"
+      ],
+      "correctAnswer": 1,
+      "explanation": "href অ্যাট্রিবিউট লিংকের গন্তব্য নির্দেশ করে। src সাধারণত ছবি বা অন্য এমবেড করা সম্পদের ঠিকানা দেয়।",
+      "source": "Admission Companion — নতুন অনুশীলনী। বিষয়বস্তুর তথ্যসূত্র: WHATWG HTML element index https://html.spec.whatwg.org/multipage/indices.html#elements-3",
+      "language": "bn",
+      "difficulty": "easy",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "examYear": null
+    },
+    {
+      "subject": "ICT",
+      "chapter": "ওয়েব ডিজাইন পরিচিতি ও HTML",
+      "topic": "পৃষ্ঠা কাঠামো",
+      "collection": "HSC ICT — বাংলা অনুশীলন",
+      "question": "ব্রাউজারের ট্যাবে দেখানো নথির নাম কোন HTML উপাদানে রাখা হয়?",
+      "options": [
+        "<header>",
+        "<h1>",
+        "<title>",
+        "<caption>"
+      ],
+      "correctAnswer": 2,
+      "explanation": "<head>-এর <title> নথির শিরোনাম নির্ধারণ করে। <h1> পৃষ্ঠার মূল বিষয়বস্তুর একটি শিরোনাম।",
+      "source": "Admission Companion — নতুন অনুশীলনী। বিষয়বস্তুর তথ্যসূত্র: WHATWG HTML element index https://html.spec.whatwg.org/multipage/indices.html#elements-3",
+      "language": "bn",
+      "difficulty": "easy",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "examYear": null
+    },
+    {
+      "subject": "ICT",
+      "chapter": "ওয়েব ডিজাইন পরিচিতি ও HTML",
+      "topic": "পৃষ্ঠা কাঠামো",
+      "collection": "HSC ICT — বাংলা অনুশীলন",
+      "question": "ওয়েব পৃষ্ঠার দৃশ্যমান মূল বিষয়বস্তু কোন উপাদানের ভেতরে থাকে?",
+      "options": [
+        "<meta>",
+        "<head>",
+        "<body>",
+        "<title>"
+      ],
+      "correctAnswer": 2,
+      "explanation": "<body> নথির বিষয়বস্তু ধারণ করে। <head>-এ শিরোনাম, এনকোডিং ও অনুরূপ তথ্য রাখা হয়।",
+      "source": "Admission Companion — নতুন অনুশীলনী। বিষয়বস্তুর তথ্যসূত্র: WHATWG HTML element index https://html.spec.whatwg.org/multipage/indices.html#elements-3",
+      "language": "bn",
+      "difficulty": "easy",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "examYear": null
+    },
+    {
+      "subject": "ICT",
+      "chapter": "ওয়েব ডিজাইন পরিচিতি ও HTML",
+      "topic": "ছবি",
+      "collection": "HSC ICT — বাংলা অনুশীলন",
+      "question": "ছবি দেখা না গেলে তার অর্থবহ বিকল্প লেখা দেওয়ার জন্য <img>-এর কোন অ্যাট্রিবিউট লাগে?",
+      "options": [
+        "alt",
+        "src",
+        "width",
+        "href"
+      ],
+      "correctAnswer": 0,
+      "explanation": "alt অ্যাট্রিবিউট ছবির বিকল্প লেখা দেয়। src দিয়ে ছবির ফাইল বা সম্পদের ঠিকানা দেওয়া হয়।",
+      "source": "Admission Companion — নতুন অনুশীলনী। বিষয়বস্তুর তথ্যসূত্র: WHATWG HTML image guidance https://html.spec.whatwg.org/dev/images.html",
+      "language": "bn",
+      "difficulty": "easy",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "examYear": null
+    },
+    {
+      "subject": "ICT",
+      "chapter": "ওয়েব ডিজাইন পরিচিতি ও HTML",
+      "topic": "ছবি",
+      "collection": "HSC ICT — বাংলা অনুশীলন",
+      "question": "কলেজের ওয়েব পেজে ছবি বসানোর সময় ফাইলের ঠিকানা কোন অ্যাট্রিবিউট নেয়?",
+      "options": [
+        "alt",
+        "src",
+        "href",
+        "lang"
+      ],
+      "correctAnswer": 1,
+      "explanation": "<img>-এ src ছবির URL নির্দেশ করে। alt ছবির বিকল্প বর্ণনা।",
+      "source": "Admission Companion — নতুন অনুশীলনী। বিষয়বস্তুর তথ্যসূত্র: WHATWG HTML image guidance https://html.spec.whatwg.org/dev/images.html",
+      "language": "bn",
+      "difficulty": "easy",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "examYear": null
+    },
+    {
+      "subject": "ICT",
+      "chapter": "ওয়েব ডিজাইন পরিচিতি ও HTML",
+      "topic": "তালিকা",
+      "collection": "HSC ICT — বাংলা অনুশীলন",
+      "question": "ভর্তি আবেদনের ধাপগুলো ১, ২, ৩ ক্রমে দেখাতে কোন তালিকা উপাদান উপযুক্ত?",
+      "options": [
+        "<ul>",
+        "<ol>",
+        "<section>",
+        "<table>"
+      ],
+      "correctAnswer": 1,
+      "explanation": "<ol> ক্রমযুক্ত তালিকা বোঝায়। প্রতিটি ধাপ <li> উপাদানে রাখা যায়।",
+      "source": "Admission Companion — নতুন অনুশীলনী। বিষয়বস্তুর তথ্যসূত্র: WHATWG HTML element index https://html.spec.whatwg.org/multipage/indices.html#elements-3",
+      "language": "bn",
+      "difficulty": "easy",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "examYear": null
+    },
+    {
+      "subject": "ICT",
+      "chapter": "ওয়েব ডিজাইন পরিচিতি ও HTML",
+      "topic": "তালিকা",
+      "collection": "HSC ICT — বাংলা অনুশীলন",
+      "question": "ক্রম গুরুত্বপূর্ণ নয় এমন প্রয়োজনীয় কাগজপত্রের তালিকার উপযুক্ত HTML উপাদান কোনটি?",
+      "options": [
+        "<h2>",
+        "<ul>",
+        "<ol>",
+        "<fieldset>"
+      ],
+      "correctAnswer": 1,
+      "explanation": "<ul> ক্রমবিহীন তালিকা। এতে প্রতিটি আইটেম সাধারণত বুলেট দিয়ে দেখা যায়।",
+      "source": "Admission Companion — নতুন অনুশীলনী। বিষয়বস্তুর তথ্যসূত্র: WHATWG HTML element index https://html.spec.whatwg.org/multipage/indices.html#elements-3",
+      "language": "bn",
+      "difficulty": "easy",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "examYear": null
+    },
+    {
+      "subject": "ICT",
+      "chapter": "ওয়েব ডিজাইন পরিচিতি ও HTML",
+      "topic": "টেবিল",
+      "collection": "HSC ICT — বাংলা অনুশীলন",
+      "question": "HTML টেবিলের একটি সারি বোঝায় কোন উপাদান?",
+      "options": [
+        "<td>",
+        "<th>",
+        "<caption>",
+        "<tr>"
+      ],
+      "correctAnswer": 3,
+      "explanation": "<tr> সারি তৈরি করে। ওই সারির ভেতরে <td> বা <th> দিয়ে ঘর তৈরি হয়।",
+      "source": "Admission Companion — নতুন অনুশীলনী। বিষয়বস্তুর তথ্যসূত্র: WHATWG HTML tables https://html.spec.whatwg.org/multipage/tables.html",
+      "language": "bn",
+      "difficulty": "easy",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "examYear": null
+    },
+    {
+      "subject": "ICT",
+      "chapter": "ওয়েব ডিজাইন পরিচিতি ও HTML",
+      "topic": "টেবিল",
+      "collection": "HSC ICT — বাংলা অনুশীলন",
+      "question": "একটি টেবিলে ‘রোল’ কলামের শিরোনাম ঘরের জন্য কোন উপাদান সঠিক?",
+      "options": [
+        "<th>",
+        "<td>",
+        "<tr>",
+        "<ol>"
+      ],
+      "correctAnswer": 0,
+      "explanation": "<th> টেবিলের শিরোনাম ঘর বোঝায়। <td> সাধারণ ডেটা ঘর বোঝায়।",
+      "source": "Admission Companion — নতুন অনুশীলনী। বিষয়বস্তুর তথ্যসূত্র: WHATWG HTML tables https://html.spec.whatwg.org/multipage/tables.html",
+      "language": "bn",
+      "difficulty": "easy",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "examYear": null
+    },
+    {
+      "subject": "ICT",
+      "chapter": "ওয়েব ডিজাইন পরিচিতি ও HTML",
+      "topic": "টেবিল",
+      "collection": "HSC ICT — বাংলা অনুশীলন",
+      "question": "একটি টেবিল ঘরকে একই সারির তিনটি কলাম জুড়ে দেখাতে কী লিখতে হবে?",
+      "options": [
+        "size=\"3\"",
+        "colspan=\"3\"",
+        "scope=\"3\"",
+        "rowspan=\"3\""
+      ],
+      "correctAnswer": 1,
+      "explanation": "colspan নির্ধারণ করে ঘরটি কতটি কলাম জুড়ে থাকবে। rowspan দিয়ে একাধিক সারি জুড়ে ঘর তৈরি হয়।",
+      "source": "Admission Companion — নতুন অনুশীলনী। বিষয়বস্তুর তথ্যসূত্র: WHATWG HTML tables https://html.spec.whatwg.org/multipage/tables.html",
+      "language": "bn",
+      "difficulty": "medium",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "examYear": null
+    },
+    {
+      "subject": "ICT",
+      "chapter": "ওয়েব ডিজাইন পরিচিতি ও HTML",
+      "topic": "টেবিল",
+      "collection": "HSC ICT — বাংলা অনুশীলন",
+      "question": "একটি টেবিল ঘরকে ওপর-নিচে দুই সারি জুড়ে রাখতে কোন অ্যাট্রিবিউট লাগে?",
+      "options": [
+        "rows=\"2\"",
+        "scope=\"2\"",
+        "rowspan=\"2\"",
+        "colspan=\"2\""
+      ],
+      "correctAnswer": 2,
+      "explanation": "rowspan ঘরের উল্লম্ব বিস্তার জানায়। এখানে ঘরটি তার নিজের সারি এবং পরের সারি দখল করে।",
+      "source": "Admission Companion — নতুন অনুশীলনী। বিষয়বস্তুর তথ্যসূত্র: WHATWG HTML tables https://html.spec.whatwg.org/multipage/tables.html",
+      "language": "bn",
+      "difficulty": "medium",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "examYear": null
+    },
+    {
+      "subject": "ICT",
+      "chapter": "ওয়েব ডিজাইন পরিচিতি ও HTML",
+      "topic": "সম্পর্কিত লিংক",
+      "collection": "HSC ICT — বাংলা অনুশীলন",
+      "question": "index.html-এর একই ফোল্ডারে photos নামে ফোল্ডার রয়েছে। তার ভেতরের lab.png-এর আপেক্ষিক ঠিকানা কোনটি?",
+      "options": [
+        "photos/lab.png",
+        "../photos/lab.png",
+        "lab.png",
+        "photos/index.html"
+      ],
+      "correctAnswer": 0,
+      "explanation": "আপেক্ষিক ঠিকানায় বর্তমান ফোল্ডার থেকে photos ফোল্ডারে গিয়ে lab.png ফাইলটি পাওয়া যায়।",
+      "source": "Admission Companion — নতুন অনুশীলনী। বিষয়বস্তুর তথ্যসূত্র: WHATWG HTML URLs https://html.spec.whatwg.org/multipage/urls-and-fetching.html",
+      "language": "bn",
+      "difficulty": "medium",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "examYear": null
+    },
+    {
+      "subject": "ICT",
+      "chapter": "ওয়েব ডিজাইন পরিচিতি ও HTML",
+      "topic": "পৃষ্ঠা কাঠামো",
+      "collection": "HSC ICT — বাংলা অনুশীলন",
+      "question": "HTML নথির মূল ভাষা বাংলা জানাতে কোন শুরুর ট্যাগটি উপযুক্ত?",
+      "options": [
+        "<html lang=\"bn\">",
+        "<html id=\"bn\">",
+        "<meta href=\"bn\">",
+        "<body charset=\"bn\">"
+      ],
+      "correctAnswer": 0,
+      "explanation": "lang নথির ভাষা নির্ধারণ করে। bn হলো বাংলার ভাষা কোড।",
+      "source": "Admission Companion — নতুন অনুশীলনী। বিষয়বস্তুর তথ্যসূত্র: WHATWG HTML element index https://html.spec.whatwg.org/multipage/indices.html#elements-3",
+      "language": "bn",
+      "difficulty": "medium",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "examYear": null
+    },
+    {
+      "subject": "ICT",
+      "chapter": "ওয়েব ডিজাইন পরিচিতি ও HTML",
+      "topic": "চরিত্র এনকোডিং",
+      "collection": "HSC ICT — বাংলা অনুশীলন",
+      "question": "HTML নথিতে UTF-8 এনকোডিং ঘোষণা করার সঠিক উপায় কোনটি?",
+      "options": [
+        "<body encoding=\"bn\">",
+        "<title utf=\"8\">",
+        "<link lang=\"utf-8\">",
+        "<meta charset=\"utf-8\">"
+      ],
+      "correctAnswer": 3,
+      "explanation": "meta charset নথির চরিত্র এনকোডিং জানায়। UTF-8 ব্যবহার করলে Unicode-এর বাংলা বর্ণও লেখা যায়।",
+      "source": "Admission Companion — নতুন অনুশীলনী। বিষয়বস্তুর তথ্যসূত্র: WHATWG HTML element index https://html.spec.whatwg.org/multipage/indices.html#elements-3",
+      "language": "bn",
+      "difficulty": "easy",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "examYear": null
+    },
+    {
+      "subject": "ICT",
+      "chapter": "ওয়েব ডিজাইন পরিচিতি ও HTML",
+      "topic": "অনুচ্ছেদ ও লাইন",
+      "collection": "HSC ICT — বাংলা অনুশীলন",
+      "question": "একই অনুচ্ছেদে ঠিকানার দুটি অংশ আলাদা লাইনে দেখাতে কোন উপাদান ব্যবহার করা যায়?",
+      "options": [
+        "<ul>",
+        "<h2>",
+        "<br>",
+        "<hr>"
+      ],
+      "correctAnswer": 2,
+      "explanation": "<br> একটি লাইন বিরতি তৈরি করে। <hr> বিষয়গত বিভাজন বোঝায়।",
+      "source": "Admission Companion — নতুন অনুশীলনী। বিষয়বস্তুর তথ্যসূত্র: WHATWG HTML element index https://html.spec.whatwg.org/multipage/indices.html#elements-3",
+      "language": "bn",
+      "difficulty": "easy",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "examYear": null
+    },
+    {
+      "subject": "ICT",
+      "chapter": "ওয়েব ডিজাইন পরিচিতি ও HTML",
+      "topic": "ফর্ম",
+      "collection": "HSC ICT — বাংলা অনুশীলন",
+      "question": "<input id=\"roll\">-এর সঙ্গে ‘রোল’ লেখা লেবেল যুক্ত করার সঠিক HTML কোনটি?",
+      "options": [
+        "<label src=\"roll\">রোল</label>",
+        "<label id=\"roll\">রোল</label>",
+        "<label href=\"roll\">রোল</label>",
+        "<label for=\"roll\">রোল</label>"
+      ],
+      "correctAnswer": 3,
+      "explanation": "label-এর for মান সংশ্লিষ্ট input-এর id-এর সমান হলে লেবেল ও নিয়ন্ত্রণটি যুক্ত হয়।",
+      "source": "Admission Companion — নতুন অনুশীলনী। বিষয়বস্তুর তথ্যসূত্র: WHATWG HTML label element https://html.spec.whatwg.org/multipage/forms.html#the-label-element",
+      "language": "bn",
+      "difficulty": "medium",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "examYear": null
+    },
+    {
+      "subject": "ICT",
+      "chapter": "ওয়েব ডিজাইন পরিচিতি ও HTML",
+      "topic": "টেবিল",
+      "collection": "HSC ICT — বাংলা অনুশীলন",
+      "question": "‘মানবিক শাখার ফলাফল’ লেখাটি পুরো টেবিলের শিরোনাম হিসেবে যুক্ত করতে কোন উপাদানটি উপযুক্ত?",
+      "options": [
+        "<td>",
+        "<tr>",
+        "<caption>",
+        "<tfoot>"
+      ],
+      "correctAnswer": 2,
+      "explanation": "<caption> একটি টেবিলের শিরোনাম বা পরিচয় দেয়। এটি কলাম বা সারির একটি ঘর নয়।",
+      "source": "Admission Companion — নতুন অনুশীলনী। বিষয়বস্তুর তথ্যসূত্র: WHATWG HTML tables https://html.spec.whatwg.org/multipage/tables.html",
+      "language": "bn",
+      "difficulty": "easy",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "examYear": null
+    },
+    {
+      "subject": "ICT",
+      "chapter": "প্রোগ্রামিং ভাষা",
+      "topic": "অ্যালগরিদম",
+      "collection": "HSC ICT — বাংলা অনুশীলন",
+      "question": "অনেক শিক্ষার্থীর নম্বর থেকে সর্বোচ্চ নম্বর বের করার সুনির্দিষ্ট ধাপগুলোর ধারাকে কী বলে?",
+      "options": [
+        "অ্যালগরিদম",
+        "ফাংশন প্রোটোটাইপ",
+        "কম্পাইলার",
+        "ডেটা টাইপ"
+      ],
+      "correctAnswer": 0,
+      "explanation": "অ্যালগরিদম হলো কোনো সমস্যা সমাধানের সুশৃঙ্খল ধাপের বিবরণ। এই ধাপগুলো পরে প্রোগ্রামিং ভাষায় লেখা যায়।",
+      "source": "Admission Companion — নতুন অনুশীলনী। বিষয়বস্তুর তথ্যসূত্র: OpenStax Building C Programs https://openstax.org/books/introduction-computer-science/pages/4-2-building-c-programs",
+      "language": "bn",
+      "difficulty": "easy",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "examYear": null
+    },
+    {
+      "subject": "ICT",
+      "chapter": "প্রোগ্রামিং ভাষা",
+      "topic": "কম্পাইলার",
+      "collection": "HSC ICT — বাংলা অনুশীলন",
+      "question": "C উৎসকোডকে লক্ষ্য যন্ত্রের জন্য অনুবাদ করার সফটওয়্যারের নাম কী?",
+      "options": [
+        "টেক্সট ফরম্যাটার",
+        "ব্রাউজার",
+        "কম্পাইলার",
+        "ডেটাবেজ"
+      ],
+      "correctAnswer": 2,
+      "explanation": "কম্পাইলার উৎসকোড বিশ্লেষণ ও অনুবাদ করে। লক্ষ্য ফল অবজেক্ট কোড বা সমমানের অন্য উপস্থাপন হতে পারে।",
+      "source": "Admission Companion — নতুন অনুশীলনী। বিষয়বস্তুর তথ্যসূত্র: OpenStax Building C Programs https://openstax.org/books/introduction-computer-science/pages/4-2-building-c-programs",
+      "language": "bn",
+      "difficulty": "easy",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "examYear": null
+    },
+    {
+      "subject": "ICT",
+      "chapter": "প্রোগ্রামিং ভাষা",
+      "topic": "পূর্ণসংখ্যা ভাগ",
+      "collection": "HSC ICT — বাংলা অনুশীলন",
+      "question": "C-তে 17 / 5 অভিব্যক্তির ফল কত, যদি দুটি সংখ্যাই int হয়?",
+      "options": [
+        "২",
+        "৩.৪",
+        "৪",
+        "৩"
+      ],
+      "correctAnswer": 3,
+      "explanation": "দুটি পূর্ণসংখ্যার ভাগে C ভগ্নাংশ বাদ দেয়। তাই ১৭ ÷ ৫-এর পূর্ণসংখ্যা ফল ৩।",
+      "source": "Admission Companion — নতুন অনুশীলনী। বিষয়বস্তুর তথ্যসূত্র: GNU C Language Manual https://www.gnu.org/software/c-intro-and-ref/manual/c-intro-and-ref.html",
+      "language": "bn",
+      "difficulty": "easy",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "examYear": null
+    },
+    {
+      "subject": "ICT",
+      "chapter": "প্রোগ্রামিং ভাষা",
+      "topic": "ভাগশেষ",
+      "collection": "HSC ICT — বাংলা অনুশীলন",
+      "question": "C-তে 23 % 6-এর মান কত?",
+      "options": [
+        "৬",
+        "৪",
+        "৩",
+        "৫"
+      ],
+      "correctAnswer": 3,
+      "explanation": "২৩ = ৬×৩ + ৫। % অপারেটর পূর্ণসংখ্যা ভাগের ভাগশেষ দেয়।",
+      "source": "Admission Companion — নতুন অনুশীলনী। বিষয়বস্তুর তথ্যসূত্র: GNU C Language Manual https://www.gnu.org/software/c-intro-and-ref/manual/c-intro-and-ref.html",
+      "language": "bn",
+      "difficulty": "easy",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "examYear": null
+    },
+    {
+      "subject": "ICT",
+      "chapter": "প্রোগ্রামিং ভাষা",
+      "topic": "ভাসমান বিন্দু",
+      "collection": "HSC ICT — বাংলা অনুশীলন",
+      "question": "C-তে double y = 9 / 2; চালানোর পর y-এর মান কত?",
+      "options": [
+        "৫.০",
+        "০.০",
+        "৪.০",
+        "৪.৫"
+      ],
+      "correctAnswer": 2,
+      "explanation": "ভাগের দুই অপারেন্ড int, ফলে আগে ৪ বের হয়। পরে সেই ৪ double-এ রূপান্তরিত হয়।",
+      "source": "Admission Companion — নতুন অনুশীলনী। বিষয়বস্তুর তথ্যসূত্র: GNU C Language Manual https://www.gnu.org/software/c-intro-and-ref/manual/c-intro-and-ref.html",
+      "language": "bn",
+      "difficulty": "medium",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "examYear": null
+    },
+    {
+      "subject": "ICT",
+      "chapter": "প্রোগ্রামিং ভাষা",
+      "topic": "ভাসমান বিন্দু",
+      "collection": "HSC ICT — বাংলা অনুশীলন",
+      "question": "C-তে 9 / 2.0 অভিব্যক্তির মান কত?",
+      "options": [
+        "৪.৫",
+        "৯.০",
+        "৫.০",
+        "৪.০"
+      ],
+      "correctAnswer": 0,
+      "explanation": "2.0 ভাসমান বিন্দুর সংখ্যা। ভাগের সময় 9 একই ধরনের সংখ্যায় রূপান্তরিত হয় এবং ভগ্নাংশ বজায় থাকে।",
+      "source": "Admission Companion — নতুন অনুশীলনী। বিষয়বস্তুর তথ্যসূত্র: GNU C Language Manual https://www.gnu.org/software/c-intro-and-ref/manual/c-intro-and-ref.html",
+      "language": "bn",
+      "difficulty": "medium",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "examYear": null
+    },
+    {
+      "subject": "ICT",
+      "chapter": "প্রোগ্রামিং ভাষা",
+      "topic": "তুলনা",
+      "collection": "HSC ICT — বাংলা অনুশীলন",
+      "question": "C-তে x ও y সমান কি না পরীক্ষা করার সঠিক অভিব্যক্তি কোনটি?",
+      "options": [
+        "x != y",
+        "x == y",
+        "x >= y",
+        "x = y"
+      ],
+      "correctAnswer": 1,
+      "explanation": "== দুটি মানের সমতা পরীক্ষা করে। একক = ডান পাশের মান বাম পাশের চলকে রাখে।",
+      "source": "Admission Companion — নতুন অনুশীলনী। বিষয়বস্তুর তথ্যসূত্র: GNU C Language Manual https://www.gnu.org/software/c-intro-and-ref/manual/c-intro-and-ref.html",
+      "language": "bn",
+      "difficulty": "easy",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "examYear": null
+    },
+    {
+      "subject": "ICT",
+      "chapter": "প্রোগ্রামিং ভাষা",
+      "topic": "অপারেটরের অগ্রাধিকার",
+      "collection": "HSC ICT — বাংলা অনুশীলন",
+      "question": "C-তে 2 + 3 * 4-এর ফল কত?",
+      "options": [
+        "৯",
+        "১৪",
+        "২৪",
+        "২০"
+      ],
+      "correctAnswer": 1,
+      "explanation": "গুণের অগ্রাধিকার যোগের চেয়ে বেশি। তাই ২ + (৩ × ৪) = ১৪।",
+      "source": "Admission Companion — নতুন অনুশীলনী। বিষয়বস্তুর তথ্যসূত্র: GNU C Language Manual https://www.gnu.org/software/c-intro-and-ref/manual/c-intro-and-ref.html",
+      "language": "bn",
+      "difficulty": "easy",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "examYear": null
+    },
+    {
+      "subject": "ICT",
+      "chapter": "প্রোগ্রামিং ভাষা",
+      "topic": "লজিক্যাল অপারেটর",
+      "collection": "HSC ICT — বাংলা অনুশীলন",
+      "question": "C-তে int mark = 68; হলে (mark >= 40 && mark < 70)-এর মান কত?",
+      "options": [
+        "১",
+        "০",
+        "৬৮",
+        "৭০"
+      ],
+      "correctAnswer": 0,
+      "explanation": "৬৮ একই সঙ্গে ৪০ বা বেশি এবং ৭০-এর কম। &&-এর দুই শর্ত সত্য হলে ফল ১।",
+      "source": "Admission Companion — নতুন অনুশীলনী। বিষয়বস্তুর তথ্যসূত্র: GNU C Language Manual https://www.gnu.org/software/c-intro-and-ref/manual/c-intro-and-ref.html",
+      "language": "bn",
+      "difficulty": "medium",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "examYear": null
+    },
+    {
+      "subject": "ICT",
+      "chapter": "প্রোগ্রামিং ভাষা",
+      "topic": "শর্ত",
+      "collection": "HSC ICT — বাংলা অনুশীলন",
+      "question": "C-তে int x = 12; if (x % 2 == 0) printf(\"even\"); else printf(\"odd\"); চালালে কী ছাপা হবে?",
+      "options": [
+        "odd",
+        "even",
+        "0",
+        "12"
+      ],
+      "correctAnswer": 1,
+      "explanation": "১২-কে ২ দিয়ে ভাগ করলে ভাগশেষ ০। তাই সত্য শাখার even ছাপা হয়।",
+      "source": "Admission Companion — নতুন অনুশীলনী। বিষয়বস্তুর তথ্যসূত্র: GNU C Language Manual https://www.gnu.org/software/c-intro-and-ref/manual/c-intro-and-ref.html",
+      "language": "bn",
+      "difficulty": "medium",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "examYear": null
+    },
+    {
+      "subject": "ICT",
+      "chapter": "প্রোগ্রামিং ভাষা",
+      "topic": "আউটপুট",
+      "collection": "HSC ICT — বাংলা অনুশীলন",
+      "question": "printf দিয়ে একটি int মান দশমিক আকারে ছাপার ফরম্যাট নির্দেশক কোনটি?",
+      "options": [
+        "%d",
+        "%c",
+        "%f",
+        "%s"
+      ],
+      "correctAnswer": 0,
+      "explanation": "%d দশমিক int মান ছাপে। %f ভাসমান বিন্দুর মানের জন্য ব্যবহৃত হয়।",
+      "source": "Admission Companion — নতুন অনুশীলনী। বিষয়বস্তুর তথ্যসূত্র: GNU C Language Manual https://www.gnu.org/software/c-intro-and-ref/manual/c-intro-and-ref.html",
+      "language": "bn",
+      "difficulty": "easy",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "examYear": null
+    },
+    {
+      "subject": "ICT",
+      "chapter": "প্রোগ্রামিং ভাষা",
+      "topic": "ইনপুট",
+      "collection": "HSC ICT — বাংলা অনুশীলন",
+      "question": "int roll; ঘোষণার পর scanf দিয়ে roll-এ দশমিক পূর্ণসংখ্যা পড়ার সঠিক নির্দেশ কোনটি?",
+      "options": [
+        "scanf(\"%f\", &roll);",
+        "scanf(\"%c\", &roll);",
+        "scanf(\"%d\", roll);",
+        "scanf(\"%d\", &roll);"
+      ],
+      "correctAnswer": 3,
+      "explanation": "%d-এর সঙ্গে scanf একটি int চলকের ঠিকানা চায়। &roll সেই ঠিকানা দেয়।",
+      "source": "Admission Companion — নতুন অনুশীলনী। বিষয়বস্তুর তথ্যসূত্র: GNU C Language Manual https://www.gnu.org/software/c-intro-and-ref/manual/c-intro-and-ref.html",
+      "language": "bn",
+      "difficulty": "medium",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "examYear": null
+    },
+    {
+      "subject": "ICT",
+      "chapter": "প্রোগ্রামিং ভাষা",
+      "topic": "লুপ",
+      "collection": "HSC ICT — বাংলা অনুশীলন",
+      "question": "for (int i = 1; i <= 5; i += 2) লুপের বডি কতবার চলবে?",
+      "options": [
+        "২ বার",
+        "৪ বার",
+        "৫ বার",
+        "৩ বার"
+      ],
+      "correctAnswer": 3,
+      "explanation": "i-এর মান ধারাবাহিকভাবে ১, ৩ ও ৫ হয়। পরের মান ৭ শর্ত পূরণ করে না।",
+      "source": "Admission Companion — নতুন অনুশীলনী। বিষয়বস্তুর তথ্যসূত্র: GNU C Language Manual https://www.gnu.org/software/c-intro-and-ref/manual/c-intro-and-ref.html",
+      "language": "bn",
+      "difficulty": "medium",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "examYear": null
+    },
+    {
+      "subject": "ICT",
+      "chapter": "প্রোগ্রামিং ভাষা",
+      "topic": "লুপ",
+      "collection": "HSC ICT — বাংলা অনুশীলন",
+      "question": "int sum = 0; এরপর for (int i = 1; i <= 4; i++) sum += i; চালালে sum কত?",
+      "options": [
+        "১০",
+        "১৫",
+        "৪",
+        "৬"
+      ],
+      "correctAnswer": 0,
+      "explanation": "লুপে sum-এর সঙ্গে ১, ২, ৩ ও ৪ যোগ হয়। মোট ১০।",
+      "source": "Admission Companion — নতুন অনুশীলনী। বিষয়বস্তুর তথ্যসূত্র: GNU C Language Manual https://www.gnu.org/software/c-intro-and-ref/manual/c-intro-and-ref.html",
+      "language": "bn",
+      "difficulty": "medium",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "examYear": null
+    },
+    {
+      "subject": "ICT",
+      "chapter": "প্রোগ্রামিং ভাষা",
+      "topic": "লুপ",
+      "collection": "HSC ICT — বাংলা অনুশীলন",
+      "question": "শুরুতেই পরীক্ষার শর্ত মিথ্যা হলেও C-তে কোন লুপের বডি অন্তত একবার চলে?",
+      "options": [
+        "do-while",
+        "for",
+        "শর্তযুক্ত if",
+        "while"
+      ],
+      "correctAnswer": 0,
+      "explanation": "do-while প্রথমে বডি চালায়, তারপর শর্ত পরীক্ষা করে। while ও সাধারণ for আগে শর্ত পরীক্ষা করে।",
+      "source": "Admission Companion — নতুন অনুশীলনী। বিষয়বস্তুর তথ্যসূত্র: GNU C Language Manual https://www.gnu.org/software/c-intro-and-ref/manual/c-intro-and-ref.html",
+      "language": "bn",
+      "difficulty": "medium",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "examYear": null
+    },
+    {
+      "subject": "ICT",
+      "chapter": "প্রোগ্রামিং ভাষা",
+      "topic": "লুপ",
+      "collection": "HSC ICT — বাংলা অনুশীলন",
+      "question": "C-তে সরাসরি লুপের বডিতে থাকা break কার্যকর হলে নিয়ন্ত্রণ কোথায় যায়?",
+      "options": [
+        "প্রোগ্রামের একেবারে শুরুতে",
+        "শুধু চলতি ধাপ বাদ দিয়ে পরের আবর্তনে",
+        "সেই লুপের পরের নির্দেশে",
+        "লুপের প্রথম নির্দেশে"
+      ],
+      "correctAnswer": 2,
+      "explanation": "break লুপটি বন্ধ করে পরের নির্দেশে যায়। continue চলতি আবর্তনের অবশিষ্ট অংশ এড়িয়ে পরের আবর্তনের দিকে যায়।",
+      "source": "Admission Companion — নতুন অনুশীলনী। বিষয়বস্তুর তথ্যসূত্র: GNU C Language Manual https://www.gnu.org/software/c-intro-and-ref/manual/c-intro-and-ref.html",
+      "language": "bn",
+      "difficulty": "medium",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "examYear": null
+    },
+    {
+      "subject": "ICT",
+      "chapter": "প্রোগ্রামিং ভাষা",
+      "topic": "অ্যারে",
+      "collection": "HSC ICT — বাংলা অনুশীলন",
+      "question": "C-তে int a[4] = {5, 8, 11, 14}; হলে a[2]-এর মান কত?",
+      "options": [
+        "১১",
+        "১৪",
+        "৫",
+        "৮"
+      ],
+      "correctAnswer": 0,
+      "explanation": "C অ্যারের প্রথম সূচক ০। তাই সূচক ২ তৃতীয় মান ১১ নির্দেশ করে।",
+      "source": "Admission Companion — নতুন অনুশীলনী। বিষয়বস্তুর তথ্যসূত্র: GNU C Language Manual https://www.gnu.org/software/c-intro-and-ref/manual/c-intro-and-ref.html",
+      "language": "bn",
+      "difficulty": "easy",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "examYear": null
+    },
+    {
+      "subject": "ICT",
+      "chapter": "প্রোগ্রামিং ভাষা",
+      "topic": "অ্যারে",
+      "collection": "HSC ICT — বাংলা অনুশীলন",
+      "question": "C-তে int marks[6]; অ্যারের সর্বশেষ বৈধ সূচক কত?",
+      "options": [
+        "০",
+        "৭",
+        "৫",
+        "৬"
+      ],
+      "correctAnswer": 2,
+      "explanation": "ছয়টি ঘরের সূচক ০ থেকে ৫। সূচক ৬ অ্যারের সীমানার বাইরে।",
+      "source": "Admission Companion — নতুন অনুশীলনী। বিষয়বস্তুর তথ্যসূত্র: GNU C Language Manual https://www.gnu.org/software/c-intro-and-ref/manual/c-intro-and-ref.html",
+      "language": "bn",
+      "difficulty": "easy",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "examYear": null
+    },
+    {
+      "subject": "ICT",
+      "chapter": "ডেটাবেজ ম্যানেজমেন্ট সিস্টেম",
+      "topic": "রেকর্ড ও ফিল্ড",
+      "collection": "HSC ICT — বাংলা অনুশীলন",
+      "question": "Students টেবিলে একজন শিক্ষার্থীর রোল, নাম ও নম্বর একই সারিতে রয়েছে। ওই সারিকে কী বলা হয়?",
+      "options": [
+        "কোয়েরি",
+        "ফিল্ড",
+        "রেকর্ড",
+        "টেবিলের নাম"
+      ],
+      "correctAnswer": 2,
+      "explanation": "একটি সারি এক ব্যক্তির একাধিক সম্পর্কিত মানের রেকর্ড। রোল বা নম্বরের মতো প্রতিটি কলাম পৃথক ফিল্ড।",
+      "source": "Admission Companion — নতুন অনুশীলনী। বিষয়বস্তুর তথ্যসূত্র: SQLite SELECT https://www.sqlite.org/lang_select.html",
+      "language": "bn",
+      "difficulty": "easy",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "examYear": null
+    },
+    {
+      "subject": "ICT",
+      "chapter": "ডেটাবেজ ম্যানেজমেন্ট সিস্টেম",
+      "topic": "রেকর্ড ও ফিল্ড",
+      "collection": "HSC ICT — বাংলা অনুশীলন",
+      "question": "একটি ছাত্র টেবিলের ‘জেলা’ নামের পুরো কলামটি কোন ধারণার উদাহরণ?",
+      "options": [
+        "ডেটাবেজ সার্ভার",
+        "ফিল্ড",
+        "টেবিলের শিরোনাম",
+        "একটি সম্পূর্ণ রেকর্ড"
+      ],
+      "correctAnswer": 1,
+      "explanation": "ফিল্ড বা কলাম প্রতিটি রেকর্ডের একই বৈশিষ্ট্য ধরে। একটি রেকর্ডে একাধিক কলামের মান থাকে।",
+      "source": "Admission Companion — নতুন অনুশীলনী। বিষয়বস্তুর তথ্যসূত্র: SQLite SELECT https://www.sqlite.org/lang_select.html",
+      "language": "bn",
+      "difficulty": "easy",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "examYear": null
+    },
+    {
+      "subject": "ICT",
+      "chapter": "ডেটাবেজ ম্যানেজমেন্ট সিস্টেম",
+      "topic": "প্রাথমিক কী",
+      "collection": "HSC ICT — বাংলা অনুশীলন",
+      "question": "একটি টেবিলে কোনো রেকর্ডকে এককভাবে শনাক্ত করার জন্য নির্ধারিত কী কোনটি?",
+      "options": [
+        "Sort key",
+        "Search text",
+        "Foreign key",
+        "Primary key"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Primary key প্রতিটি সারির মানকে অন্য সারি থেকে আলাদা করে। এর কোনো অংশ NULL হতে পারে না।",
+      "source": "Admission Companion — নতুন অনুশীলনী। বিষয়বস্তুর তথ্যসূত্র: PostgreSQL Constraints https://www.postgresql.org/docs/current/ddl-constraints.html",
+      "language": "bn",
+      "difficulty": "easy",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "examYear": null
+    },
+    {
+      "subject": "ICT",
+      "chapter": "ডেটাবেজ ম্যানেজমেন্ট সিস্টেম",
+      "topic": "প্রাথমিক কী",
+      "collection": "HSC ICT — বাংলা অনুশীলন",
+      "question": "ভর্তি টেবিলে একই Roll একাধিক Session-এ থাকতে পারে, কিন্তু (Session, Roll) জোড়া অনন্য। কোনটি উপযুক্ত প্রাথমিক কী?",
+      "options": [
+        "শুধু Session",
+        "আবেদনকারীর নাম",
+        "(Session, Roll) একসঙ্গে",
+        "শুধু Roll"
+      ],
+      "correctAnswer": 2,
+      "explanation": "একাধিক কলাম একসঙ্গে প্রাথমিক কী হলে তাকে যৌগিক কী বলে। এখানে দুটি মানের জোড়ার ভিত্তিতে রেকর্ড অনন্য।",
+      "source": "Admission Companion — নতুন অনুশীলনী। বিষয়বস্তুর তথ্যসূত্র: PostgreSQL Constraints https://www.postgresql.org/docs/current/ddl-constraints.html",
+      "language": "bn",
+      "difficulty": "medium",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "examYear": null
+    },
+    {
+      "subject": "ICT",
+      "chapter": "ডেটাবেজ ম্যানেজমেন্ট সিস্টেম",
+      "topic": "বৈদেশিক কী",
+      "collection": "HSC ICT — বাংলা অনুশীলন",
+      "question": "Students টেবিলের DistrictID কলাম Districts টেবিলের DistrictID-কে নির্দেশ করলে Students-এর DistrictID কোন কী?",
+      "options": [
+        "শুধু Primary key",
+        "Foreign key",
+        "Candidate key হওয়া বাধ্যতামূলক",
+        "কোনো সম্পর্কহীন কলাম"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Foreign key অন্য টেবিলের বৈধ কী মানকে উল্লেখ করে। একই জেলা একাধিক শিক্ষার্থীর জন্য ব্যবহার হতে পারে।",
+      "source": "Admission Companion — নতুন অনুশীলনী। বিষয়বস্তুর তথ্যসূত্র: PostgreSQL Constraints https://www.postgresql.org/docs/current/ddl-constraints.html",
+      "language": "bn",
+      "difficulty": "medium",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "examYear": null
+    },
+    {
+      "subject": "ICT",
+      "chapter": "ডেটাবেজ ম্যানেজমেন্ট সিস্টেম",
+      "topic": "কী ও অনন্যতা",
+      "collection": "HSC ICT — বাংলা অনুশীলন",
+      "question": "একটি জেলায় অনেক শিক্ষার্থী থাকতে পারে। DistrictID কলামটি কেন Students টেবিলের একক প্রাথমিক কী হিসেবে অনুপযুক্ত?",
+      "options": [
+        "সংখ্যা প্রাথমিক কী হতে পারে না",
+        "একই DistrictID একাধিক রেকর্ডে থাকতে পারে",
+        "প্রাথমিক কী সব সময় নাম হতে হয়",
+        "শুধু ফাঁকা মান প্রাথমিক কী হতে পারে"
+      ],
+      "correctAnswer": 1,
+      "explanation": "প্রাথমিক কী প্রতিটি রেকর্ডকে অনন্যভাবে শনাক্ত করে। বহু শিক্ষার্থীর একই DistrictID থাকলে সেই শর্ত পূরণ হয় না।",
+      "source": "Admission Companion — নতুন অনুশীলনী। বিষয়বস্তুর তথ্যসূত্র: PostgreSQL Constraints https://www.postgresql.org/docs/current/ddl-constraints.html",
+      "language": "bn",
+      "difficulty": "medium",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "examYear": null
+    },
+    {
+      "subject": "ICT",
+      "chapter": "ডেটাবেজ ম্যানেজমেন্ট সিস্টেম",
+      "topic": "ডেটা নির্বাচন",
+      "collection": "HSC ICT — বাংলা অনুশীলন",
+      "question": "Students টেবিল থেকে শুধু Name কলামের মান দেখতে সঠিক SQL কোনটি?",
+      "options": [
+        "SELECT Name FROM Students;",
+        "SELECT * FROM Students;",
+        "UPDATE Students SET Name = '';",
+        "INSERT Name INTO Students;"
+      ],
+      "correctAnswer": 0,
+      "explanation": "SELECT-এর পর যে কলাম দেওয়া হয় সেটিই ফলাফলে আসে। * ব্যবহার করলে সব কলাম আসে।",
+      "source": "Admission Companion — নতুন অনুশীলনী। বিষয়বস্তুর তথ্যসূত্র: SQLite SELECT https://www.sqlite.org/lang_select.html",
+      "language": "bn",
+      "difficulty": "easy",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "examYear": null
+    },
+    {
+      "subject": "ICT",
+      "chapter": "ডেটাবেজ ম্যানেজমেন্ট সিস্টেম",
+      "topic": "শর্ত দিয়ে বাছাই",
+      "collection": "HSC ICT — বাংলা অনুশীলন",
+      "question": "Marks অন্তত ৬০ এমন Students রেকর্ড বাছাইয়ের শর্ত কোনটি?",
+      "options": [
+        "WHERE Marks > 60",
+        "WHERE Marks = 60",
+        "WHERE Marks < 60",
+        "WHERE Marks >= 60"
+      ],
+      "correctAnswer": 3,
+      "explanation": "‘অন্তত’ বলতে ৬০ এবং তার বেশি বোঝায়। তাই >=-এ ৬০-ও অন্তর্ভুক্ত।",
+      "source": "Admission Companion — নতুন অনুশীলনী। বিষয়বস্তুর তথ্যসূত্র: SQLite SELECT https://www.sqlite.org/lang_select.html",
+      "language": "bn",
+      "difficulty": "easy",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "examYear": null
+    },
+    {
+      "subject": "ICT",
+      "chapter": "ডেটাবেজ ম্যানেজমেন্ট সিস্টেম",
+      "topic": "বাছাইয়ের ক্রম",
+      "collection": "HSC ICT — বাংলা অনুশীলন",
+      "question": "সর্বোচ্চ নম্বরের রেকর্ড প্রথমে দেখাতে SQL-এর কোন অংশটি ব্যবহার করতে হবে?",
+      "options": [
+        "ORDER BY Marks DESC",
+        "WHERE Marks DESC",
+        "ORDER BY Marks ASC",
+        "GROUP BY Marks"
+      ],
+      "correctAnswer": 0,
+      "explanation": "DESC ক্রমানুসারে বড় মান আগে আসে। ASC ছোট থেকে বড় ক্রম নির্ধারণ করে।",
+      "source": "Admission Companion — নতুন অনুশীলনী। বিষয়বস্তুর তথ্যসূত্র: SQLite SELECT https://www.sqlite.org/lang_select.html",
+      "language": "bn",
+      "difficulty": "easy",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "examYear": null
+    },
+    {
+      "subject": "ICT",
+      "chapter": "ডেটাবেজ ম্যানেজমেন্ট সিস্টেম",
+      "topic": "অনন্য ফল",
+      "collection": "HSC ICT — বাংলা অনুশীলন",
+      "question": "একই জেলার নাম ফলাফলে একবার করে দেখাতে কোন SQL লেখা উচিত?",
+      "options": [
+        "SELECT COUNT(*) FROM Students;",
+        "SELECT District FROM Students;",
+        "SELECT DISTINCT District FROM Students;",
+        "SELECT * FROM Students ORDER BY District;"
+      ],
+      "correctAnswer": 2,
+      "explanation": "DISTINCT নির্বাচিত ফলাফলের পুনরাবৃত্ত সারিগুলো বাদ দেয়। শুধু District নির্বাচন করলে প্রতিটি অনন্য জেলা একবার আসে।",
+      "source": "Admission Companion — নতুন অনুশীলনী। বিষয়বস্তুর তথ্যসূত্র: SQLite SELECT https://www.sqlite.org/lang_select.html",
+      "language": "bn",
+      "difficulty": "medium",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "examYear": null
+    },
+    {
+      "subject": "ICT",
+      "chapter": "ডেটাবেজ ম্যানেজমেন্ট সিস্টেম",
+      "topic": "গণনা",
+      "collection": "HSC ICT — বাংলা অনুশীলন",
+      "question": "Students টেবিলের সব সারির সংখ্যা বের করতে কোনটি ব্যবহার করা যায়?",
+      "options": [
+        "SELECT SUM(Marks) FROM Students;",
+        "SELECT AVG(Marks) FROM Students;",
+        "SELECT COUNT(*) FROM Students;",
+        "SELECT MAX(Marks) FROM Students;"
+      ],
+      "correctAnswer": 2,
+      "explanation": "COUNT(*) ফলের সারিগুলো গণনা করে। এটি নম্বর যোগ, সর্বোচ্চ বা গড় বের করে না।",
+      "source": "Admission Companion — নতুন অনুশীলনী। বিষয়বস্তুর তথ্যসূত্র: SQLite Aggregate Functions https://www.sqlite.org/lang_aggfunc.html",
+      "language": "bn",
+      "difficulty": "easy",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "examYear": null
+    },
+    {
+      "subject": "ICT",
+      "chapter": "ডেটাবেজ ম্যানেজমেন্ট সিস্টেম",
+      "topic": "গণনা",
+      "collection": "HSC ICT — বাংলা অনুশীলন",
+      "question": "Marks কলামে তিনটি মান ৪০, NULL, ৭০ থাকলে COUNT(Marks) কত দেয়?",
+      "options": [
+        "২",
+        "৩",
+        "৫৫",
+        "১১০"
+      ],
+      "correctAnswer": 0,
+      "explanation": "COUNT(কলাম) NULL বাদ দিয়ে মান গণনা করে। একই তিনটি সারির ওপর COUNT(*) করলে ৩ হবে।",
+      "source": "Admission Companion — নতুন অনুশীলনী। বিষয়বস্তুর তথ্যসূত্র: SQLite Aggregate Functions https://www.sqlite.org/lang_aggfunc.html",
+      "language": "bn",
+      "difficulty": "medium",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "examYear": null
+    },
+    {
+      "subject": "ICT",
+      "chapter": "ডেটাবেজ ম্যানেজমেন্ট সিস্টেম",
+      "topic": "দলভিত্তিক গণনা",
+      "collection": "HSC ICT — বাংলা অনুশীলন",
+      "question": "প্রতি জেলার শিক্ষার্থীর সংখ্যা বের করতে SELECT District, COUNT(*) FROM Students-এর শেষে কোন অংশটি দরকার?",
+      "options": [
+        "WHERE District = NULL",
+        "GROUP BY District",
+        "DISTINCT District",
+        "ORDER BY District"
+      ],
+      "correctAnswer": 1,
+      "explanation": "GROUP BY একই জেলার সারিগুলো এক দলে রাখে। COUNT(*) প্রতিটি দলের সারির সংখ্যা গণনা করে।",
+      "source": "Admission Companion — নতুন অনুশীলনী। বিষয়বস্তুর তথ্যসূত্র: SQLite SELECT https://www.sqlite.org/lang_select.html",
+      "language": "bn",
+      "difficulty": "medium",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "examYear": null
+    },
+    {
+      "subject": "ICT",
+      "chapter": "ডেটাবেজ ম্যানেজমেন্ট সিস্টেম",
+      "topic": "ডেটা যোগ",
+      "collection": "HSC ICT — বাংলা অনুশীলন",
+      "question": "বিদ্যমান Students টেবিলে নতুন শিক্ষার্থীর একটি সারি যোগ করার নির্দেশ কোনটি?",
+      "options": [
+        "SELECT",
+        "DROP",
+        "INSERT",
+        "UPDATE"
+      ],
+      "correctAnswer": 2,
+      "explanation": "INSERT নতুন সারি যোগ করে। UPDATE বিদ্যমান সারির মান বদলায়।",
+      "source": "Admission Companion — নতুন অনুশীলনী। বিষয়বস্তুর তথ্যসূত্র: SQLite INSERT https://www.sqlite.org/lang_insert.html",
+      "language": "bn",
+      "difficulty": "easy",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "examYear": null
+    },
+    {
+      "subject": "ICT",
+      "chapter": "ডেটাবেজ ম্যানেজমেন্ট সিস্টেম",
+      "topic": "ডেটা সংশোধন",
+      "collection": "HSC ICT — বাংলা অনুশীলন",
+      "question": "শুধু Roll=12 শিক্ষার্থীর Marks 75 করতে কোনটি সঠিক?",
+      "options": [
+        "UPDATE Students SET Marks = 75 WHERE Roll = 12;",
+        "SELECT Marks FROM Students WHERE Roll = 12;",
+        "DELETE FROM Students WHERE Roll = 12;",
+        "UPDATE Students SET Marks = 75;"
+      ],
+      "correctAnswer": 0,
+      "explanation": "UPDATE মান বদলায়। WHERE Roll = 12 শর্তটি পরিবর্তনকে নির্দিষ্ট রোলের রেকর্ডে সীমাবদ্ধ রাখে।",
+      "source": "Admission Companion — নতুন অনুশীলনী। বিষয়বস্তুর তথ্যসূত্র: SQLite UPDATE https://www.sqlite.org/lang_update.html",
+      "language": "bn",
+      "difficulty": "medium",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "examYear": null
+    },
+    {
+      "subject": "ICT",
+      "chapter": "ডেটাবেজ ম্যানেজমেন্ট সিস্টেম",
+      "topic": "টেবিল সম্পর্ক",
+      "collection": "HSC ICT — বাংলা অনুশীলন",
+      "question": "Students ও Districts টেবিল থেকে শুধু মিল থাকা DistrictID-র সারি জোড়া লাগাতে কোন যোগ ব্যবহার করা যায়?",
+      "options": [
+        "UNION ALL",
+        "INNER JOIN",
+        "CROSS JOIN",
+        "LEFT JOIN-এর শর্ত ছাড়া অংশ"
+      ],
+      "correctAnswer": 1,
+      "explanation": "INNER JOIN-এ ON শর্ত পূরণ করা সারির জোড়া থাকে। CROSS JOIN সব সম্ভাব্য জোড়া তৈরি করে।",
+      "source": "Admission Companion — নতুন অনুশীলনী। বিষয়বস্তুর তথ্যসূত্র: SQLite SELECT https://www.sqlite.org/lang_select.html",
+      "language": "bn",
+      "difficulty": "medium",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "examYear": null
+    },
+    {
+      "subject": "ICT",
+      "chapter": "ডেটাবেজ ম্যানেজমেন্ট সিস্টেম",
+      "topic": "ফলাফলের সীমা",
+      "collection": "HSC ICT — বাংলা অনুশীলন",
+      "question": "রোল ছোট থেকে বড় সাজিয়ে প্রথম পাঁচটি রেকর্ড দেখতে কোন অংশ সঠিক?",
+      "options": [
+        "WHERE Roll = 5",
+        "GROUP BY Roll LIMIT 5",
+        "ORDER BY Roll DESC LIMIT 5",
+        "ORDER BY Roll ASC LIMIT 5"
+      ],
+      "correctAnswer": 3,
+      "explanation": "ORDER BY Roll ASC ছোট রোল আগে আনে। LIMIT 5 সাজানো ফলের প্রথম পাঁচটি সারি রাখে।",
+      "source": "Admission Companion — নতুন অনুশীলনী। বিষয়বস্তুর তথ্যসূত্র: SQLite SELECT https://www.sqlite.org/lang_select.html",
+      "language": "bn",
+      "difficulty": "medium",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "examYear": null
+    }
+  ],
+  "provenance": {
+    "verification": "Original supplementary MCQs. Each answer includes an explanation and a subject reference.",
+    "chapterCounts": {
+      "তথ্য ও যোগাযোগ প্রযুক্তি: বিশ্ব ও বাংলাদেশ প্রেক্ষিত": 12,
+      "কমিউনিকেশন সিস্টেমস ও নেটওয়ার্কিং": 16,
+      "সংখ্যা পদ্ধতি ও ডিজিটাল ডিভাইস": 28,
+      "ওয়েব ডিজাইন পরিচিতি ও HTML": 17,
+      "প্রোগ্রামিং ভাষা": 18,
+      "ডেটাবেজ ম্যানেজমেন্ট সিস্টেম": 17
+    },
+    "references": {
+      "NIST SP 800-145": "https://csrc.nist.gov/pubs/sp/800/145/final",
+      "ITU technology review": "https://www.itu.int/dms_pub/itu-t/opb/fg/T-FG-AI4EE-2022-D%2CWG1.01-PDF-E.pdf",
+      "NIST biometrics glossary": "https://csrc.nist.gov/glossary/term/biometrics",
+      "WHO telemedicine guide": "https://www.who.int/publications-detail-redirect/9789240059184",
+      "বাংলাদেশ জাতীয় তথ্য বাতায়ন": "https://bangladesh.gov.bd/",
+      "NIST SP 800-63B": "https://pages.nist.gov/800-63-4/sp800-63b.html",
+      "The Unicode Standard": "https://www.unicode.org/standard/standard.html",
+      "IBM Computer networking": "https://www.ibm.com/think/topics/networking",
+      "University of Virginia, communication modes": "https://www.cs.virginia.edu/~cr4bd/3130/S2026/readings/bus.html",
+      "IBM Fiber Optic Information Transfer": "https://www.ibm.com/docs/en/systems-hardware/zsystems/3932-AGZ?topic=introduction-fiber-optic-information-transfer",
+      "IBM Network topology": "https://www.ibm.com/think/topics/network-topology",
+      "NIST bit and byte units": "https://physics.nist.gov/cuu/Units/binary.html",
+      "IETF RFC 1034": "https://www.rfc-editor.org/rfc/rfc1034",
+      "OpenStax Machine-Level Information Representation": "https://openstax.org/books/introduction-computer-science/pages/5-3-machine-level-information-representation",
+      "শিক্ষক বাতায়ন, লজিক গেট": "https://stage.teachers.gov.bd/content/details/1228377",
+      "শিক্ষক বাতায়ন, হাফ ও ফুল অ্যাডার": "https://teachers.gov.bd/index.php/content/details/1542246",
+      "WHATWG HTML element index": "https://html.spec.whatwg.org/multipage/indices.html#elements-3",
+      "WHATWG HTML image guidance": "https://html.spec.whatwg.org/dev/images.html",
+      "WHATWG HTML tables": "https://html.spec.whatwg.org/multipage/tables.html",
+      "WHATWG HTML URLs": "https://html.spec.whatwg.org/multipage/urls-and-fetching.html",
+      "WHATWG HTML label element": "https://html.spec.whatwg.org/multipage/forms.html#the-label-element",
+      "OpenStax Building C Programs": "https://openstax.org/books/introduction-computer-science/pages/4-2-building-c-programs",
+      "GNU C Language Manual": "https://www.gnu.org/software/c-intro-and-ref/manual/c-intro-and-ref.html",
+      "SQLite SELECT": "https://www.sqlite.org/lang_select.html",
+      "PostgreSQL Constraints": "https://www.postgresql.org/docs/current/ddl-constraints.html",
+      "SQLite Aggregate Functions": "https://www.sqlite.org/lang_aggfunc.html",
+      "SQLite INSERT": "https://www.sqlite.org/lang_insert.html",
+      "SQLite UPDATE": "https://www.sqlite.org/lang_update.html"
+    },
+    "curriculumOutline": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-nctb/2026/9/78491622-b852-466c-af8b-783718732428.pdf"
+  }
+}

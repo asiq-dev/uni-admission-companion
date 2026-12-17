@@ -1,6 +1,11 @@
 // Bump this name whenever app-shell files change. IndexedDB is not affected.
-const CACHE = 'admission-companion-v16';
+const CACHE = 'admission-companion-v18';
 const FILES = [
+  'css/exam.css', 'js/exam-session.js',
+  'js/components/bank-collections.js',
+  'data/belebele-reading.json', 'data/somajgyaan-study.json', 'js/services/study-notices.js',
+  'data/bangladesh-hsc-ict.json', 'data/bangladesh-general-knowledge.json',
+  'data/source-material/belebele-LICENSE_CC-BY-SA4.0', 'data/source-material/somajgyaan-dataset-card.md',
   'js/past-papers.js', 'data/past-papers.json', 'PAST_PAPERS.md',
   './', 'index.html', 'QUESTION_BANK.md', 'ADMISSION_TARGETS.md', 'QUESTION_SOURCES.md', 'manifest.json', 'css/styles.css', 'css/study.css',
   'js/theme-init.js', 'js/app.js', 'js/practice.js', 'js/examinations.js', 'js/bank.js',
@@ -14,9 +19,8 @@ const FILES = [
   'data/sociology-practice.json', 'data/sociology-practice-audit.json', 'data/ict-practice.json', 'data/ict-practice-audit.json',
   'data/source-material/sciq-LICENSE.txt', 'data/source-material/gsm8k-LICENSE', 'SUBJECT_COVERAGE.md',
   'data/bluck-bangla.json', 'data/bluck-bangla-audit.json', 'data/bangladesh-affairs.json', 'data/bangladesh-affairs-audit.json',
-  'data/international-history.json', 'data/international-history-audit.json', 'data/comparative-government.json', 'data/comparative-government-audit.json',
-  'data/english-vocabulary.json', 'data/english-vocabulary-audit.json', 'data/general-knowledge.json', 'data/general-knowledge-audit.json',
-  'data/source-material/wordnet-LICENSE.txt', 'data/source-material/countries-LICENSE',
+  'data/english-vocabulary.json', 'data/english-vocabulary-audit.json',
+  'data/source-material/wordnet-LICENSE.txt',
   'assets/vendor/bootstrap.min.css', 'assets/fonts/Inter.ttf', 'assets/fonts/NotoSansBengali.ttf',
   'assets/icons/icon.svg', 'assets/icons/icon-192.png', 'assets/icons/icon-512.png', 'data/sample-questions.json', 'data/sourced-practice.json', 'data/sourced-practice-audit.json', 'data/licensed-reading.json', 'data/licensed-reading-audit.json', 'data/source-material/bangla-mcq-attribution.txt',
 ];

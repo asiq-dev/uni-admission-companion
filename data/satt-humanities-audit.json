@@ -5,106 +5,13 @@
     "selection": "At most 30 selected individual public pages; each included question plus four options <=22 whitespace-delimited words. No source explanations copied.",
     "verification": "Source keys retained with locked editorial reviews; original university-paper/year claims NOT independently verified. Difficulty is uncalibrated.",
     "reuse": "Limited attributed excerpts for personal study; not a complete bank, an open-licence grant or blanket permission to redistribute Satt content.",
-    "included": 15,
+    "included": 12,
     "targetCounts": {
-      "ju": 3,
-      "gst": 9,
-      "nu": 3
+      "nu": 3,
+      "gst": 9
     }
   },
   "rows": [
-    {
-      "key": "ju-local-1",
-      "url": "https://sattacademy.com/mcq/নিচের-কোন-কবিতাংশটি-শুদ্ধ-20094",
-      "targetId": "ju",
-      "listingURL": "https://sattacademy.com/জাহাঙ্গীরনগর-বিশ্ববিদ্যালয়-c-ইউনিট-মানবিক-শিক্ষাবর্ষ-২০২৩-২৪-সেট-l/all/mcq-questions",
-      "status": "excluded",
-      "reason": "ValueError: Excerpt exceeds the selected short-item limit (26 words)."
-    },
-    {
-      "key": "ju-local-2",
-      "url": "https://sattacademy.com/mcq/আখতারুজ্জামান-ইলিয়াসের-গল্পগ্রন্থ-নয়-কোনটি",
-      "targetId": "ju",
-      "listingURL": "https://sattacademy.com/জাহাঙ্গীরনগর-বিশ্ববিদ্যালয়-c-ইউনিট-মানবিক-শিক্ষাবর্ষ-২০২৩-২৪-সেট-l/all/mcq-questions",
-      "status": "excluded",
-      "reason": "source_option_spelling_needs_review"
-    },
-    {
-      "key": "ju-local-3",
-      "url": "https://sattacademy.com/mcq/চতুর্দিকে-মানবিক-বাগান-কমলবন-হচ্ছে-তছনছ-এখানে-মানবিক-বাগান-বলতে-করি-কী-বুঝিয়েছেন",
-      "targetId": "ju",
-      "listingURL": "https://sattacademy.com/জাহাঙ্গীরনগর-বিশ্ববিদ্যালয়-c-ইউনিট-মানবিক-শিক্ষাবর্ষ-২০২৩-২৪-সেট-l/all/mcq-questions",
-      "status": "excluded",
-      "reason": "ValueError: Excerpt exceeds the selected short-item limit (33 words)."
-    },
-    {
-      "key": "ju-local-4",
-      "url": "https://sattacademy.com/mcq/আমি-কোনো-দিনই-কারুর-বাণীকে-বেদবাক্য-বলে-মেনে-নেব-না-যদি-তার-প্রাণে-তার-সাড়া-না-দ",
-      "targetId": "ju",
-      "listingURL": "https://sattacademy.com/জাহাঙ্গীরনগর-বিশ্ববিদ্যালয়-c-ইউনিট-মানবিক-শিক্ষাবর্ষ-২০২৩-২৪-সেট-l/all/mcq-questions",
-      "status": "excluded",
-      "reason": "ValueError: Excerpt exceeds the selected short-item limit (25 words)."
-    },
-    {
-      "key": "ju-local-5",
-      "url": "https://sattacademy.com/mcq/মানবকল্যাণ-অলৌকিক-কিছু-নয়-এ-এক-জাগতিক-মানবধর্ম-উক্তিটি-কে-করেছেন",
-      "targetId": "ju",
-      "listingURL": "https://sattacademy.com/জাহাঙ্গীরনগর-বিশ্ববিদ্যালয়-c-ইউনিট-মানবিক-শিক্ষাবর্ষ-২০২৩-২৪-সেট-l/all/mcq-questions",
-      "status": "included",
-      "questionId": "fa090badd6086cca88f38d12a0a378e589f7f2b843f2871c19f0ab08a2da922f",
-      "excerptWords": 22,
-      "sourceContentSHA256": "411c18835cc27ad95cd39ef9f4503ad0833c489ad42f2dfdff0ad3b7bfe0d98e",
-      "answer": "আবুল ফজল",
-      "listingTitle": "\n                                                JU C Unit  2024 MCQ Question Bank, Solution & PDF\n                                            "
-    },
-    {
-      "key": "ju-local-6",
-      "url": "https://sattacademy.com/mcq/প্রতিদান-কবিতার-সারকথা-কী",
-      "targetId": "ju",
-      "listingURL": "https://sattacademy.com/জাহাঙ্গীরনগর-বিশ্ববিদ্যালয়-c-ইউনিট-মানবিক-শিক্ষাবর্ষ-২০২৩-২৪-সেট-l/all/mcq-questions",
-      "status": "excluded",
-      "reason": "ValueError: Excerpt exceeds the selected short-item limit (27 words)."
-    },
-    {
-      "key": "ju-local-7",
-      "url": "https://sattacademy.com/mcq/পোলা-মাইনষের-মাথায়-একটা-বদ-খেয়াল-ঢুকছেতা-নিয়ে-আর-কী-কমু-মজিদের-মতে-এই-বদ-খেয়াল-হ",
-      "targetId": "ju",
-      "listingURL": "https://sattacademy.com/জাহাঙ্গীরনগর-বিশ্ববিদ্যালয়-c-ইউনিট-মানবিক-শিক্ষাবর্ষ-২০২৩-২৪-সেট-l/all/mcq-questions",
-      "status": "excluded",
-      "reason": "ValueError: Excerpt exceeds the selected short-item limit (37 words)."
-    },
-    {
-      "key": "ju-local-8",
-      "url": "https://sattacademy.com/mcq/পদ্মাকর-শব্দের-উচ্চারণ",
-      "targetId": "ju",
-      "listingURL": "https://sattacademy.com/জাহাঙ্গীরনগর-বিশ্ববিদ্যালয়-c-ইউনিট-মানবিক-শিক্ষাবর্ষ-২০২৩-২৪-সেট-l/all/mcq-questions",
-      "status": "excluded",
-      "reason": "ValueError: Not exactly four distinct text options."
-    },
-    {
-      "key": "ju-local-9",
-      "url": "https://sattacademy.com/mcq/নিচের-কোন-বানানগুচ্ছ-শুদ্ধ-50990",
-      "targetId": "ju",
-      "listingURL": "https://sattacademy.com/জাহাঙ্গীরনগর-বিশ্ববিদ্যালয়-c-ইউনিট-মানবিক-শিক্ষাবর্ষ-২০২৩-২৪-সেট-l/all/mcq-questions",
-      "status": "included",
-      "questionId": "761b5eee008cd051fbb59bfc615f8dae746507f263c94002ed06aa35b678934d",
-      "excerptWords": 16,
-      "sourceContentSHA256": "8e5abcb9a591a7055d4c5b5b150bff6c87c9843a593c39d74a178f67c67a7f50",
-      "answer": "মন্ত্রিত্ব, লুণ্ঠন, কণ্টক",
-      "listingTitle": "\n                                                JU C Unit  2024 MCQ Question Bank, Solution & PDF\n                                            "
-    },
-    {
-      "key": "ju-local-10",
-      "url": "https://sattacademy.com/mcq/chequeএর-পারিভাষিক-শব্দ-কোনটি",
-      "targetId": "ju",
-      "listingURL": "https://sattacademy.com/জাহাঙ্গীরনগর-বিশ্ববিদ্যালয়-c-ইউনিট-মানবিক-শিক্ষাবর্ষ-২০২৩-২৪-সেট-l/all/mcq-questions",
-      "status": "included",
-      "questionId": "31ca9f35f4d8d93f89beb7ee3e068d2915297dd05fdc9a432167a2da579a11a1",
-      "excerptWords": 9,
-      "sourceContentSHA256": "8d08cf41d840fc60e909dbadf5567231a33cdab05788bf93a66811b4385c84b1",
-      "answer": "টাকা-উত্তোলনপত্র",
-      "listingTitle": "\n                                                JU C Unit  2024 MCQ Question Bank, Solution & PDF\n                                            "
-    },
     {
       "key": "gst-local-1",
       "url": "https://sattacademy.com/mcq/প্রমিত-বাংলা-বানানরীতি-অনুযায়ী-শুদ্ধ-রূপ-কোনটি",

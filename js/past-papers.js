@@ -1,9 +1,10 @@
-import { all, setting } from './services/db.js';
+import { all } from './services/db.js';
 import { importQuestions, validateQuestions } from './services/questions.js';
+import { isStudyQuestion } from './services/admissions.js';
 import { questionMetadata, questionLanguage } from './components/question-filters.js';
 import { escapeHTML as e } from './components/ui.js';
 import { mountPractice } from './practice.js';
-import { mountExams } from './examinations.js';
+import { mountExamSetup } from './examinations.js';
 
 const external = (url,label) => /^https?:\/\//.test(url || '') ? `<a class="text-link" href="${e(url)}" target="_blank" rel="noopener noreferrer">${e(label)} ↗</a>` : '';
 
@@ -12,8 +13,9 @@ export async function mountPastPapers(container,data,admissions,isCurrent=()=>tr
   if(!response.ok) throw new Error('Past-paper catalogue unavailable. Reopen online to finish the app update.');
   const catalog=await response.json();
   if(!isCurrent())return ()=>{};
-  let questions=data.questions,stop=()=>{},revision=0;
-  container.innerHTML=`<section class="panel p-4"><p class="muted">জাবি · গুচ্ছ · জাতীয় বিশ্ববিদ্যালয় — মানবিক</p><p class="mt-2">Browse the last ten examination years (${catalog.firstYear}–${catalog.lastYear}). Academic sessions and exam years can differ. This is a growing catalogue, not a complete ten-year archive: only 15 selected source excerpts are bundled so far. Full papers and original keys have not been authenticated.</p><div class="form-grid mt-3"><div><label class="form-label" for="papers-target">University</label><select class="form-select" id="papers-target">${catalog.targets.map(t=>`<option value="${e(t.id)}">${e(t.name)}</option>`).join('')}</select></div><div><label class="form-label" for="papers-year">Examination year</label><select class="form-select" id="papers-year">${Array.from({length:catalog.lastYear-catalog.firstYear+1},(_,i)=>catalog.lastYear-i).map(y=>`<option value="${y}">${y}</option>`).join('')}</select></div></div><p class="form-text" id="papers-scope"></p><div class="button-row mt-3" id="papers-years" aria-label="Ten-year coverage"></div><p class="form-text">A saved question's year is a source claim unless independently verified. Selecting a year never borrows another year's questions.</p></section><section class="panel p-4 mt-4" id="papers-results"></section><div id="papers-study" class="mt-4"></div>`;
+  let questions=data.questions,revision=0;
+  const excerptCount = catalog.papers.reduce((count, paper) => count + paper.questionIds.length, 0);
+  container.innerHTML=`<section class="panel p-4"><p class="muted" lang="bn">জাতীয় বিশ্ববিদ্যালয় · গুচ্ছ — মানবিক</p><p class="mt-2">Browse examination years ${catalog.firstYear}–${catalog.lastYear}. The catalogue includes ${excerptCount} selected source excerpts. Examination years and academic sessions are listed separately. Full papers and original keys have not been authenticated.</p><div class="form-grid mt-3"><div><label class="form-label" for="papers-target">University</label><select class="form-select" id="papers-target">${catalog.targets.map(t=>`<option value="${e(t.id)}">${e(t.name)}</option>`).join('')}</select></div><div><label class="form-label" for="papers-year">Examination year</label><select class="form-select" id="papers-year">${Array.from({length:catalog.lastYear-catalog.firstYear+1},(_,i)=>catalog.lastYear-i).map(y=>`<option value="${y}">${y}</option>`).join('')}</select></div></div><p class="form-text" id="papers-scope"></p><div class="button-row mt-3" id="papers-years" aria-label="Ten-year coverage"></div><p class="form-text">A saved question's year is a source claim unless independently verified. Selecting a year never borrows another year's questions.</p></section><section class="panel p-4 mt-4" id="papers-results"></section><div id="papers-study" class="mt-4"></div>`;
   const target=container.querySelector('#papers-target'),year=container.querySelector('#papers-year');
   const results=container.querySelector('#papers-results'),study=container.querySelector('#papers-study');
   const selectedPapers=()=>catalog.papers.filter(p=>p.targetId===target.value&&p.examYear===Number(year.value));
@@ -23,7 +25,7 @@ export async function mountPastPapers(container,data,admissions,isCurrent=()=>tr
     return questions.filter(q=>refs.has(q.id)||(q.previousYears||[]).some(link=>link.targetId===target.value&&link.examYear===y&&link.group==='Humanities'));
   };
   const render=()=>{
-    stop();stop=()=>{};revision++;study.replaceChildren();
+    revision++;study.replaceChildren();
     const t=catalog.targets.find(t=>t.id===target.value),papers=selectedPapers(),gap=gapFor(Number(year.value)),pool=poolFor(Number(year.value));
     container.querySelector('#papers-scope').textContent=t.scope;
     container.querySelector('#papers-years').innerHTML=Array.from({length:10},(_,i)=>catalog.lastYear-i).map(y=>{
@@ -40,27 +42,22 @@ export async function mountPastPapers(container,data,admissions,isCurrent=()=>tr
         const r=await fetch(p.bundle);if(!r.ok)throw Error('Local excerpt pack unavailable. Finish the app update online and retry.');
         const validated=await validateQuestions(await r.json());const ids=new Set(p.questionIds);const chosen=validated.filter(q=>ids.has(q.id));
         if(chosen.length!==ids.size)throw Error('Selection/source mismatch. Nothing imported.');
-        const outcome=await importQuestions(chosen);questions=await all('questions');
+        const outcome=await importQuestions(chosen);questions=(await all('questions')).filter(isStudyQuestion);
         if(!isCurrent()||token!==revision)return;
         render();results.querySelector(`[data-paper-import-status="${p.id}"]`).textContent=`Imported ${outcome.imported}; skipped ${outcome.duplicates} duplicates. Existing progress preserved.`;
       }catch(error){if(isCurrent()&&token===revision){status.textContent=error.message;button.disabled=false;}}
     });
     results.querySelector('#papers-practice')?.addEventListener('click',async()=>{
-      const token=revision;
+      const token=++revision;
       const [bookmarks,progress]=await Promise.all([all('bookmarks'),all('progress')]);
       if(token!==revision||!isCurrent())return;
-      stop();stop=()=>{};mountPractice(study,{...data,bookmarks,progress,questions:pool},'all','',admissions);study.scrollIntoView({behavior:'smooth',block:'start'});
+      mountPractice(study,{...data,bookmarks,progress,questions:pool},'all','',admissions);study.scrollIntoView({behavior:'smooth',block:'start'});
     });
     results.querySelector('#papers-test')?.addEventListener('click',async()=>{
-      const token=revision;
-      if(await setting('activeExam',null)){if(token===revision&&isCurrent())study.innerHTML='<p class="feature-note">An existing test is active. <a href="#/examinations">Resume or submit it in Examinations</a> before starting another. Its questions and deadline have been preserved.</p>';return;}
-      if(token!==revision||!isCurrent())return;
-      stop();stop=()=>{};
-      const dispose=await mountExams(study,pool,()=>isCurrent()&&token===revision,admissions);
-      if(token!==revision||!isCurrent()){dispose();return;}
-      stop=dispose;
-      const count=study.querySelector('#exam-count');if(count)count.value=String(Math.min(20,pool.length));
-      study.scrollIntoView({behavior:'smooth',block:'start'});
+      const token=++revision;
+      const inYear=()=>isCurrent()&&token===revision;
+      await mountExamSetup(study,pool,{isCurrent:inYear,admissions,scopeLabel:`${t.name} · ${year.value}`,initialCount:20});
+      if(inYear())study.scrollIntoView({behavior:'smooth',block:'start'});
     });
   };
   const chooseAvailableYear=()=>{
@@ -69,5 +66,5 @@ export async function mountPastPapers(container,data,admissions,isCurrent=()=>tr
   };
   target.onchange=()=>{chooseAvailableYear();render();};year.onchange=render;
   container.querySelector('#papers-years').onclick=event=>{const button=event.target.closest('[data-paper-year]');if(button){year.value=button.dataset.paperYear;render();}};
-  chooseAvailableYear();render();return ()=>{revision++;stop();};
+  chooseAvailableYear();render();return ()=>{revision++;};
 }

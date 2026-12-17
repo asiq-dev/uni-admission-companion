@@ -1,4 +1,5 @@
 import { escapeHTML as e } from './ui.js';
+import { isRetiredTarget } from '../services/admissions.js';
 
 const FIELDS = [['collection','Question collection'], ['chapter','Chapter'], ['topic','Topic'], ['university','University'], ['admissionUnit','Admission unit'], ['examYear','Examination year'], ['difficulty','Difficulty'], ['language','Language']];
 const label = value => ({bn:'বাংলা', en:'English', mixed:'Bangla & English'}[value] || value);
@@ -31,10 +32,18 @@ export function questionMetadata(question) {
   const metadata = [question.collection ? `Collection: ${question.collection}` : '', question.chapter, question.topic, question.university, question.admissionUnit, question.examYear, question.difficulty,
     question.source ? `Source: ${question.source}` : 'Source: not recorded',
     question.common ? 'Common preparation' : '',
-    ...(question.admissionTargets || []).map(link => `Preparation: ${link.targetId.toUpperCase()} ${link.unit || ''} ${link.group || ''}`),
-    ...(question.previousYears || []).map(link => `Previous-year record: ${link.targetId.toUpperCase()} ${link.unit || ''} ${link.group || ''} ${link.examYear}; ${link.source}`),
+    ...(question.admissionTargets || []).filter(link => !isRetiredTarget(link.targetId)).map(link => `Preparation: ${link.targetId.toUpperCase()} ${link.unit || ''} ${link.group || ''}`),
+    ...(question.previousYears || []).filter(link => !isRetiredTarget(link.targetId)).map(link => `Previous-year record: ${link.targetId.toUpperCase()} ${link.unit || ''} ${link.group || ''} ${link.examYear}; ${link.source}`),
   ].filter(Boolean).join(' · ');
   return metadata.split(/(https?:\/\/[^\s<>"']+)/g).map(part => /^https?:\/\//.test(part)
     ? `<a href="${e(part)}" target="_blank" rel="noopener noreferrer">${e(part)}</a>` : e(part)).join('');
 }
 export const questionLanguage = question => ['bn','en'].includes(question.language) ? question.language : '';
+
+export function questionParts(text) {
+  for (const divider of ['\n\nপ্রশ্ন: ', '\n\nQuestion: ']) {
+    const split = text.lastIndexOf(divider);
+    if (split > 0) return {passage:text.slice(0, split), prompt:text.slice(split + divider.length)};
+  }
+  return {passage:'', prompt:text};
+}

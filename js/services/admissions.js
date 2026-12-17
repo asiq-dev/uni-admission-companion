@@ -3,11 +3,27 @@ import { SUBJECTS } from './subjects.js';
 
 // Preparation categories only. No eligibility, unit names or exam rules are assumed.
 export const DEFAULT_ADMISSIONS = {version:1, targets:[
-  {id:'ju', name:'Jahangirnagar University (JU)', units:[], groups:['Humanities','Science','Business Studies']},
-  {id:'gst', name:'GST Integrated Admission System', units:[], groups:['Humanities','Science','Business Studies']},
   {id:'nu', name:'National University (NU)', units:[], groups:['Humanities','Science','Business Studies']},
-  {id:'other', name:'Other universities', units:[], groups:['Humanities','Science','Business Studies']},
+  {id:'gst', name:'GST Integrated Admission System', units:[], groups:['Humanities','Science','Business Studies']},
 ], patterns:[]};
+const priorityIds = DEFAULT_ADMISSIONS.targets.map(target => target.id);
+const retiredNames = ['ju', 'jahangirnagar university', 'jahangirnagar university (ju)', 'জাবি', 'জাহাঙ্গীরনগর বিশ্ববিদ্যালয়'];
+const retiredCollections = new Set([
+  'Countries — supplementary world geography',
+  'OpenStax — published U.S. History practice',
+  'OpenStax — published American Government 3e practice',
+]);
+const normalizedName = name => (name || '').trim().normalize('NFC').toLowerCase();
+const isRetiredName = name => retiredNames.some(retired => normalizedName(retired) === normalizedName(name));
+
+export const isRetiredTarget = id => id === 'ju';
+
+export function isStudyQuestion(question) {
+  if (retiredCollections.has(question.collection)) return false;
+  const links = [...(question.admissionTargets || []), ...(question.previousYears || [])];
+  if (question.common || links.some(link => !isRetiredTarget(link.targetId)) || legacyTarget(question, DEFAULT_ADMISSIONS)) return true;
+  return !isRetiredName(question.university) && !links.some(link => isRetiredTarget(link.targetId));
+}
 const str = (value, max = 200) => typeof value === 'string' && value.length <= max;
 const nonempty = value => str(value) && value.trim().length > 0;
 const idOK = value => typeof value === 'string' && /^[a-z0-9][a-z0-9-]{0,59}$/.test(value);
@@ -19,10 +35,10 @@ export function validateMarking(exam) {
   if (exam.admission != null) check(exam.admission && ['targetId','targetName','unit','group','patternId','patternName','session','source'].every(key => str(exam.admission[key],key === 'source' ? 1000 : 200)), 'Invalid saved admission context.');
 }
 export function validateAdmissionConfig(config) {
-  check(config?.version === 1 && Array.isArray(config.targets) && config.targets.length >= 4 && config.targets.length <= 50 && Array.isArray(config.patterns) && config.patterns.length <= 200, 'Provide version 1, 4–50 targets, and up to 200 patterns.');
+  check(config?.version === 1 && Array.isArray(config.targets) && config.targets.length >= 2 && config.targets.length <= 50 && Array.isArray(config.patterns) && config.patterns.length <= 200, 'Provide version 1, 2–50 targets, and up to 200 patterns.');
   check(new Set(config.targets.map(target => target?.id)).size === config.targets.length, 'Target IDs must be unique.');
   for (const target of config.targets) check(target && idOK(target.id) && nonempty(target.name) && ['units','groups'].every(key => Array.isArray(target[key]) && target[key].length <= 100 && target[key].every(nonempty) && new Set(target[key]).size === target[key].length), 'Each target needs id, name, units[] and groups[] with unique nonblank values.');
-  check(['ju','gst','nu','other'].every(id => config.targets.some(target => target.id === id)), 'Keep the ju, gst, nu and other target IDs; add more targets as needed.');
+  check(priorityIds.every(id => config.targets.some(target => target.id === id && !isRetiredName(target.name))), 'Keep the nu and gst target IDs; add more targets as needed.');
   check(new Set(config.patterns.map(pattern => pattern?.id)).size === config.patterns.length, 'Pattern IDs must be unique.');
   for (const pattern of config.patterns) {
     const target = config.targets.find(target => target.id === pattern?.targetId);
@@ -34,7 +50,14 @@ export function validateAdmissionConfig(config) {
     for (const section of pattern.sections) check(section && SUBJECTS.includes(section.subject) && Number.isInteger(section.count) && section.count > 0 && section.count <= 10000 && (section.correctMarks == null || marksOK(section.correctMarks) && section.correctMarks > 0) && (section.wrongPenalty == null || marksOK(section.wrongPenalty)), 'Sections need a supported subject, count and optional valid marking overrides.');
     check(pattern.sections.reduce((sum, section) => sum + section.count,0) <= 10000, 'A pattern may contain at most 10,000 questions.');
   }
-  return config;
+  // Older configurations remain valid. Only currently offered targets appear in setup.
+  const targets = config.targets.filter(target => !isRetiredTarget(target.id) && !isRetiredName(target.name));
+  const priorities = priorityIds.map(id => targets.find(target => target.id === id));
+  return {
+    ...config,
+    targets:[...priorities, ...targets.filter(target => !priorityIds.includes(target.id))],
+    patterns:config.patterns.filter(pattern => targets.some(target => target.id === pattern.targetId)),
+  };
 }
 export const admissionConfig = async () => validateAdmissionConfig(await setting('admissionConfig', DEFAULT_ADMISSIONS));
 
@@ -59,19 +82,20 @@ export function mergedLinks(original, incoming) {
   validateQuestionLinks(result);
   return result;
 }
-const aliases = {ju:['ju','jahangirnagar university','জাহাঙ্গীরনগর বিশ্ববিদ্যালয়','জাহাঙ্গীরনগর বিশ্ববিদ্যালয়'],gst:['gst','gst integrated admission system','গুচ্ছ'],nu:['nu','national university','জাতীয় বিশ্ববিদ্যালয়','জাতীয় বিশ্ববিদ্যালয়']};
+const aliases = {gst:['gst','gst integrated admission system','গুচ্ছ'],nu:['nu','national university','জাতীয় বিশ্ববিদ্যালয়','জাতীয় বিশ্ববিদ্যালয়']};
 export function legacyTarget(question, config) {
   const name = question.university?.normalize('NFC').trim().toLowerCase();
   return config.targets.find(target => target.name.normalize('NFC').toLowerCase() === name || aliases[target.id]?.some(alias => alias.normalize('NFC') === name))?.id;
 }
 export function questionOccurrences(question, config) {
-  const result = [...(question.previousYears || [])];
+  const result = (question.previousYears || []).filter(link => !isRetiredTarget(link.targetId));
   const targetId = legacyTarget(question,config);
   if (targetId && !question.isSample && question.examYear && question.source) result.push({targetId,unit:question.admissionUnit || '',group:'',examYear:question.examYear,source:question.source});
   return result;
 }
 export function targetMatches(question, selection, config) {
   const {targetId,unit='',group='',previousOnly=false,year=''} = selection;
+  if (isRetiredTarget(targetId)) return false;
   if (!targetId && !previousOnly) return true; // Existing all-bank flows retain all legacy questions.
   const matches = (link, allowBlank) => (!targetId || link.targetId === targetId) && (!unit || link.unit === unit || allowBlank && !link.unit) && (!group || link.group === group || allowBlank && !link.group);
   if (previousOnly) return questionOccurrences(question,config).some(link => matches(link,false) && (!year || String(link.examYear) === year));

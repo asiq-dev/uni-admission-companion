@@ -23,7 +23,7 @@ export async function validateQuestions(input, onProgress = () => {}) {
     const fail = message => errors.push(`Question ${index + 1}: ${message}`);
     if (!row || typeof row !== 'object' || Array.isArray(row)) { fail('must be an object.'); continue; }
     const subject = SUBJECTS.find(name => normalize(name) === normalize(String(row.subject ?? '')));
-    if (!subject) fail('subject must match one of the eight supported subjects.');
+    if (!subject) fail('subject must match one of the supported subjects.');
     if (!text(row.question)) fail('question must be a non-empty string (max 3000 characters).');
     if (!Array.isArray(row.options) || row.options.length !== 4 || !row.options.every(option => text(option, 1000)) || new Set(row.options.map(option => typeof option === 'string' ? normalize(option) : '')).size !== 4) fail('provide exactly four different non-empty options.');
     if (!Number.isInteger(row.correctAnswer) || row.correctAnswer < 0 || row.correctAnswer > 3) fail('correctAnswer must be an integer from 0 to 3.');

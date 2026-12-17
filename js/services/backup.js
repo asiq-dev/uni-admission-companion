@@ -4,6 +4,7 @@ import { validateQuestions, SUBJECTS } from './questions.js';
 import { scoreExam } from './exams.js';
 import { BANK_NOTICES } from './bank-notices.js';
 import { SUBJECT_NOTICES } from './subject-notices.js';
+import { STUDY_NOTICES } from './study-notices.js';
 const STORES = ['questions', 'history', 'bookmarks', 'exams', 'progress', 'settings'];
 const digest = async data => Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256', new TextEncoder().encode(JSON.stringify(data)))), byte => byte.toString(16).padStart(2, '0')).join('');
 const check = condition => { if (!condition) throw new Error('Invalid or damaged backup. Nothing was restored.'); };
@@ -21,7 +22,7 @@ export async function createBackup() {
       request.onsuccess = () => { stores[name] = request.result; };
     }
   });
-  return { app:'admission-companion', version:1, createdAt:new Date().toISOString(), stores, checksum:await digest(stores), notices:{...BANK_NOTICES,...SUBJECT_NOTICES} };
+  return { app:'admission-companion', version:1, createdAt:new Date().toISOString(), stores, checksum:await digest(stores), notices:{...BANK_NOTICES, ...SUBJECT_NOTICES, ...STUDY_NOTICES} };
 }
 export async function validateBackup(backup) {
   check(backup?.app === 'admission-companion' && backup.version === 1 && backup.stores);

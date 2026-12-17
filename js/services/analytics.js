@@ -7,7 +7,8 @@ export function summarize(history, questions, exams) {
     const answers = history.filter(answer => answer.subject === subject);
     const right = answers.filter(answer => answer.correct).length;
     const bank = questions.filter(question => question.subject === subject);
-    const attempted = new Set(answers.map(answer => answer.questionId)).size;
+    const activeIds = new Set(bank.map(question => question.id));
+    const attempted = new Set(answers.filter(answer => activeIds.has(answer.questionId)).map(answer => answer.questionId)).size;
     return { subject, total: answers.length, correct: right, accuracy: answers.length ? Math.round(right / answers.length * 100) : null,
       attempted, available: bank.length, coverage: bank.length ? Math.round(attempted / bank.length * 100) : 0 };
   });

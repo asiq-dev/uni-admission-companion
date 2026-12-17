@@ -1,12 +1,11 @@
 # Bangladeshi Humanities admission sources
 
-Checked 17 November 2026. This shortlist prioritises Bangladeshi admission teaching and question banks for JU, GST and NU. It records what publishers publicly list; it does not certify their teaching quality, question accuracy, historical examination claims, current eligibility rules or redistribution rights. Courses can change. No enrolment, payment, login, message to a publisher or new question import was performed during this review. Existing student data and banks remain unchanged.
+Checked 17 November 2026. This shortlist prioritises Bangladeshi admission teaching and question banks for NU and GST. It records what publishers publicly list; it does not certify their teaching quality, question accuracy, historical examination claims, current eligibility rules or redistribution rights. Courses can change.
 
 ## Courses and teaching
 
 | Provider | Relevant public page | Why it matches this preparation |
 | --- | --- | --- |
-| I Education | [JU B/C/E foundation](https://ieducationbd.com/courses/jahangirnagar-university-admission-preparation-foundation-course-ju-b-c-e-unit) | Listed as free at review; Bangla, English, GK and Math/IQ, with JU question-solving classes. A course listing is not confirmation of official unit eligibility or marking rules. |
 | I Education | [GST ICU Batch — Humanities](https://ieducationbd.com/courses/gst-icu-batch) | Publisher describes GST/NU/DCU preparation with Bangla, English, Bangladesh/international GK and foundational ICT, economics, geography, civics, social work and history. Paid course; do not infer that buying access permits exporting its question bank. |
 | Focus | [Course catalogue](https://focusonlinebd.com/) | Lists Humanities B-unit, online post-result/exam offerings and model tests. The specifically inspected [Humanities B-unit page](https://focusonlinebd.com/course/manbik-bivag-b-unit-69) is labelled **offline**, so do not mistake it for a fully online course. Confirm the appropriate delivery mode and session with the provider. |
 | UCC | [Varsity Kha/unit-change + cluster programme](https://www.uccgroup.com.bd/coursesdetails/3) | Lists regular classes, solution classes, tests and model tests for this group. Some explanatory text refers to older university unit structures; check actual session coverage instead of treating the page as current university rules. |
@@ -17,7 +16,6 @@ These are source candidates for local subject coverage and teacher-led solutions
 
 | Target | Pages | What was actually checked |
 | --- | --- | --- |
-| JU | [Satt Academy](https://sattacademy.com/admission/jahangirnagar-university), [Fahim's GK](https://fahimsgk.com/question-bank/orgs/jahangirnagar-university), [Practiceclub](https://www.practiceclub.net/jahangirnagar-university-prev-question.list/4) | Public JU listings exist. Fahim's GK lists B/C-unit sets and practice controls. Practiceclub lists numerous papers; one selected exam-sheet URL could not be retrieved through the research browser, so answer access was not certified. Listed years/sets remain third-party claims unless matched against original papers. |
 | GST | [Satt Academy GST](https://sattacademy.com/admission/gucch-biswbidzalygst), [Satt B-unit example](https://sattacademy.com/b-unit-%E0%A6%AE%E0%A6%BE%E0%A6%A8%E0%A6%AC%E0%A6%BF%E0%A6%95-%E0%A7%A8%E0%A7%A6%E0%A7%A8%E0%A7%A8-%E0%A7%A8%E0%A7%A6%E0%A7%A8%E0%A7%A9-20-05-2023/mcq), [Somadhan GST B](https://somadhan.app/admission-questions/university/gst-b) | Humanities-specific pages exist. Somadhan exposes questions/options publicly but explicitly asks for login to see answers/explanations. The visible questions alone are insufficient for a source-keyed offline import. |
 | NU | [Satt Academy NU](https://sattacademy.com/admission/national-university), [NCTBBook NU 2024–25 downloads](https://nctbbook.com/nu-question-bank-2024-2025/) | NU listings exist. NCTBBook links separate Humanities/Science/Commerce files on Google Drive. NCTBBook is a third-party source here; its name does not authenticate it as the government textbook board or NU. The linked Humanities file was not imported or verified against an original paper. |
 

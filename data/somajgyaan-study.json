@@ -1,0 +1,1022 @@
+{
+  "questions": [
+    {
+      "subject": "আন্তর্জাতিক বিষয়াবলি",
+      "collection": "SOMAJGYAAN — reviewed Bangladesh studies and GK",
+      "chapter": "বাংলাদেশ ও সাধারণ জ্ঞান",
+      "topic": "দক্ষিণ এশিয়ার ইতিহাস",
+      "question": "বাবর উপমহাদেশে মুঘল সাম্রাজ্যের প্রতিষ্ঠা করেন -",
+      "options": [
+        "১৫১৬ সালে",
+        "১৫২২ সালে",
+        "১৫২৬ সালে",
+        "১৫২৮ সালে"
+      ],
+      "correctAnswer": 2,
+      "explanation": "১৫২৬ সালের প্রথম পানিপথের যুদ্ধে বাবর দিল্লির সুলতান ইব্রাহিম লোদিকে পরাজিত করেন। এই বিজয় উপমহাদেশে মুঘল শাসন প্রতিষ্ঠার সূচনা করে।",
+      "source": "SOMAJGYAAN bqad2025_small.csv record 3 (dataset card: MIT). Published key checked against the linked reference. Supplementary study. Dataset: https://huggingface.co/datasets/farihashifa/SOMAJGYAAN · Answer reference: https://panipat.gov.in/first-battle/",
+      "language": "bn",
+      "difficulty": "easy",
+      "examYear": null,
+      "university": "",
+      "admissionUnit": "",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "isSample": false
+    },
+    {
+      "subject": "আন্তর্জাতিক বিষয়াবলি",
+      "collection": "SOMAJGYAAN — reviewed Bangladesh studies and GK",
+      "chapter": "বাংলাদেশ ও সাধারণ জ্ঞান",
+      "topic": "সমুদ্র অভিযান",
+      "question": "কোন পর্তুগিজ নাবিক প্রথম সমুদ্রপথে ভারতীয় উপমহাদেশে আসেন?",
+      "options": [
+        "ভাস্কো-ডা-গামা",
+        "ক্যাপ্টেন হকিন্স",
+        "স্যার টমাস রো",
+        "জব চার্নক"
+      ],
+      "correctAnswer": 0,
+      "explanation": "ভাস্কো-দা-গামার নেতৃত্বে পর্তুগিজ নৌবহর ১৪৯৮ সালে ভারতের কালিকটে পৌঁছায়। এই অভিযানে পর্তুগাল ও ভারতের মধ্যকার সমুদ্রপথ প্রতিষ্ঠিত হয়।",
+      "source": "SOMAJGYAAN bqad2025_small.csv record 5 (dataset card: MIT). Published key checked against the linked reference. Supplementary study. Dataset: https://huggingface.co/datasets/farihashifa/SOMAJGYAAN · Answer reference: https://www.panteaonacional.gov.pt/en/homenageados/vasco-da-gama",
+      "language": "bn",
+      "difficulty": "easy",
+      "examYear": null,
+      "university": "",
+      "admissionUnit": "",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "isSample": false
+    },
+    {
+      "subject": "বাংলাদেশ বিষয়াবলি",
+      "collection": "SOMAJGYAAN — reviewed Bangladesh studies and GK",
+      "chapter": "বাংলাদেশ ও সাধারণ জ্ঞান",
+      "topic": "মুজিবনগর সরকার",
+      "question": "মুজিবনগর সরকারের প্রধানমন্ত্রীর নাম কী?",
+      "options": [
+        "এ. কে খোন্দকার",
+        "সৈয়দ নজরুল ইসলাম",
+        "তাজউদ্দিন আহমদ",
+        "মনসুর আলী"
+      ],
+      "correctAnswer": 2,
+      "explanation": "১৯৭১ সালের মুজিবনগর সরকারের প্রধানমন্ত্রী ছিলেন তাজউদ্দীন আহমদ। সৈয়দ নজরুল ইসলাম উপরাষ্ট্রপতি ছিলেন এবং রাষ্ট্রপতির অনুপস্থিতিতে ভারপ্রাপ্ত রাষ্ট্রপতির দায়িত্ব পালন করেন।",
+      "source": "SOMAJGYAAN bqad2025_small.csv record 8 (dataset card: MIT). Published key checked against the linked reference. Supplementary study. Dataset: https://huggingface.co/datasets/farihashifa/SOMAJGYAAN · Answer reference: https://en.banglapedia.org/index.php?title=Mujibnagar_Government",
+      "language": "bn",
+      "difficulty": "easy",
+      "examYear": null,
+      "university": "",
+      "admissionUnit": "",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "isSample": false
+    },
+    {
+      "subject": "বাংলাদেশ বিষয়াবলি",
+      "collection": "SOMAJGYAAN — reviewed Bangladesh studies and GK",
+      "chapter": "বাংলাদেশ ও সাধারণ জ্ঞান",
+      "topic": "পূর্ব বাংলার রাজনীতি",
+      "question": "আওয়ামী মুসলিম লীগের জন্ম হয় কখন?",
+      "options": [
+        "১৯৪৮ সালের ৪ জানুয়ারি",
+        "১৯৪৯ সালের ২৩ জুন",
+        "১৯৫২ সালের ২৬ ফেব্রুয়ারি",
+        "১৯৫২ সালের ২৮ ফেব্রুয়ারি"
+      ],
+      "correctAnswer": 1,
+      "explanation": "ঢাকার রোজ গার্ডেনে ২৩ জুন ১৯৪৯ সালে পূর্ব পাকিস্তান আওয়ামী মুসলিম লীগ গঠিত হয়। পরে দলের নাম থেকে ‘মুসলিম’ শব্দটি বাদ দেওয়া হয়।",
+      "source": "SOMAJGYAAN bqad2025_small.csv record 15 (dataset card: MIT). Published key checked against the linked reference. Supplementary study. Dataset: https://huggingface.co/datasets/farihashifa/SOMAJGYAAN · Answer reference: https://en.banglapedia.org/index.php/Bangladesh_Awami_League",
+      "language": "bn",
+      "difficulty": "easy",
+      "examYear": null,
+      "university": "",
+      "admissionUnit": "",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "isSample": false
+    },
+    {
+      "subject": "বাংলাদেশ বিষয়াবলি",
+      "collection": "SOMAJGYAAN — reviewed Bangladesh studies and GK",
+      "chapter": "বাংলাদেশ ও সাধারণ জ্ঞান",
+      "topic": "বঙ্গভঙ্গ ও স্বদেশী আন্দোলন",
+      "question": "স্বদেশী আন্দোলন পরিচালিত হয়েছিল কাদের বিরুদ্ধে?",
+      "options": [
+        "মুসলিম লীগের বিরুদ্ধে",
+        "কংগ্রেসের বিরুদ্ধে",
+        "ব্রিটিশ সরকারের বিরুদ্ধে",
+        "মুসলিম লীগ ও ব্রিটিশের বিরুদ্ধে"
+      ],
+      "correctAnswer": 2,
+      "explanation": "১৯০৫ সালে ব্রিটিশ ঔপনিবেশিক সরকারের বঙ্গভঙ্গের সিদ্ধান্তের প্রতিবাদে স্বদেশী আন্দোলন জোরদার হয়। ব্রিটিশ পণ্য বর্জন ও দেশীয় পণ্য ব্যবহারের মাধ্যমে আন্দোলনকারীরা সেই নীতির বিরোধিতা করেন।",
+      "source": "SOMAJGYAAN bqad2025_small.csv record 17 (dataset card: MIT). Published key checked against the linked reference. Supplementary study. Dataset: https://huggingface.co/datasets/farihashifa/SOMAJGYAAN · Answer reference: https://en.banglapedia.org/index.php?title=Partition_of_Bengal%2C_1905",
+      "language": "bn",
+      "difficulty": "easy",
+      "examYear": null,
+      "university": "",
+      "admissionUnit": "",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "isSample": false
+    },
+    {
+      "subject": "বাংলাদেশ বিষয়াবলি",
+      "collection": "SOMAJGYAAN — reviewed Bangladesh studies and GK",
+      "chapter": "বাংলাদেশ ও সাধারণ জ্ঞান",
+      "topic": "মুক্তিযুদ্ধ",
+      "question": "ঢাকায় গণহত্যা শুরু হয় কী নামে?",
+      "options": [
+        "অপারেশন সার্চলাইট",
+        "অপারেশন রেবল হান্ট",
+        "অপারেশন ক্লিনহার্ট",
+        "অপারেশন ডেজার্ট স্ট্রম"
+      ],
+      "correctAnswer": 0,
+      "explanation": "১৯৭১ সালের ২৫ মার্চ রাতে পাকিস্তানি বাহিনীর সামরিক অভিযানের সাংকেতিক নাম ছিল অপারেশন সার্চলাইট। ঢাকার রাজারবাগ পুলিশ লাইনস ছিল সেই রাতের আক্রমণের অন্যতম লক্ষ্য।",
+      "source": "SOMAJGYAAN bqad2025_small.csv record 21 (dataset card: MIT). Published key checked against the linked reference. Supplementary study. Dataset: https://huggingface.co/datasets/farihashifa/SOMAJGYAAN · Answer reference: https://www.police.gov.bd/en/supreme_sacrifice_in_1971",
+      "language": "bn",
+      "difficulty": "easy",
+      "examYear": null,
+      "university": "",
+      "admissionUnit": "",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "isSample": false
+    },
+    {
+      "subject": "বাংলাদেশ বিষয়াবলি",
+      "collection": "SOMAJGYAAN — reviewed Bangladesh studies and GK",
+      "chapter": "বাংলাদেশ ও সাধারণ জ্ঞান",
+      "topic": "মুক্তিযুদ্ধ",
+      "question": "বীরশ্রেষ্ঠ ক্যাপ্টন মহিউদ্দিন জাহাঙ্গীর কোথায় জন্মগ্রহণ করেন ?",
+      "options": [
+        "রাজশাহী",
+        "ফরিদপুর",
+        "বগুড়া",
+        "বরিশাল"
+      ],
+      "correctAnswer": 3,
+      "explanation": "ক্যাপ্টেন মহিউদ্দিন জাহাঙ্গীর বরিশালের বাবুগঞ্জ উপজেলার রহিমগঞ্জ গ্রামে জন্মগ্রহণ করেন। প্রশ্নে তাঁর জন্মস্থানের জেলা জানতে চাওয়া হয়েছে।",
+      "source": "SOMAJGYAAN bqad2025_small.csv record 25 (dataset card: MIT). Published key checked against the linked reference. Supplementary study. Dataset: https://huggingface.co/datasets/farihashifa/SOMAJGYAAN · Answer reference: https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-pti-chittagong/2024/12/85795dd44bf94727891ffb38bac79ba8.pdf#page=88",
+      "language": "bn",
+      "difficulty": "medium",
+      "examYear": null,
+      "university": "",
+      "admissionUnit": "",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "isSample": false
+    },
+    {
+      "subject": "বাংলাদেশ বিষয়াবলি",
+      "collection": "SOMAJGYAAN — reviewed Bangladesh studies and GK",
+      "chapter": "বাংলাদেশ ও সাধারণ জ্ঞান",
+      "topic": "মুজিবনগর সরকার",
+      "question": "বাংলাদেশের প্রথম অস্থায়ী রাজধানীর নাম কি?",
+      "options": [
+        "ঢাকা",
+        "মেহেরপুর",
+        "চট্টগ্রাম",
+        "মুজিবনগর"
+      ],
+      "correctAnswer": 3,
+      "explanation": "১৭ এপ্রিল ১৯৭১ মেহেরপুরের বৈদ্যনাথতলায় অস্থায়ী সরকার শপথ গ্রহণ করে। ওই স্থানটির নাম রাখা হয় মুজিবনগর এবং মুক্তিযুদ্ধের সময় এটি অস্থায়ী রাজধানী হিসেবে পরিচিত হয়।",
+      "source": "SOMAJGYAAN bqad2025_small.csv record 29 (dataset card: MIT). Published key checked against the linked reference. Supplementary study. Dataset: https://huggingface.co/datasets/farihashifa/SOMAJGYAAN · Answer reference: https://muktijuddho.org/en/timeline/1971-04-17-mujibnagar/",
+      "language": "bn",
+      "difficulty": "medium",
+      "examYear": null,
+      "university": "",
+      "admissionUnit": "",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "isSample": false
+    },
+    {
+      "subject": "বাংলাদেশ বিষয়াবলি",
+      "collection": "SOMAJGYAAN — reviewed Bangladesh studies and GK",
+      "chapter": "বাংলাদেশ ও সাধারণ জ্ঞান",
+      "topic": "ঔপনিবেশিক বাংলা",
+      "question": "কোন ইংরেজ শাসক দুই মেয়াদে বাংলার গভর্নর হয়েছিল?;",
+      "options": [
+        "হেনরি ভেনসিটার্ট",
+        "রজার ড্রেক",
+        "জন কার্ডিয়ার",
+        "রবার্ট ক্লাইভ"
+      ],
+      "correctAnswer": 3,
+      "explanation": "রবার্ট ক্লাইভ প্রথমবার ফোর্ট উইলিয়ামে ব্রিটিশ ইস্ট ইন্ডিয়া কোম্পানির গভর্নর হন। ইংল্যান্ডে ফিরে যাওয়ার পর তিনি আবার ১৭৬৫ সালে বাংলায় গভর্নরের দায়িত্ব নিতে আসেন।",
+      "source": "SOMAJGYAAN bqad2025_small.csv record 31 (dataset card: MIT). Published key checked against the linked reference. Supplementary study. Dataset: https://huggingface.co/datasets/farihashifa/SOMAJGYAAN · Answer reference: https://en.banglapedia.org/index.php?title=Clive%2C_Robert",
+      "language": "bn",
+      "difficulty": "medium",
+      "examYear": null,
+      "university": "",
+      "admissionUnit": "",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "isSample": false
+    },
+    {
+      "subject": "বাংলাদেশ বিষয়াবলি",
+      "collection": "SOMAJGYAAN — reviewed Bangladesh studies and GK",
+      "chapter": "বাংলাদেশ ও সাধারণ জ্ঞান",
+      "topic": "মুঘল বাংলা",
+      "question": "কার সময় বাংলার রাজধানী ঢাকায় স্থাপন করা হয় ?",
+      "options": [
+        "বখতিয়ার খিলজিক",
+        "মুর্শিদকুলী খাঁ",
+        "সম্রাট জাহাঙ্গীর",
+        "শেরশাহ"
+      ],
+      "correctAnswer": 2,
+      "explanation": "সম্রাট জাহাঙ্গীরের শাসনামলে সুবাদার ইসলাম খান চিশতি বাংলার প্রশাসনিক রাজধানী রাজমহল থেকে ঢাকায় স্থানান্তর করেন। ভাটি অঞ্চলে নদীপথে যোগাযোগ ও প্রশাসনের জন্য ঢাকা সুবিধাজনক ছিল।",
+      "source": "SOMAJGYAAN bqad2025_small.csv record 32 (dataset card: MIT). Published key checked against the linked reference. Supplementary study. Dataset: https://huggingface.co/datasets/farihashifa/SOMAJGYAAN · Answer reference: https://en.banglapedia.org/index.php/Islam_Khan_Chisti",
+      "language": "bn",
+      "difficulty": "medium",
+      "examYear": null,
+      "university": "",
+      "admissionUnit": "",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "isSample": false
+    },
+    {
+      "subject": "বাংলাদেশ বিষয়াবলি",
+      "collection": "SOMAJGYAAN — reviewed Bangladesh studies and GK",
+      "chapter": "বাংলাদেশ ও সাধারণ জ্ঞান",
+      "topic": "ভাষা আন্দোলন",
+      "question": "‘পূর্ব বাংলা ভাষা কমিটি’ কত খ্রিষ্টাব্দে গঠিত হয়?",
+      "options": [
+        "1944",
+        "1948",
+        "1949",
+        "1950"
+      ],
+      "correctAnswer": 2,
+      "explanation": "পূর্ব বাংলা সরকারের ভাষা সংস্কার কমিটি ১৯৪৯ সালে গঠিত হয়েছিল। কবি গোলাম মোস্তফা এই কমিটির সচিব ছিলেন।",
+      "source": "SOMAJGYAAN bqad2025_small.csv record 33 (dataset card: MIT). Published key checked against the linked reference. Supplementary study. Dataset: https://huggingface.co/datasets/farihashifa/SOMAJGYAAN · Answer reference: https://en.banglapedia.org/index.php?title=Mostafa%2C_Golam",
+      "language": "bn",
+      "difficulty": "medium",
+      "examYear": null,
+      "university": "",
+      "admissionUnit": "",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "isSample": false
+    },
+    {
+      "subject": "বাংলাদেশ বিষয়াবলি",
+      "collection": "SOMAJGYAAN — reviewed Bangladesh studies and GK",
+      "chapter": "বাংলাদেশ ও সাধারণ জ্ঞান",
+      "topic": "ছয় দফা",
+      "question": "৬ দফা দাবী পেশ করা হয়ঃ",
+      "options": [
+        "১৯৭০ সালে",
+        "১৯৬৬ সালে",
+        "১৯৬৫ সালে",
+        "১৯৬৯ সালে"
+      ],
+      "correctAnswer": 1,
+      "explanation": "১৯৬৬ সালে লাহোরে সর্বদলীয় সম্মেলনে শেখ মুজিবুর রহমান ছয় দফা কর্মসূচি পেশ করেন। কর্মসূচিতে পূর্ব পাকিস্তানের স্বায়ত্তশাসন ও অর্থনৈতিক ক্ষমতার ওপর জোর দেওয়া হয়।",
+      "source": "SOMAJGYAAN bqad2025_small.csv record 36 (dataset card: MIT). Published key checked against the linked reference. Supplementary study. Dataset: https://huggingface.co/datasets/farihashifa/SOMAJGYAAN · Answer reference: https://en.banglapedia.org/index.php?title=Ideas_and_Institutions",
+      "language": "bn",
+      "difficulty": "medium",
+      "examYear": null,
+      "university": "",
+      "admissionUnit": "",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "isSample": false
+    },
+    {
+      "subject": "বাংলাদেশ বিষয়াবলি",
+      "collection": "SOMAJGYAAN — reviewed Bangladesh studies and GK",
+      "chapter": "বাংলাদেশ ও সাধারণ জ্ঞান",
+      "topic": "মুজিবনগর সরকার",
+      "question": "মুজিবনগর সরকারের অর্থমন্ত্রী ছিলেন -",
+      "options": [
+        "অধ্যাপক ইউসুফ আলী",
+        "কামরুজ্জামান",
+        "তাজউদ্দিন আহমেদ",
+        "ক্যাপ্টেন মনসুর আলী"
+      ],
+      "correctAnswer": 3,
+      "explanation": "মুজিবনগর সরকারের মন্ত্রিসভায় ক্যাপ্টেন এম. মনসুর আলী অর্থ, শিল্প ও বাণিজ্য মন্ত্রণালয়ের দায়িত্ব পান। তাজউদ্দীন আহমদ প্রধানমন্ত্রীর দায়িত্বে ছিলেন।",
+      "source": "SOMAJGYAAN bqad2025_small.csv record 43 (dataset card: MIT). Published key checked against the linked reference. Supplementary study. Dataset: https://huggingface.co/datasets/farihashifa/SOMAJGYAAN · Answer reference: https://en.banglapedia.org/index.php?title=Mujibnagar_Government",
+      "language": "bn",
+      "difficulty": "medium",
+      "examYear": null,
+      "university": "",
+      "admissionUnit": "",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "isSample": false
+    },
+    {
+      "subject": "বাংলাদেশ বিষয়াবলি",
+      "collection": "SOMAJGYAAN — reviewed Bangladesh studies and GK",
+      "chapter": "বাংলাদেশ ও সাধারণ জ্ঞান",
+      "topic": "কাগমারী সম্মেলন",
+      "question": "কাগমারী সম্মেলন অনুষ্ঠিত হয় ?",
+      "options": [
+        "রোজ গার্ডেনে",
+        "সিরাজগঞ্জে",
+        "সন্তোষে",
+        "সুনামগঞ্জে"
+      ],
+      "correctAnswer": 2,
+      "explanation": "১৯৫৭ সালের কাগমারী সম্মেলনের স্থান ছিল টাঙ্গাইলের সন্তোষ। মওলানা ভাসানীর নেতৃত্বে সেখানে রাজনৈতিক অধিবেশন ও সাংস্কৃতিক অনুষ্ঠান অনুষ্ঠিত হয়।",
+      "source": "SOMAJGYAAN bqad2025_small.csv record 45 (dataset card: MIT). Published key checked against the linked reference. Supplementary study. Dataset: https://huggingface.co/datasets/farihashifa/SOMAJGYAAN · Answer reference: https://www.banglajol.info/index.php/JASBH/article/download/78651/51525#page=16",
+      "language": "bn",
+      "difficulty": "medium",
+      "examYear": null,
+      "university": "",
+      "admissionUnit": "",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "isSample": false
+    },
+    {
+      "subject": "বাংলাদেশ বিষয়াবলি",
+      "collection": "SOMAJGYAAN — reviewed Bangladesh studies and GK",
+      "chapter": "বাংলাদেশ ও সাধারণ জ্ঞান",
+      "topic": "ঔপনিবেশিক বাংলা",
+      "question": "নিখিল ভারত মুসলিম লীগ প্রতিষ্ঠিত হয় কোন শহরে -",
+      "options": [
+        "ফরিদপুর",
+        "ঢাকায়",
+        "করাচিতে",
+        "কোলকাতায়"
+      ],
+      "correctAnswer": 1,
+      "explanation": "নিখিল ভারত মুসলিম লীগ ৩০ ডিসেম্বর ১৯০৬ সালে ঢাকায় প্রতিষ্ঠিত হয়। শাহবাগে অনুষ্ঠিত মুসলিম শিক্ষা সম্মেলনের পটভূমিতে সংগঠনটি গড়ে ওঠে।",
+      "source": "SOMAJGYAAN bqad2025_small.csv record 51 (dataset card: MIT). Published key checked against the linked reference. Supplementary study. Dataset: https://huggingface.co/datasets/farihashifa/SOMAJGYAAN · Answer reference: https://en.banglapedia.org/index.php?title=Muslim_League",
+      "language": "bn",
+      "difficulty": "medium",
+      "examYear": null,
+      "university": "",
+      "admissionUnit": "",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "isSample": false
+    },
+    {
+      "subject": "আন্তর্জাতিক বিষয়াবলি",
+      "collection": "SOMAJGYAAN — reviewed Bangladesh studies and GK",
+      "chapter": "বাংলাদেশ ও সাধারণ জ্ঞান",
+      "topic": "আন্তর্জাতিক দিবস",
+      "question": "আন্তর্জাতিক নারী দিবস কোনটি?",
+      "options": [
+        "৮ মার্চ",
+        "২৬ মার্চ",
+        "২৮ মার্চ",
+        "১৮ মার্চ"
+      ],
+      "correctAnswer": 0,
+      "explanation": "জাতিসংঘের সংস্থা ইউএন উইমেনের হিসাবে আন্তর্জাতিক নারী দিবস প্রতিবছর ৮ মার্চ পালিত হয়। দিবসটি নারীর অর্জন এবং সমান অধিকার ও সুযোগের বিষয়টি তুলে ধরে।",
+      "source": "SOMAJGYAAN bqad2025_small.csv record 98 (dataset card: MIT). Published key checked against the linked reference. Supplementary study. Dataset: https://huggingface.co/datasets/farihashifa/SOMAJGYAAN · Answer reference: https://chile.unwomen.org/en/news-stories/media-advisory/2026/02/iwd2026-and-csw70",
+      "language": "bn",
+      "difficulty": "easy",
+      "examYear": null,
+      "university": "",
+      "admissionUnit": "",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "isSample": false
+    },
+    {
+      "subject": "সাধারণ বিজ্ঞান",
+      "collection": "SOMAJGYAAN — reviewed Bangladesh studies and GK",
+      "chapter": "বাংলাদেশ ও সাধারণ জ্ঞান",
+      "topic": "সৌরজগৎ",
+      "question": "সূর্যে কোন গ্যাসের পরিমাণ সবচেয়ে বেশি?",
+      "options": [
+        "হিলিয়াম",
+        "নাইট্রোজেন",
+        "হাইড্রোজেন",
+        "সালফার"
+      ],
+      "correctAnswer": 2,
+      "explanation": "সূর্যের প্রধান উপাদান হাইড্রোজেন। কেন্দ্রের উচ্চ তাপমাত্রা ও চাপে হাইড্রোজেনের নিউক্লিয়াস মিলিত হয়ে হিলিয়াম তৈরি করে এবং শক্তি নির্গত হয়।",
+      "source": "SOMAJGYAAN bqad2025_small.csv record 99 (dataset card: MIT). Published key checked against the linked reference. Supplementary study. Dataset: https://huggingface.co/datasets/farihashifa/SOMAJGYAAN · Answer reference: https://science.nasa.gov/sun/facts/",
+      "language": "bn",
+      "difficulty": "easy",
+      "examYear": null,
+      "university": "",
+      "admissionUnit": "",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "isSample": false
+    },
+    {
+      "subject": "বাংলাদেশ বিষয়াবলি",
+      "collection": "SOMAJGYAAN — reviewed Bangladesh studies and GK",
+      "chapter": "বাংলাদেশ ও সাধারণ জ্ঞান",
+      "topic": "কৃষি অর্থনীতি",
+      "question": "বাংলাদেশ কৃষি ব্যাংক কেন গঠিত হয়?",
+      "options": [
+        "কৃষি উন্নয়নের জন্য",
+        "খাদ্য ঘাটতি দূর করার জন্য",
+        "ব্যবসা-বাণিজ্য সমৃদ্ধির জন্য",
+        "শিল্পের উন্নয়নের জন্য"
+      ],
+      "correctAnswer": 0,
+      "explanation": "১৯৭৩ সালের বাংলাদেশ কৃষি ব্যাংক আদেশে ব্যাংকটি গঠন করা হয়। কৃষিতে ঋণ ও অর্থায়নের সুবিধা দেওয়া এর প্রতিষ্ঠার প্রধান উদ্দেশ্য।",
+      "source": "SOMAJGYAAN bqad2025_small.csv record 103 (dataset card: MIT). Published key checked against the linked reference. Supplementary study. Dataset: https://huggingface.co/datasets/farihashifa/SOMAJGYAAN · Answer reference: https://krishibank.gov.bd/pages/static-pages/6922df48933eb65569e2109d",
+      "language": "bn",
+      "difficulty": "easy",
+      "examYear": null,
+      "university": "",
+      "admissionUnit": "",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "isSample": false
+    },
+    {
+      "subject": "সাধারণ বিজ্ঞান",
+      "collection": "SOMAJGYAAN — reviewed Bangladesh studies and GK",
+      "chapter": "বাংলাদেশ ও সাধারণ জ্ঞান",
+      "topic": "সৌরজগৎ",
+      "question": "কোন গ্রহে ৮৮ দিনে এক বছর হয়?",
+      "options": [
+        "মঙ্গল",
+        "বুধ",
+        "শনি",
+        "শুক্র"
+      ],
+      "correctAnswer": 1,
+      "explanation": "বুধ সূর্যকে একবার প্রদক্ষিণ করতে প্রায় ৮৮ পৃথিবী-দিন সময় নেয়। গ্রহটির এক বছরের দৈর্ঘ্য এই প্রদক্ষিণকাল দিয়ে বোঝানো হয়েছে।",
+      "source": "SOMAJGYAAN bqad2025_small.csv record 105 (dataset card: MIT). Published key checked against the linked reference. Supplementary study. Dataset: https://huggingface.co/datasets/farihashifa/SOMAJGYAAN · Answer reference: https://science.nasa.gov/mercury/facts/",
+      "language": "bn",
+      "difficulty": "easy",
+      "examYear": null,
+      "university": "",
+      "admissionUnit": "",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "isSample": false
+    },
+    {
+      "subject": "সাধারণ জ্ঞান",
+      "collection": "SOMAJGYAAN — reviewed Bangladesh studies and GK",
+      "chapter": "বাংলাদেশ ও সাধারণ জ্ঞান",
+      "topic": "সংগীত",
+      "question": "রবি শংকর একজন বিখ্যাত-",
+      "options": [
+        "সেতার বাদক",
+        "গায়ক",
+        "স্বরোবাদক",
+        "বেহালা বাদক"
+      ],
+      "correctAnswer": 0,
+      "explanation": "রবি শংকর ছিলেন ভারতীয় শাস্ত্রীয় সংগীতের সেতারবাদক। বিভিন্ন দেশে পরিবেশনা ও সহযোগিতার মাধ্যমে তিনি সেতারকে বিশ্বজুড়ে পরিচিত করেন।",
+      "source": "SOMAJGYAAN bqad2025_small.csv record 110 (dataset card: MIT). Published key checked against the linked reference. Supplementary study. Dataset: https://huggingface.co/datasets/farihashifa/SOMAJGYAAN · Answer reference: https://www.grammy.com/news/sitarist-ravi-shankar-dies/",
+      "language": "bn",
+      "difficulty": "easy",
+      "examYear": null,
+      "university": "",
+      "admissionUnit": "",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "isSample": false
+    },
+    {
+      "subject": "সাধারণ বিজ্ঞান",
+      "collection": "SOMAJGYAAN — reviewed Bangladesh studies and GK",
+      "chapter": "বাংলাদেশ ও সাধারণ জ্ঞান",
+      "topic": "বায়ুমণ্ডল",
+      "question": "ওজোন গ্যাসের সংকেত কোনটি?",
+      "options": [
+        "O",
+        "C₂",
+        "CO",
+        "O3"
+      ],
+      "correctAnswer": 3,
+      "explanation": "ওজোনের একটি অণুতে তিনটি অক্সিজেন পরমাণু থাকে। তাই এর সংকেত O₃। শ্বাস নেওয়ার অক্সিজেন অণুতে দুটি পরমাণু থাকে, যার সংকেত O₂।",
+      "source": "SOMAJGYAAN bqad2025_small.csv record 111 (dataset card: MIT). Published key checked against the linked reference. Supplementary study. Dataset: https://huggingface.co/datasets/farihashifa/SOMAJGYAAN · Answer reference: https://www.epa.gov/ozone-layer-protection/basic-ozone-layer-science",
+      "language": "bn",
+      "difficulty": "easy",
+      "examYear": null,
+      "university": "",
+      "admissionUnit": "",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "isSample": false
+    },
+    {
+      "subject": "বাংলাদেশ বিষয়াবলি",
+      "collection": "SOMAJGYAAN — reviewed Bangladesh studies and GK",
+      "chapter": "বাংলাদেশ ও সাধারণ জ্ঞান",
+      "topic": "পর্যটন ও ভূগোল",
+      "question": "'হিমছড়ি' কোন শহরের নিকট অবস্থিত?",
+      "options": [
+        "কক্সবাজার",
+        "খাগড়াছড়ি",
+        "রাঙ্গামাটি",
+        "কাপ্তাই"
+      ],
+      "correctAnswer": 0,
+      "explanation": "হিমছড়ি জাতীয় উদ্যান কক্সবাজার শহরের কাছে অবস্থিত। বাংলাদেশ পর্যটন বোর্ড উদ্যানটির অবস্থান কক্সবাজার জেলার সদর ও রামু উপজেলার অংশে উল্লেখ করেছে।",
+      "source": "SOMAJGYAAN bqad2025_small.csv record 191 (dataset card: MIT). Published key checked against the linked reference. Supplementary study. Dataset: https://huggingface.co/datasets/farihashifa/SOMAJGYAAN · Answer reference: https://beautifulbangladesh.gov.bd/district-destination/chattogram/green-zone/17",
+      "language": "bn",
+      "difficulty": "easy",
+      "examYear": null,
+      "university": "",
+      "admissionUnit": "",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "isSample": false
+    },
+    {
+      "subject": "আন্তর্জাতিক বিষয়াবলি",
+      "collection": "SOMAJGYAAN — reviewed Bangladesh studies and GK",
+      "chapter": "বাংলাদেশ ও সাধারণ জ্ঞান",
+      "topic": "সামুদ্রিক ভূগোল",
+      "question": "পৃথিবীর সবচেয়ে গভীরতম খাত কোনটি?",
+      "options": [
+        "পোতা",
+        "ম্যারিয়ানা",
+        "পোর্টেরিকো",
+        "শুণ্ডা"
+      ],
+      "correctAnswer": 1,
+      "explanation": "মারিয়ানা খাত পশ্চিম প্রশান্ত মহাসাগরে অবস্থিত। এর দক্ষিণ অংশের চ্যালেঞ্জার ডিপ সমুদ্রের সবচেয়ে গভীর স্থান।",
+      "source": "SOMAJGYAAN bqad2025_small.csv record 192 (dataset card: MIT). Published key checked against the linked reference. Supplementary study. Dataset: https://huggingface.co/datasets/farihashifa/SOMAJGYAAN · Answer reference: https://oceanservice.noaa.gov/facts/oceandepth.html",
+      "language": "bn",
+      "difficulty": "easy",
+      "examYear": null,
+      "university": "",
+      "admissionUnit": "",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "isSample": false
+    },
+    {
+      "subject": "বাংলাদেশ বিষয়াবলি",
+      "collection": "SOMAJGYAAN — reviewed Bangladesh studies and GK",
+      "chapter": "বাংলাদেশ ও সাধারণ জ্ঞান",
+      "topic": "প্রত্নতত্ত্ব",
+      "question": "ময়নামতি কোথায় অবস্থিত?",
+      "options": [
+        "রাজশাহী",
+        "কুমিল্লা",
+        "নটোর",
+        "বগুড়া"
+      ],
+      "correctAnswer": 1,
+      "explanation": "লালমাই-ময়নামতি প্রত্নস্থল কুমিল্লা জেলায় অবস্থিত। এই পাহাড়ি এলাকায় শালবন বিহারসহ প্রাচীন বৌদ্ধ স্থাপনার ধ্বংসাবশেষ রয়েছে।",
+      "source": "SOMAJGYAAN bqad2025_small.csv record 194 (dataset card: MIT). Published key checked against the linked reference. Supplementary study. Dataset: https://huggingface.co/datasets/farihashifa/SOMAJGYAAN · Answer reference: https://whc.unesco.org/en/tentativelists/6670/",
+      "language": "bn",
+      "difficulty": "easy",
+      "examYear": null,
+      "university": "",
+      "admissionUnit": "",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "isSample": false
+    },
+    {
+      "subject": "বাংলাদেশ বিষয়াবলি",
+      "collection": "SOMAJGYAAN — reviewed Bangladesh studies and GK",
+      "chapter": "বাংলাদেশ ও সাধারণ জ্ঞান",
+      "topic": "সীমান্ত ও ভূগোল",
+      "question": "বাংলাদেশের কোন জেলাটির সাথে ভারত ও মিয়ানমারের সীমানা রয়েছে?",
+      "options": [
+        "চট্টগ্রাম",
+        "কক্সবাজার",
+        "রাঙ্গামাটি",
+        "পটুয়াখালী"
+      ],
+      "correctAnswer": 2,
+      "explanation": "রাঙামাটির বিলাইছড়ি উপজেলার পূর্বে ভারতের মিজোরাম ও মিয়ানমার উভয়ের সীমান্ত রয়েছে। তাই ওই জেলার সঙ্গে দুই দেশেরই সীমানা মেলে।",
+      "source": "SOMAJGYAAN bqad2025_small.csv record 198 (dataset card: MIT). Published key checked against the linked reference. Supplementary study. Dataset: https://huggingface.co/datasets/farihashifa/SOMAJGYAAN · Answer reference: https://en.banglapedia.org/index.php/Belaichhari_Upazila",
+      "language": "bn",
+      "difficulty": "easy",
+      "examYear": null,
+      "university": "",
+      "admissionUnit": "",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "isSample": false
+    },
+    {
+      "subject": "বাংলাদেশ বিষয়াবলি",
+      "collection": "SOMAJGYAAN — reviewed Bangladesh studies and GK",
+      "chapter": "বাংলাদেশ ও সাধারণ জ্ঞান",
+      "topic": "নদনদী",
+      "question": "চট্টগ্রাম ও রাঙামাটির প্রধান নদী কোনটা?",
+      "options": [
+        "কর্ণফুলী",
+        "ভৈরব",
+        "বরাক",
+        "মেঘনা"
+      ],
+      "correctAnswer": 0,
+      "explanation": "কর্ণফুলী রাঙামাটি এলাকার মধ্য দিয়ে কাপ্তাই হয়ে চট্টগ্রামের সমভূমি অতিক্রম করে। চট্টগ্রাম বন্দর পেরিয়ে নদীটি বঙ্গোপসাগরে মিশেছে।",
+      "source": "SOMAJGYAAN bqad2025_small.csv record 202 (dataset card: MIT). Published key checked against the linked reference. Supplementary study. Dataset: https://huggingface.co/datasets/farihashifa/SOMAJGYAAN · Answer reference: https://en.banglapedia.org/index.php?title=Karnafuli_River",
+      "language": "bn",
+      "difficulty": "easy",
+      "examYear": null,
+      "university": "",
+      "admissionUnit": "",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "isSample": false
+    },
+    {
+      "subject": "বাংলাদেশ বিষয়াবলি",
+      "collection": "SOMAJGYAAN — reviewed Bangladesh studies and GK",
+      "chapter": "বাংলাদেশ ও সাধারণ জ্ঞান",
+      "topic": "সীমান্ত ও ভূগোল",
+      "question": "ভারতীয় কোন রাজ্যের সাথে বাংলাদেশের কোনো সীমান্ত নাই ?",
+      "options": [
+        "আসাম",
+        "মিজোরাম",
+        "ত্রিপুরা",
+        "নাগাল্যান্ড"
+      ],
+      "correctAnswer": 3,
+      "explanation": "বাংলাদেশের সঙ্গে ভারতের পশ্চিমবঙ্গ, আসাম, মেঘালয়, ত্রিপুরা ও মিজোরামের সীমান্ত রয়েছে। প্রদত্ত চারটি বিকল্পের মধ্যে নাগাল্যান্ড এই তালিকার বাইরে।",
+      "source": "SOMAJGYAAN bqad2025_small.csv record 204 (dataset card: MIT). Published key checked against the linked reference. Supplementary study. Dataset: https://huggingface.co/datasets/farihashifa/SOMAJGYAAN · Answer reference: https://en.banglapedia.org/index.php?title=Bangladesh",
+      "language": "bn",
+      "difficulty": "medium",
+      "examYear": null,
+      "university": "",
+      "admissionUnit": "",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "isSample": false
+    },
+    {
+      "subject": "বাংলাদেশ বিষয়াবলি",
+      "collection": "SOMAJGYAAN — reviewed Bangladesh studies and GK",
+      "chapter": "বাংলাদেশ ও সাধারণ জ্ঞান",
+      "topic": "সুন্দরবন",
+      "question": "'দুবলার চর' কোথায় অবস্থিত ?",
+      "options": [
+        "সেন্টমাটিনে",
+        "সুন্দরবনের দক্ষিন উপকূলে",
+        "ভোলা জেলায়",
+        "মাধবকুণ্ডের পাশে"
+      ],
+      "correctAnswer": 1,
+      "explanation": "দুবলার চর বঙ্গোপসাগরসংলগ্ন সুন্দরবনের দক্ষিণ দিকের একটি উপকূলীয় দ্বীপ। জেলে সম্প্রদায়ের মাছ শুকানোর কাজ ও রাসমেলার জন্য স্থানটি পরিচিত।",
+      "source": "SOMAJGYAAN bqad2025_small.csv record 232 (dataset card: MIT). Published key checked against the linked reference. Supplementary study. Dataset: https://huggingface.co/datasets/farihashifa/SOMAJGYAAN · Answer reference: https://www.beautifulbangladesh.gov.bd/event/75",
+      "language": "bn",
+      "difficulty": "medium",
+      "examYear": null,
+      "university": "",
+      "admissionUnit": "",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "isSample": false
+    }
+  ],
+  "provenance": {
+    "source": "https://huggingface.co/datasets/farihashifa/SOMAJGYAAN",
+    "revision": "e8c8b0c65a7309ed4cd4df8faf8163ec6087b929",
+    "license": "MIT (author dataset card)",
+    "attribution": "Fariha Anjum Shifa and coauthors, SOMAJGYAAN (2025).",
+    "reviewedRecords": [
+      3,
+      5,
+      8,
+      15,
+      17,
+      21,
+      25,
+      29,
+      31,
+      32,
+      33,
+      36,
+      43,
+      45,
+      51,
+      98,
+      99,
+      103,
+      105,
+      110,
+      111,
+      191,
+      192,
+      194,
+      198,
+      202,
+      204,
+      232
+    ],
+    "changes": "Selected original questions and keys; topics and reference-based Bangla explanations added.",
+    "verification": "Each included key checked against its linked reference. No admission-paper attribution."
+  }
+}

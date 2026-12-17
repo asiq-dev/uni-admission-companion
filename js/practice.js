@@ -5,7 +5,7 @@ import { saveAttempt, put, remove } from './services/db.js';
 import { SUBJECTS, shuffled } from './services/questions.js';
 import { escapeHTML as e, emptyState } from './components/ui.js';
 
-export function mountPractice(container, data, mode = 'all', initialSubject = '', admissions = DEFAULT_ADMISSIONS) {
+export function mountPractice(container, data, mode = 'all', initialSubject = '', admissions = DEFAULT_ADMISSIONS, initialCollection = '') {
   const marked = new Set(data.bookmarks.map(item => item.id));
   const mistakes = new Set(data.progress.filter(item => item.needsReview).map(item => item.id));
   const pool = data.questions.filter(question => mode === 'mistakes' ? mistakes.has(question.id) : mode === 'bookmarks' ? marked.has(question.id) : true);
@@ -26,12 +26,14 @@ export function mountPractice(container, data, mode = 'all', initialSubject = ''
     } else if (!pool.length) {
       message.innerHTML = `<div><strong>${mode === 'mistakes' ? 'No questions currently need a mistake retry.' : 'No questions are bookmarked yet.'}</strong><p>${data.questions.length} questions are stored in your bank. You can use All practice to study them.</p><a class="btn btn-outline-primary" href="#/practice">Open all practice</a></div>`;
     } else {
-      message.innerHTML = `<div><strong>No questions match the selected filters.</strong><p>${data.questions.length} questions are stored in this browser. Selecting JU, GST, or NU shows only linked or explicitly common questions. Testing samples have no university links until you add them in Question bank. Previous-year mode requires sourced records.</p><div class="button-row"><button type="button" class="btn btn-outline-primary" id="practice-reset-filters">${mode === 'all' ? 'Show all bank questions' : 'Reset filters in this view'}</button><a class="text-link" href="#/bank">Manage question links</a></div></div>`;
+      message.innerHTML = `<div><strong>No questions match the selected filters.</strong><p>${data.questions.length} questions are available in this browser. Selecting NU or GST shows linked or explicitly common questions. Testing samples have no university links until you add them in Question bank. Previous-year mode requires sourced records.</p><div class="button-row"><button type="button" class="btn btn-outline-primary" id="practice-reset-filters">${mode === 'all' ? 'Show all bank questions' : 'Reset filters in this view'}</button><a class="text-link" href="#/bank">Manage question links</a></div></div>`;
       message.querySelector('#practice-reset-filters').onclick = () => { targets.reset(); subjectInput.value=''; filters.update(pool); filters.reset(); updateCount(); };
     }
   };
   subjectInput.addEventListener('change', () => { filters.update(pool.filter(question => !subjectInput.value || question.subject === subjectInput.value)); updateCount(); });
   filters.update(pool.filter(question => !subjectInput.value || question.subject === subjectInput.value));
+  const collection = container.querySelector('#practice-collection');
+  if (Array.from(collection.options).some(option => option.value === initialCollection)) collection.value = initialCollection;
   updateCount();
   container.querySelector('#practice-setup').addEventListener('submit', event => {
     event.preventDefault();

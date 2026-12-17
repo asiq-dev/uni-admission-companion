@@ -1,19 +1,22 @@
-import { admissionConfig } from './services/admissions.js';
+import { admissionConfig, isStudyQuestion } from './services/admissions.js';
 import { renderNavigation } from './components/navigation.js';
 import { icon } from './components/icons.js';
 import { heading, emptyState, escapeHTML as e } from './components/ui.js';
 import { currentTheme, setTheme, refreshThemeControls } from './services/theme.js';
-import { openDB, all, setting, saveSetting } from './services/db.js';
+import { openDB, all, get, setting, saveSetting } from './services/db.js';
 import { summarize } from './services/analytics.js';
 import { mountBank } from './bank.js';
 import { mountPastPapers } from './past-papers.js';
 import { mountPractice } from './practice.js';
-import { mountExams, reviewHTML } from './examinations.js';
+import { mountExamSetup, reviewHTML } from './examinations.js';
+import { mountExamSession } from './exam-session.js';
 import { refreshInstall } from './services/install.js';
 import { createBackup, validateBackup, restoreBackup, downloadBackup } from './services/backup.js';
 
 const routes = {dashboard:'Dashboard', practice:'Practice', examinations:'Examinations', progress:'Progress', profile:'Profile', settings:'Settings', bank:'Question bank', mistakes:'Mistake book', bookmarks:'Bookmarks'};
 routes['past-papers'] = 'Humanities past papers';
+routes.exam = 'Model test';
+routes['exam-result'] = 'Test results';
 const main = document.querySelector('#main');
 let cleanup = () => {};
 let renderVersion = 0;
@@ -114,15 +117,43 @@ async function navigate() {
   const [path, query = ''] = location.hash.replace(/^#\/?/, '').split('?');
   const route = path || 'dashboard';
   if (!Object.hasOwn(routes, route)) { location.replace('#/dashboard'); return; }
-  renderNavigation(['bank','mistakes','bookmarks'].includes(route) ? 'practice' : route);
+  const params = new URLSearchParams(query);
+  const pageHash = location.hash;
+  const isCurrent = () => version === renderVersion && location.hash === pageHash;
+  document.body.classList.toggle('taking-exam', route === 'exam');
+  renderNavigation(['bank','mistakes','bookmarks'].includes(route) ? 'practice' : route === 'exam-result' ? 'examinations' : route);
   document.querySelector('#current-page').textContent = routes[route];
   document.title = `${routes[route]} · Admission Companion`;
   main.setAttribute('aria-busy','true');
   try {
-    const [questions, history, bookmarks, exams, progress, profile, target, admissions] = await Promise.all([
+    if (route === 'exam') {
+      main.replaceChildren();
+      const stop = await mountExamSession(main, params.get('id'), isCurrent);
+      if (isCurrent()) cleanup = stop; else stop();
+      return;
+    }
+    if (route === 'exam-result') {
+      const id = params.get('id');
+      const result = id && await get('exams', id);
+      if (!isCurrent()) return;
+      main.innerHTML = `
+        <div class="exam-result-heading">
+          <div><h1>Test results</h1><p class="subtitle">${result ? e(new Intl.DateTimeFormat('en-GB', {dateStyle:'medium', timeStyle:'short', timeZone:'Asia/Dhaka'}).format(result.finishedAt)) : ''}</p></div>
+          <div class="button-row"><a class="btn btn-outline-primary" href="#/progress">My progress</a><a class="btn btn-primary" href="#/examinations">New test</a></div>
+        </div>
+        ${result ? `${result.expired ? '<p class="feature-note">Time is up. Your saved answers were submitted automatically.</p>' : ''}${reviewHTML(result)}` :
+        emptyState('Result unavailable', 'Open Progress to find results saved on this device.', 'exam')}`;
+      refreshThemeControls();
+      return;
+    }
+    const [savedQuestions, history, savedBookmarks, exams, savedProgress, profile, target, admissions] = await Promise.all([
       all('questions'), all('history'), all('bookmarks'), all('exams'), all('progress'), setting('profile',{}), setting('target',50), admissionConfig(),
     ]);
-    if (version !== renderVersion) return;
+    if (!isCurrent()) return;
+    const questions = savedQuestions.filter(isStudyQuestion);
+    const activeIds = new Set(questions.map(question => question.id));
+    const bookmarks = savedBookmarks.filter(bookmark => activeIds.has(bookmark.id));
+    const progress = savedProgress.filter(record => activeIds.has(record.id));
     const data = {questions,history,bookmarks,exams,progress};
     const stats = summarize(history,questions,exams);
     document.querySelector('.topbar .avatar').textContent = Array.from(profile.name || 'S')[0];
@@ -131,21 +162,23 @@ async function navigate() {
     if (route === 'profile') renderProfile(profile);
     if (route === 'settings') renderSettings(target);
     if (route === 'past-papers') {
-      main.innerHTML = heading('JU · GST · NU HUMANITIES', 'Past papers by university and year.', 'Saved questions, source claims, and honest coverage.') + '<div id="papers-view"></div>';
+      main.innerHTML = heading('NU · GST HUMANITIES', 'Past papers by university and year.', 'Browse available questions by examination year.') + '<div id="papers-view"></div>';
       const stop = await mountPastPapers(main.querySelector('#papers-view'),data,admissions,() => version === renderVersion);
       if (version === renderVersion) cleanup = stop; else stop();
     }
-    if (route === 'bank') { main.innerHTML = heading('YOUR STUDY MATERIAL', 'A question bank of your own.', 'Your questions stay on this device, ready for offline study.') + '<div class="button-row mb-4"><a class="btn btn-outline-primary" href="#/past-papers">JU / GST / NU Humanities — past papers by year</a></div><div id="bank-view"></div>'; mountBank(main.querySelector('#bank-view'),questions,admissions); }
+    if (route === 'bank') {
+      main.innerHTML = '<div class="exam-result-heading"><div><h1>Question bank</h1><p class="subtitle">Browse collections and choose what to practise.</p></div><a class="btn btn-outline-primary" href="#/past-papers">Past papers by year</a></div><div id="bank-view"></div>';
+      mountBank(main.querySelector('#bank-view'), savedQuestions, admissions);
+    }
     if (['practice','mistakes','bookmarks'].includes(route)) {
       const mode = route === 'mistakes' ? 'mistakes' : route === 'bookmarks' ? 'bookmarks' : 'all';
       const titles = {practice:'Find your focus.', mistakes:'Turn mistakes into understanding.', bookmarks:'Keep the good questions close.'};
       main.innerHTML = heading('A LITTLE PRACTICE, EVERY DAY',titles[route],mode === 'mistakes' ? 'Your most recently wrong answers. A correct retry clears a question from this book.' : 'One question at a time. Feedback, explanation, and a little more confidence.') + `<div class="study-tabs"><a href="#/practice" ${route === 'practice' ? 'aria-current="page"' : ''}>All practice</a><a href="#/mistakes" ${route === 'mistakes' ? 'aria-current="page"' : ''}>Mistake book (${progress.filter(item => item.needsReview).length})</a><a href="#/bookmarks" ${route === 'bookmarks' ? 'aria-current="page"' : ''}>Bookmarks (${bookmarks.length})</a><a href="#/bank">Question bank</a><a href="#/past-papers">Past papers by year</a></div><div id="practice-view"></div>`;
-      mountPractice(main.querySelector('#practice-view'),data,mode,new URLSearchParams(query).get('subject') || '',admissions);
+      mountPractice(main.querySelector('#practice-view'),data,mode,params.get('subject') || '',admissions,params.get('collection') || '');
     }
     if (route === 'examinations') {
-      main.innerHTML = heading('PUT YOUR PREPARATION TO THE TEST', 'A little closer to exam day.', 'Timed model tests with saved answers, marking, and a full review.') + '<div class="button-row mb-4"><a class="btn btn-outline-primary" href="#/past-papers">JU / GST / NU Humanities — past papers by year</a></div><div id="exam-view"></div>';
-      const stop = await mountExams(main.querySelector('#exam-view'),questions,() => version === renderVersion,admissions);
-      if (version === renderVersion) cleanup = stop; else stop();
+      main.innerHTML = '<div class="exam-result-heading"><div><h1>Set up a model test</h1><p class="subtitle">Choose your questions and time limit. Answers are saved as you go.</p></div><a class="btn btn-outline-primary" href="#/past-papers">Past papers by year</a></div><div id="exam-view"></div>';
+      await mountExamSetup(main.querySelector('#exam-view'), questions, {isCurrent, admissions, initialCollection:params.get('collection') || ''});
     }
     refreshThemeControls();
   } catch (error) {
@@ -167,6 +200,7 @@ document.addEventListener('click', async event => {
   if (link && link.getAttribute('href') === location.hash && !event.defaultPrevented) { event.preventDefault(); navigate(); }
 });
 window.addEventListener('hashchange',navigate);
+document.querySelector('.skip-link').addEventListener('click', event => { event.preventDefault(); main.focus(); });
 async function initialize() {
   try { await openDB(); setTheme(await setting('theme',currentTheme())); await navigate(); }
   catch (error) { main.innerHTML = emptyState('Local storage is unavailable', 'Enable IndexedDB for this site and reload. ' + e(error.message), 'info'); }

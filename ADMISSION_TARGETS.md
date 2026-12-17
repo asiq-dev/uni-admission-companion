@@ -1,14 +1,14 @@
 # Admission targets and examination configuration
 
-The priorities are JU, GST, NU, then Other universities. The group selector starts with Humanities. These are preparation categories, **not declarations of eligibility or official exam rules**. No university units, marks distributions, penalties, or official patterns are prefilled. Use the current official circular for the intended session before configuring one. This application models MCQ practice, not university merit calculations, practical/written examinations or eligibility decisions.
+The default targets are NU and GST, in that order. The group selector starts with Humanities. Use the current official circular for the intended session when configuring university units or marking rules. The built-in setup is for MCQ preparation.
 
 ## Select a target
 
-Question Bank and Examinations have a visible **Admission target / university** selector, followed by preparation group, admission unit, question category and previous examination year. Practice has the same controls. Choose JU, GST, NU or Other; unit choices come from your configuration and recorded question links. Humanities is the primary group; choose another group when needed. With All targets selected, unit/group controls are inactive and legacy questions remain available.
+Question Bank, Practice and Examinations have an **Admission target / university** selector with preparation group, unit, question category and year controls. Choose NU, GST or a custom target you previously configured. Unit choices come from your configuration and saved question links. **All targets** includes unassigned questions and turns off the unit/group filters.
 
-Preparation includes questions explicitly linked to the selected target and questions you explicitly marked as common preparation. Questions without links remain in All targets; they are not silently assigned to JU/GST/NU. A blank unit/group on a preparation link means broad study relevance for that target. This is not evidence that any group may apply for an admission unit.
+Preparation includes questions linked to the selected target and questions marked as common preparation. Unassigned questions are available under **All targets**. A blank unit/group on a preparation link indicates broad study relevance.
 
-Previous-year mode excludes common/preparation-only records and matches a single recorded occurrence's target, unit, group and year together. An unspecified group/unit does not prove an exact group/unit match; choose All groups/All units to include such provenance. An old record's university/unit/year/source fields remain intact; recognized JU/GST/NU labels can be filtered without migrating records. Such legacy records need a source and year and must not be samples to enter previous-year mode. A source string is a citation supplied by the author, not automatic authenticity verification.
+Previous-year mode matches the target, unit, group and year of a recorded occurrence. Choose **All groups** or **All units** to include occurrences with unspecified fields. Legacy NU/GST records need a source and year to enter this mode, and testing samples are excluded. Earlier JU-only questions and patterns are hidden from study selectors. Existing test snapshots and grade history can still be reviewed, and full backups keep the original data.
 
 ## Share questions without duplicating records
 
@@ -24,9 +24,8 @@ The ordinary fields in QUESTION_BANK.md still apply. Add these optional fields t
 {
   "common": false,
   "admissionTargets": [
-    {"targetId": "ju", "unit": "", "group": "Humanities"},
-    {"targetId": "gst", "unit": "", "group": "Humanities"},
-    {"targetId": "nu", "unit": "", "group": "Humanities"}
+    {"targetId": "nu", "unit": "", "group": "Humanities"},
+    {"targetId": "gst", "unit": "", "group": "Humanities"}
   ],
   "previousYears": []
 }
@@ -48,16 +47,14 @@ Initial configuration:
 {
   "version": 1,
   "targets": [
-    {"id":"ju","name":"Jahangirnagar University (JU)","units":[],"groups":["Humanities","Science","Business Studies"]},
-    {"id":"gst","name":"GST Integrated Admission System","units":[],"groups":["Humanities","Science","Business Studies"]},
     {"id":"nu","name":"National University (NU)","units":[],"groups":["Humanities","Science","Business Studies"]},
-    {"id":"other","name":"Other universities","units":[],"groups":["Humanities","Science","Business Studies"]}
+    {"id":"gst","name":"GST Integrated Admission System","units":[],"groups":["Humanities","Science","Business Studies"]}
   ],
   "patterns": []
 }
 ```
 
-Each target requires a unique ID, nonblank name, and `units` / `groups` arrays of unique nonblank strings up to 200 characters. Up to 50 targets and 100 units/groups per target are supported. The built-in ju/gst/nu/other IDs must remain present. Group names are user-maintained preparation labels. Add verified unit names for the relevant session; do not assume a unit letter means the same thing at different universities or across sessions.
+Each target requires a unique ID, nonblank name, and `units` / `groups` arrays of unique nonblank strings up to 200 characters. Up to 50 targets and 100 units/groups per target are supported. Keep the built-in `nu` and `gst` IDs. Custom target IDs can follow them. Use unit names verified for the relevant session.
 
 Each pattern requires:
 
@@ -75,13 +72,13 @@ Each pattern requires:
 
 Section subject names must match the app's question subjects. A section can optionally override `correctMarks` and `wrongPenalty`; otherwise it inherits the pattern values. Total questions must be at most 10,000; up to 50 sections and 200 patterns are supported. A pattern must be MCQ-only. If a real pattern has features the app cannot represent, keep it as a personal practice approximation and state that in its name/source.
 
-The following is a **personal practice example**, not JU's actual pattern. Add it to `patterns` only if you want these personal settings:
+This example shows settings for a **personal NU practice drill**. Add it to `patterns` to use this drill.
 
 ```json
 {
-  "id": "personal-ju-practice",
-  "name": "Personal short JU preparation drill — not an official pattern",
-  "targetId": "ju",
+  "id": "personal-nu-practice",
+  "name": "Personal short NU preparation drill",
+  "targetId": "nu",
   "unit": "",
   "group": "Humanities",
   "session": "",
@@ -104,4 +101,4 @@ Without a configured pattern, **Custom practice test — personal settings** ret
 
 See QUESTION_SOURCES.md for researched official portals, question-collection links, verification limits and a safe curation workflow. No website is queried by the application; links are references for you to open separately while online.
 
-Automated tests cover JU/GST/NU filtering, common/shared records, occurrence-level filtering, duplicate-link merging, configurable subject distributions and scoring, insufficient pools, configuration backup/restore, offline model tests and legacy record preservation. Physical Android layout, downloads and performance still need a check on the intended phone.
+Automated tests cover NU/GST filtering, shared records, occurrence-level filtering, duplicate-link merging, configurable subject distributions and scoring, insufficient pools, configuration backup/restore and offline model tests. Physical Android layout, downloads and performance still need a check on the intended phone.

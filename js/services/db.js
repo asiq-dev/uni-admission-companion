@@ -1,3 +1,5 @@
+import { scoreExam } from './exams.js';
+
 const DB_NAME = 'admission-companion';
 const STORES = ['questions', 'history', 'bookmarks', 'exams', 'progress', 'settings'];
 let connection;
@@ -60,17 +62,76 @@ function recordInTransaction(tx, attempt) {
 }
 export const saveAttempt = attempt => transact(['history', 'progress'], 'readwrite', tx => recordInTransaction(tx, attempt));
 
-export async function finishExam(result, attempts) {
-  // The unique result ID makes submit/timeout/reload retries idempotent.
-  await transact(['exams', 'history', 'progress', 'settings'], 'readwrite', tx => {
-    const request = tx.objectStore('exams').get(result.id);
+export async function startExam(exam) {
+  let id;
+  await transact(['settings', 'exams'], 'readwrite', tx => {
+    const settings = tx.objectStore('settings');
+    const start = () => {
+      settings.put({ id:'activeExam', value:exam });
+      id = exam.id;
+    };
+    const request = settings.get('activeExam');
     request.onsuccess = () => {
-      if (request.result) return;
-      tx.objectStore('exams').add(result);
-      // One question per exam, so progress updates address distinct records.
-      for (const attempt of attempts) recordInTransaction(tx, attempt);
-      const active = tx.objectStore('settings').get('activeExam');
-      active.onsuccess = () => { if (active.result?.value?.id === result.id) tx.objectStore('settings').delete('activeExam'); };
+      const saved = request.result?.value;
+      if (!saved) { start(); return; }
+      const completed = tx.objectStore('exams').get(saved.id);
+      completed.onsuccess = () => {
+        if (completed.result) start();
+        else id = saved.id;
+      };
     };
   });
+  return id;
+}
+
+export async function saveExamStep(id, index, answer) {
+  const selectedAt = Date.now();
+  let saved;
+  await transact(['settings'], 'readwrite', tx => {
+    const store = tx.objectStore('settings');
+    const request = store.get('activeExam');
+    request.onsuccess = () => {
+      const active = request.result?.value;
+      if (active?.id !== id) return;
+      saved = active;
+      if (selectedAt >= active.deadline) return;
+      active.index = index;
+      if (answer !== undefined) active.answers[index] = answer;
+      store.put({ id:'activeExam', value:active });
+    };
+  });
+  return saved;
+}
+
+export async function finishExam(id) {
+  const submittedAt = Date.now();
+  let result;
+  // Score the latest saved answers in the same transaction as submission.
+  await transact(['exams', 'history', 'progress', 'settings'], 'readwrite', tx => {
+    const exams = tx.objectStore('exams');
+    const request = exams.get(id);
+    request.onsuccess = () => {
+      if (request.result) { result = request.result; return; }
+      const settings = tx.objectStore('settings');
+      const active = settings.get('activeExam');
+      active.onsuccess = () => {
+        const exam = active.result?.value;
+        if (exam?.id !== id) return;
+        result = scoreExam(exam);
+        if (submittedAt >= exam.deadline) result.expired = true;
+        exams.add(result);
+        result.questions.forEach((question, index) => {
+          const selected = result.answers[index];
+          if (selected === null) return;
+          recordInTransaction(tx, {
+            id:`${id}:${question.id}`, questionId:question.id, subject:question.subject, questionText:question.question,
+            selected, correct:selected === question.correctAnswer, source:'exam', examId:id,
+            createdAt:result.finishedAt, isSample:question.isSample,
+          });
+        });
+        settings.delete('activeExam');
+      };
+    };
+  });
+  return result;
 }

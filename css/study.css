@@ -30,11 +30,6 @@ button.answer-option:hover:not(:disabled), .answer-option.selected { border-colo
 .answer-feedback { margin: 24px 0; padding: 18px; background: var(--soft); border-radius: 10px; font-size: 15px; line-height: 1.9; }
 .answer-feedback p { margin: 8px 0 0; }
 .session-controls { display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap; }
-.exam-nav { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 24px; }
-.question-number { border: 1px solid var(--line); border-radius: 7px; min-width: 40px; min-height: 40px; background: var(--bg); color: var(--text); }
-.question-number.answered { background: var(--soft); border-color: #86af98; }
-.question-number.current { outline: 2px solid var(--brand); outline-offset: 2px; }
-.exam-timer { color: var(--brand); font-size: 24px; font-variant-numeric: tabular-nums; }
 .result-counts { display: flex; gap: 30px; flex-wrap: wrap; margin: 25px 0; }
 .result-counts strong { display: block; font-size: 30px; }
 .result-counts span { color: var(--muted); }
@@ -78,3 +73,34 @@ button.answer-option:hover:not(:disabled), .answer-option.selected { border-colo
 #papers-years .btn { white-space: normal; max-width: 100%; }
 #papers-view .bank-question, #papers-view .feature-note { overflow-wrap: anywhere; }
 #papers-years [aria-pressed="true"] { font-weight: 700; border-width: 2px; }
+
+.bank-collection-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 12px;
+}
+.bank-collection-toolbar > div { width: min(100%, 250px); }
+.bank-collection-toolbar p { margin: 0 0 4px; font-size: 12px; }
+.collection-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 255px), 1fr)); gap: 14px; margin: 18px 0 14px; }
+.collection-card {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  min-height: 185px;
+  padding: 16px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--bg);
+}
+.collection-card[hidden] { display: none; }
+.collection-card h3 { font-size: 16px; margin: 0 0 6px; }
+.collection-category { margin: 0 0 5px; color: var(--brand); font-size: 11px; font-weight: 650; }
+.collection-note { color: var(--muted); margin: 0 0 10px; font-size: 12px; flex-grow: 1; }
+.collection-count { margin: 0 0 10px; font-size: 12px; }
+.collection-count span { color: var(--muted); }
+.collection-card .btn { min-height: 40px; }
+.collection-card .text-link { min-height: 40px; }
+.collection-docs { margin: 0; line-height: 1.85; }
+#bank-saved-title { scroll-margin-top: 20px; }

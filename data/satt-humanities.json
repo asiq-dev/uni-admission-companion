@@ -5,107 +5,13 @@
     "selection": "At most 30 selected individual public pages; each included question plus four options <=22 whitespace-delimited words. No source explanations copied.",
     "verification": "Source keys retained with locked editorial reviews; original university-paper/year claims NOT independently verified. Difficulty is uncalibrated.",
     "reuse": "Limited attributed excerpts for personal study; not a complete bank, an open-licence grant or blanket permission to redistribute Satt content.",
-    "included": 15,
+    "included": 12,
     "targetCounts": {
-      "ju": 3,
-      "gst": 9,
-      "nu": 3
+      "nu": 3,
+      "gst": 9
     }
   },
   "questions": [
-    {
-      "subject": "বাংলা",
-      "collection": "Satt Academy — selected Humanities excerpts",
-      "chapter": "সাহিত্য",
-      "topic": "মানব-কল্যাণ",
-      "question": "'মানব-কল্যাণ অলৌকিক কিছু নয়- এ এক জাগতিক মানবধর্ম।' উক্তিটি কে করেছেন?",
-      "options": [
-        "মোতাহের হোসেন চৌধুরী",
-        "আবুল ফজল",
-        "শেখ মুজিবুর রহমান",
-        "কাজী নজরুল ইসলাম"
-      ],
-      "correctAnswer": 1,
-      "explanation": "সম্পাদকীয় ব্যাখ্যা — বিশ্ববিদ্যালয়ের আনুষ্ঠানিক উত্তরব্যাখ্যা নয়:\nমানব-কল্যাণ প্রবন্ধের লেখক আবুল ফজল। তিনি মানুষের কল্যাণকে বাস্তব জীবনের দায়িত্ব ও মানবিকতার সঙ্গে যুক্ত করেছেন। প্রশ্নের বক্তব্যেও অলৌকিকতার পরিবর্তে মানুষের জাগতিক দায়িত্বের ওপর জোর দেওয়া হয়েছে। তাই প্রদত্ত লেখকদের মধ্যে এই প্রবন্ধের লেখকই সঠিক নির্বাচন।",
-      "source": "Satt Academy, selected short personal-study excerpt. https://sattacademy.com/mcq/মানবকল্যাণ-অলৌকিক-কিছু-নয়-এ-এক-জাগতিক-মানবধর্ম-উক্তিটি-কে-করেছেন | Publisher listing: \n                                                JU C Unit  2024 MCQ Question Bank, Solution & PDF\n                                            . Source answer checked; original paper/year claim NOT independently verified. Explanation is Admission Companion editorial, not an official/source explanation. Limited excerpts only; no blanket reuse licence or university endorsement claimed.",
-      "language": "bn",
-      "difficulty": "medium",
-      "university": "",
-      "admissionUnit": "",
-      "examYear": null,
-      "isSample": false,
-      "common": false,
-      "previousYears": [],
-      "admissionTargets": [
-        {
-          "targetId": "ju",
-          "unit": "C",
-          "group": "Humanities"
-        }
-      ]
-    },
-    {
-      "subject": "বাংলা",
-      "collection": "Satt Academy — selected Humanities excerpts",
-      "chapter": "ব্যাকরণ",
-      "topic": "বানান শুদ্ধিকরণ",
-      "question": "নিচের কোন বানানগুচ্ছ শুদ্ধ?",
-      "options": [
-        "ডান্ডা, সঙ, বংগ",
-        "মন্ত্রিত্ব, লুণ্ঠন, কণ্টক",
-        "পুজো, নিঃস্পৃহ, উষা",
-        "খান্ডব, উচ্ছসিত, কাঙ্খিত"
-      ],
-      "correctAnswer": 1,
-      "explanation": "সম্পাদকীয় ব্যাখ্যা — বিশ্ববিদ্যালয়ের আনুষ্ঠানিক উত্তরব্যাখ্যা নয়:\nমন্ত্রিত্ব বানানে হ্রস্ব ই-কার এবং লুণ্ঠন ও কণ্টক শব্দে মূর্ধন্য ণ ব্যবহৃত হয়। একটি বানানগুচ্ছ সঠিক হতে হলে তার প্রতিটি শব্দ সঠিক হতে হবে। অন্য গুচ্ছে কাঙ্ক্ষিত ও উচ্ছ্বসিতের মতো শব্দের ভুল রূপ রয়েছে। তাই একটিমাত্র পরিচিত শব্দ দেখে পুরো গুচ্ছ নির্বাচন করা উচিত নয়।",
-      "source": "Satt Academy, selected short personal-study excerpt. https://sattacademy.com/mcq/নিচের-কোন-বানানগুচ্ছ-শুদ্ধ-50990 | Publisher listing: \n                                                JU C Unit  2024 MCQ Question Bank, Solution & PDF\n                                            . Source answer checked; original paper/year claim NOT independently verified. Explanation is Admission Companion editorial, not an official/source explanation. Limited excerpts only; no blanket reuse licence or university endorsement claimed.",
-      "language": "bn",
-      "difficulty": "medium",
-      "university": "",
-      "admissionUnit": "",
-      "examYear": null,
-      "isSample": false,
-      "common": false,
-      "previousYears": [],
-      "admissionTargets": [
-        {
-          "targetId": "ju",
-          "unit": "C",
-          "group": "Humanities"
-        }
-      ]
-    },
-    {
-      "subject": "বাংলা",
-      "collection": "Satt Academy — selected Humanities excerpts",
-      "chapter": "ব্যাকরণ",
-      "topic": "পারিভাষিক শব্দ",
-      "question": "Cheque-এর পারিভাষিক শব্দ কোনটি?",
-      "options": [
-        "হুন্ডি",
-        "টাকা-উত্তোলনপত্র",
-        "মুখ্য বই",
-        "বহনব্যয়"
-      ],
-      "correctAnswer": 1,
-      "explanation": "সম্পাদকীয় ব্যাখ্যা — বিশ্ববিদ্যালয়ের আনুষ্ঠানিক উত্তরব্যাখ্যা নয়:\nব্যাংকের চেক হলো হিসাব থেকে নির্দিষ্ট অর্থ প্রদানের লিখিত নির্দেশ। প্রদত্ত বিকল্পে সেই কাজটির সঙ্গে টাকা-উত্তোলনপত্র মেলে। হুন্ডি আলাদা ধরনের আর্থিক দলিল বা ব্যবস্থাকে বোঝায়; মুখ্য বই হিসাবের বই এবং বহনব্যয় পরিবহনের খরচ। এখানে প্রদত্ত বিকল্পের মধ্যে উপযুক্ত পরিভাষাটি বেছে নিতে হবে।",
-      "source": "Satt Academy, selected short personal-study excerpt. https://sattacademy.com/mcq/chequeএর-পারিভাষিক-শব্দ-কোনটি | Publisher listing: \n                                                JU C Unit  2024 MCQ Question Bank, Solution & PDF\n                                            . Source answer checked; original paper/year claim NOT independently verified. Explanation is Admission Companion editorial, not an official/source explanation. Limited excerpts only; no blanket reuse licence or university endorsement claimed.",
-      "language": "mixed",
-      "difficulty": "medium",
-      "university": "",
-      "admissionUnit": "",
-      "examYear": null,
-      "isSample": false,
-      "common": false,
-      "previousYears": [],
-      "admissionTargets": [
-        {
-          "targetId": "ju",
-          "unit": "C",
-          "group": "Humanities"
-        }
-      ]
-    },
     {
       "subject": "বাংলা",
       "collection": "Satt Academy — selected Humanities excerpts",

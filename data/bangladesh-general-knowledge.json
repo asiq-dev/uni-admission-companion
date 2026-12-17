@@ -1,0 +1,2541 @@
+{
+  "questions": [
+    {
+      "subject": "সাধারণ জ্ঞান",
+      "chapter": "ভূগোল ও প্রশাসন",
+      "topic": "প্রশাসনিক বিভাগ",
+      "collection": "বাংলাদেশ — সাধারণ জ্ঞান অনুশীলন",
+      "question": "বাংলাদেশের জেলাগুলো মোট কয়টি প্রশাসনিক বিভাগে বিন্যস্ত?",
+      "options": [
+        "৮টি",
+        "৭টি",
+        "৯টি",
+        "৬টি"
+      ],
+      "correctAnswer": 0,
+      "explanation": "জাতীয় তথ্য বাতায়নের জেলা তালিকায় ঢাকা, চট্টগ্রাম, রাজশাহী, খুলনা, বরিশাল, সিলেট, রংপুর ও ময়মনসিংহ এই আটটি বিভাগ রয়েছে।",
+      "source": "Admission Companion — নতুন অনুশীলনী। বিষয়বস্তুর তথ্যসূত্র: বাংলাদেশ জাতীয় তথ্য বাতায়ন, জেলা তালিকা https://bangladesh.gov.bd/views/district-list/",
+      "language": "bn",
+      "difficulty": "easy",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "examYear": null
+    },
+    {
+      "subject": "সাধারণ জ্ঞান",
+      "chapter": "ভূগোল ও প্রশাসন",
+      "topic": "জেলা",
+      "collection": "বাংলাদেশ — সাধারণ জ্ঞান অনুশীলন",
+      "question": "জাতীয় তথ্য বাতায়নের বিভাগভিত্তিক তালিকায় বাংলাদেশের মোট জেলা কতটি?",
+      "options": [
+        "৬৪টি",
+        "৬১টি",
+        "৬৮টি",
+        "৬০টি"
+      ],
+      "correctAnswer": 0,
+      "explanation": "আটটি প্রশাসনিক বিভাগের অধীনে ৬৪টি জেলা রয়েছে।",
+      "source": "Admission Companion — নতুন অনুশীলনী। বিষয়বস্তুর তথ্যসূত্র: বাংলাদেশ জাতীয় তথ্য বাতায়ন, জেলা তালিকা https://bangladesh.gov.bd/views/district-list/",
+      "language": "bn",
+      "difficulty": "easy",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "examYear": null
+    },
+    {
+      "subject": "সাধারণ জ্ঞান",
+      "chapter": "ভূগোল ও প্রশাসন",
+      "topic": "ঢাকা বিভাগ",
+      "collection": "বাংলাদেশ — সাধারণ জ্ঞান অনুশীলন",
+      "question": "শরীয়তপুর ও মাদারীপুর কোন বিভাগের জেলা?",
+      "options": [
+        "চট্টগ্রাম",
+        "ঢাকা",
+        "বরিশাল",
+        "খুলনা"
+      ],
+      "correctAnswer": 1,
+      "explanation": "শরীয়তপুর ও মাদারীপুর উভয় জেলাই ঢাকা বিভাগের অন্তর্ভুক্ত।",
+      "source": "Admission Companion — নতুন অনুশীলনী। বিষয়বস্তুর তথ্যসূত্র: বাংলাদেশ জাতীয় তথ্য বাতায়ন, জেলা তালিকা https://bangladesh.gov.bd/views/district-list/",
+      "language": "bn",
+      "difficulty": "easy",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "examYear": null
+    },
+    {
+      "subject": "সাধারণ জ্ঞান",
+      "chapter": "ভূগোল ও প্রশাসন",
+      "topic": "ঢাকা বিভাগ",
+      "collection": "বাংলাদেশ — সাধারণ জ্ঞান অনুশীলন",
+      "question": "ঢাকা বিভাগের দুটি জেলার সঠিক জোড়া কোনটি?",
+      "options": [
+        "টাঙ্গাইল ও জামালপুর",
+        "নরসিংদী ও মুন্সীগঞ্জ",
+        "কিশোরগঞ্জ ও নেত্রকোণা",
+        "গোপালগঞ্জ ও বাগেরহাট"
+      ],
+      "correctAnswer": 1,
+      "explanation": "জাতীয় তথ্য বাতায়নে নরসিংদী ও মুন্সীগঞ্জ ঢাকা বিভাগের তালিকায়। জামালপুর ও নেত্রকোণা ময়মনসিংহে, আর বাগেরহাট খুলনায়।",
+      "source": "Admission Companion — নতুন অনুশীলনী। বিষয়বস্তুর তথ্যসূত্র: বাংলাদেশ জাতীয় তথ্য বাতায়ন, জেলা তালিকা https://bangladesh.gov.bd/views/district-list/",
+      "language": "bn",
+      "difficulty": "medium",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "examYear": null
+    },
+    {
+      "subject": "সাধারণ জ্ঞান",
+      "chapter": "ভূগোল ও প্রশাসন",
+      "topic": "খুলনা বিভাগ",
+      "collection": "বাংলাদেশ — সাধারণ জ্ঞান অনুশীলন",
+      "question": "কুষ্টিয়া ও মেহেরপুর কোন বিভাগের অন্তর্ভুক্ত?",
+      "options": [
+        "বরিশাল",
+        "রাজশাহী",
+        "ঢাকা",
+        "খুলনা"
+      ],
+      "correctAnswer": 3,
+      "explanation": "কুষ্টিয়া ও মেহেরপুর, দুটি জেলাই খুলনা বিভাগের সরকারি জেলা তালিকায় রয়েছে।",
+      "source": "Admission Companion — নতুন অনুশীলনী। বিষয়বস্তুর তথ্যসূত্র: বাংলাদেশ জাতীয় তথ্য বাতায়ন, জেলা তালিকা https://bangladesh.gov.bd/views/district-list/",
+      "language": "bn",
+      "difficulty": "easy",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "examYear": null
+    },
+    {
+      "subject": "সাধারণ জ্ঞান",
+      "chapter": "ভূগোল ও প্রশাসন",
+      "topic": "খুলনা বিভাগ",
+      "collection": "বাংলাদেশ — সাধারণ জ্ঞান অনুশীলন",
+      "question": "কোন জোড়ার উভয় জেলাই খুলনা বিভাগে অবস্থিত?",
+      "options": [
+        "সাতক্ষীরা ও নড়াইল",
+        "চুয়াডাঙ্গা ও পাবনা",
+        "বাগেরহাট ও গোপালগঞ্জ",
+        "সাতক্ষীরা ও পিরোজপুর"
+      ],
+      "correctAnswer": 0,
+      "explanation": "সাতক্ষীরা ও নড়াইল খুলনা বিভাগের জেলা। পিরোজপুর বরিশালে, গোপালগঞ্জ ঢাকায় ও পাবনা রাজশাহীতে।",
+      "source": "Admission Companion — নতুন অনুশীলনী। বিষয়বস্তুর তথ্যসূত্র: বাংলাদেশ জাতীয় তথ্য বাতায়ন, জেলা তালিকা https://bangladesh.gov.bd/views/district-list/",
+      "language": "bn",
+      "difficulty": "medium",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "examYear": null
+    },
+    {
+      "subject": "সাধারণ জ্ঞান",
+      "chapter": "ভূগোল ও প্রশাসন",
+      "topic": "পার্বত্য জেলা",
+      "collection": "বাংলাদেশ — সাধারণ জ্ঞান অনুশীলন",
+      "question": "রাঙামাটি, খাগড়াছড়ি ও বান্দরবান কোন প্রশাসনিক বিভাগে?",
+      "options": [
+        "সিলেট",
+        "ময়মনসিংহ",
+        "খুলনা",
+        "চট্টগ্রাম"
+      ],
+      "correctAnswer": 3,
+      "explanation": "তিনটি পার্বত্য জেলাই চট্টগ্রাম বিভাগের অন্তর্ভুক্ত।",
+      "source": "Admission Companion — নতুন অনুশীলনী। বিষয়বস্তুর তথ্যসূত্র: বাংলাদেশ জাতীয় তথ্য বাতায়ন, জেলা তালিকা https://bangladesh.gov.bd/views/district-list/",
+      "language": "bn",
+      "difficulty": "easy",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "examYear": null
+    },
+    {
+      "subject": "সাধারণ জ্ঞান",
+      "chapter": "ভূগোল ও প্রশাসন",
+      "topic": "চট্টগ্রাম বিভাগ",
+      "collection": "বাংলাদেশ — সাধারণ জ্ঞান অনুশীলন",
+      "question": "ফেনী ও চাঁদপুরের সঙ্গে নিচের কোন জেলাটি একই বিভাগের?",
+      "options": [
+        "শরীয়তপুর",
+        "হবিগঞ্জ",
+        "কিশোরগঞ্জ",
+        "লক্ষ্মীপুর"
+      ],
+      "correctAnswer": 3,
+      "explanation": "ফেনী, চাঁদপুর ও লক্ষ্মীপুর চট্টগ্রাম বিভাগের জেলা।",
+      "source": "Admission Companion — নতুন অনুশীলনী। বিষয়বস্তুর তথ্যসূত্র: বাংলাদেশ জাতীয় তথ্য বাতায়ন, জেলা তালিকা https://bangladesh.gov.bd/views/district-list/",
+      "language": "bn",
+      "difficulty": "medium",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "examYear": null
+    },
+    {
+      "subject": "সাধারণ জ্ঞান",
+      "chapter": "ভূগোল ও প্রশাসন",
+      "topic": "রাজশাহী বিভাগ",
+      "collection": "বাংলাদেশ — সাধারণ জ্ঞান অনুশীলন",
+      "question": "পাবনা ও নাটোর কোন বিভাগের জেলা?",
+      "options": [
+        "রংপুর",
+        "রাজশাহী",
+        "ঢাকা",
+        "খুলনা"
+      ],
+      "correctAnswer": 1,
+      "explanation": "জাতীয় তথ্য বাতায়নে পাবনা ও নাটোর উভয় জেলাই রাজশাহী বিভাগের তালিকায়।",
+      "source": "Admission Companion — নতুন অনুশীলনী। বিষয়বস্তুর তথ্যসূত্র: বাংলাদেশ জাতীয় তথ্য বাতায়ন, জেলা তালিকা https://bangladesh.gov.bd/views/district-list/",
+      "language": "bn",
+      "difficulty": "easy",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "examYear": null
+    },
+    {
+      "subject": "সাধারণ জ্ঞান",
+      "chapter": "ভূগোল ও প্রশাসন",
+      "topic": "রাজশাহী বিভাগ",
+      "collection": "বাংলাদেশ — সাধারণ জ্ঞান অনুশীলন",
+      "question": "বগুড়ার সঙ্গে একই বিভাগে আছে কোন জেলা?",
+      "options": [
+        "দিনাজপুর",
+        "জয়পুরহাট",
+        "গাইবান্ধা",
+        "টাঙ্গাইল"
+      ],
+      "correctAnswer": 1,
+      "explanation": "বগুড়া ও জয়পুরহাট রাজশাহী বিভাগের জেলা। গাইবান্ধা ও দিনাজপুর রংপুরে, টাঙ্গাইল ঢাকায়।",
+      "source": "Admission Companion — নতুন অনুশীলনী। বিষয়বস্তুর তথ্যসূত্র: বাংলাদেশ জাতীয় তথ্য বাতায়ন, জেলা তালিকা https://bangladesh.gov.bd/views/district-list/",
+      "language": "bn",
+      "difficulty": "medium",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "examYear": null
+    },
+    {
+      "subject": "সাধারণ জ্ঞান",
+      "chapter": "ভূগোল ও প্রশাসন",
+      "topic": "সিলেট বিভাগ",
+      "collection": "বাংলাদেশ — সাধারণ জ্ঞান অনুশীলন",
+      "question": "হবিগঞ্জ ও মৌলভীবাজার কোন বিভাগের অন্তর্ভুক্ত?",
+      "options": [
+        "সিলেট",
+        "ময়মনসিংহ",
+        "ঢাকা",
+        "চট্টগ্রাম"
+      ],
+      "correctAnswer": 0,
+      "explanation": "হবিগঞ্জ ও মৌলভীবাজার সিলেট বিভাগের জেলা।",
+      "source": "Admission Companion — নতুন অনুশীলনী। বিষয়বস্তুর তথ্যসূত্র: বাংলাদেশ জাতীয় তথ্য বাতায়ন, জেলা তালিকা https://bangladesh.gov.bd/views/district-list/",
+      "language": "bn",
+      "difficulty": "easy",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "examYear": null
+    },
+    {
+      "subject": "সাধারণ জ্ঞান",
+      "chapter": "ভূগোল ও প্রশাসন",
+      "topic": "সিলেট বিভাগ",
+      "collection": "বাংলাদেশ — সাধারণ জ্ঞান অনুশীলন",
+      "question": "কোন জেলাটি সিলেট বিভাগের সীমানার ভেতরে?",
+      "options": [
+        "কিশোরগঞ্জ",
+        "ব্রাহ্মণবাড়িয়া",
+        "নেত্রকোণা",
+        "সুনামগঞ্জ"
+      ],
+      "correctAnswer": 3,
+      "explanation": "সুনামগঞ্জ সিলেট বিভাগে। নেত্রকোণা ময়মনসিংহে, কিশোরগঞ্জ ঢাকায় এবং ব্রাহ্মণবাড়িয়া চট্টগ্রাম বিভাগে।",
+      "source": "Admission Companion — নতুন অনুশীলনী। বিষয়বস্তুর তথ্যসূত্র: বাংলাদেশ জাতীয় তথ্য বাতায়ন, জেলা তালিকা https://bangladesh.gov.bd/views/district-list/",
+      "language": "bn",
+      "difficulty": "medium",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "examYear": null
+    },
+    {
+      "subject": "সাধারণ জ্ঞান",
+      "chapter": "ভূগোল ও প্রশাসন",
+      "topic": "রংপুর বিভাগ",
+      "collection": "বাংলাদেশ — সাধারণ জ্ঞান অনুশীলন",
+      "question": "পঞ্চগড় ও ঠাকুরগাঁও কোন বিভাগের জেলা?",
+      "options": [
+        "রংপুর",
+        "ঢাকা",
+        "রাজশাহী",
+        "ময়মনসিংহ"
+      ],
+      "correctAnswer": 0,
+      "explanation": "উত্তরাঞ্চলের পঞ্চগড় ও ঠাকুরগাঁও রংপুর বিভাগের অন্তর্ভুক্ত।",
+      "source": "Admission Companion — নতুন অনুশীলনী। বিষয়বস্তুর তথ্যসূত্র: বাংলাদেশ জাতীয় তথ্য বাতায়ন, জেলা তালিকা https://bangladesh.gov.bd/views/district-list/",
+      "language": "bn",
+      "difficulty": "easy",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "examYear": null
+    },
+    {
+      "subject": "সাধারণ জ্ঞান",
+      "chapter": "ভূগোল ও প্রশাসন",
+      "topic": "রংপুর বিভাগ",
+      "collection": "বাংলাদেশ — সাধারণ জ্ঞান অনুশীলন",
+      "question": "কুড়িগ্রাম ও লালমনিরহাটের সঙ্গে একই বিভাগে কোন জেলাটি?",
+      "options": [
+        "জামালপুর",
+        "সিরাজগঞ্জ",
+        "জয়পুরহাট",
+        "নীলফামারী"
+      ],
+      "correctAnswer": 3,
+      "explanation": "কুড়িগ্রাম, লালমনিরহাট ও নীলফামারী তিনটিই রংপুর বিভাগের অন্তর্ভুক্ত।",
+      "source": "Admission Companion — নতুন অনুশীলনী। বিষয়বস্তুর তথ্যসূত্র: বাংলাদেশ জাতীয় তথ্য বাতায়ন, জেলা তালিকা https://bangladesh.gov.bd/views/district-list/",
+      "language": "bn",
+      "difficulty": "medium",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "examYear": null
+    },
+    {
+      "subject": "সাধারণ জ্ঞান",
+      "chapter": "ভূগোল ও প্রশাসন",
+      "topic": "ময়মনসিংহ বিভাগ",
+      "collection": "বাংলাদেশ — সাধারণ জ্ঞান অনুশীলন",
+      "question": "শেরপুর ও জামালপুর কোন বিভাগের জেলা?",
+      "options": [
+        "ময়মনসিংহ",
+        "ঢাকা",
+        "রংপুর",
+        "সিলেট"
+      ],
+      "correctAnswer": 0,
+      "explanation": "শেরপুর ও জামালপুর ময়মনসিংহ বিভাগের সরকারি জেলা তালিকায় রয়েছে।",
+      "source": "Admission Companion — নতুন অনুশীলনী। বিষয়বস্তুর তথ্যসূত্র: বাংলাদেশ জাতীয় তথ্য বাতায়ন, জেলা তালিকা https://bangladesh.gov.bd/views/district-list/",
+      "language": "bn",
+      "difficulty": "easy",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "examYear": null
+    },
+    {
+      "subject": "সাধারণ জ্ঞান",
+      "chapter": "ভূগোল ও প্রশাসন",
+      "topic": "ময়মনসিংহ বিভাগ",
+      "collection": "বাংলাদেশ — সাধারণ জ্ঞান অনুশীলন",
+      "question": "কোন জেলাটি ময়মনসিংহ বিভাগের অন্তর্ভুক্ত?",
+      "options": [
+        "নেত্রকোণা",
+        "কিশোরগঞ্জ",
+        "সুনামগঞ্জ",
+        "টাঙ্গাইল"
+      ],
+      "correctAnswer": 0,
+      "explanation": "নেত্রকোণা ময়মনসিংহে। কিশোরগঞ্জ ও টাঙ্গাইল ঢাকা বিভাগে এবং সুনামগঞ্জ সিলেট বিভাগে।",
+      "source": "Admission Companion — নতুন অনুশীলনী। বিষয়বস্তুর তথ্যসূত্র: বাংলাদেশ জাতীয় তথ্য বাতায়ন, জেলা তালিকা https://bangladesh.gov.bd/views/district-list/",
+      "language": "bn",
+      "difficulty": "medium",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "examYear": null
+    },
+    {
+      "subject": "সাধারণ জ্ঞান",
+      "chapter": "ভূগোল ও প্রশাসন",
+      "topic": "বরিশাল বিভাগ",
+      "collection": "বাংলাদেশ — সাধারণ জ্ঞান অনুশীলন",
+      "question": "ভোলা ও পটুয়াখালী কোন বিভাগের অন্তর্ভুক্ত?",
+      "options": [
+        "চট্টগ্রাম",
+        "বরিশাল",
+        "খুলনা",
+        "ঢাকা"
+      ],
+      "correctAnswer": 1,
+      "explanation": "ভোলা ও পটুয়াখালী উভয় জেলাই বরিশাল বিভাগে।",
+      "source": "Admission Companion — নতুন অনুশীলনী। বিষয়বস্তুর তথ্যসূত্র: বাংলাদেশ জাতীয় তথ্য বাতায়ন, জেলা তালিকা https://bangladesh.gov.bd/views/district-list/",
+      "language": "bn",
+      "difficulty": "easy",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "examYear": null
+    },
+    {
+      "subject": "সাধারণ জ্ঞান",
+      "chapter": "ভূগোল ও প্রশাসন",
+      "topic": "বরিশাল বিভাগ",
+      "collection": "বাংলাদেশ — সাধারণ জ্ঞান অনুশীলন",
+      "question": "বরগুনার সঙ্গে কোন জেলাটি একই বিভাগে পড়ে?",
+      "options": [
+        "লক্ষ্মীপুর",
+        "বাগেরহাট",
+        "মাদারীপুর",
+        "ঝালকাঠি"
+      ],
+      "correctAnswer": 3,
+      "explanation": "বরগুনা ও ঝালকাঠি বরিশাল বিভাগে। বাগেরহাট খুলনায়, লক্ষ্মীপুর চট্টগ্রামে ও মাদারীপুর ঢাকায়।",
+      "source": "Admission Companion — নতুন অনুশীলনী। বিষয়বস্তুর তথ্যসূত্র: বাংলাদেশ জাতীয় তথ্য বাতায়ন, জেলা তালিকা https://bangladesh.gov.bd/views/district-list/",
+      "language": "bn",
+      "difficulty": "medium",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "examYear": null
+    },
+    {
+      "subject": "সাধারণ জ্ঞান",
+      "chapter": "ভূগোল ও প্রশাসন",
+      "topic": "সীমান্ত",
+      "collection": "বাংলাদেশ — সাধারণ জ্ঞান অনুশীলন",
+      "question": "ভারত ছাড়াও বাংলাদেশের স্থলসীমান্ত আর কোন দেশের সঙ্গে রয়েছে?",
+      "options": [
+        "মিয়ানমার",
+        "চীন",
+        "ভুটান",
+        "নেপাল"
+      ],
+      "correctAnswer": 0,
+      "explanation": "বাংলাদেশের স্থলসীমান্ত আছে ভারত ও মিয়ানমারের সঙ্গে। মিয়ানমার সীমান্ত দেশের দক্ষিণ-পূর্ব দিকে।",
+      "source": "Admission Companion — নতুন অনুশীলনী। বিষয়বস্তুর তথ্যসূত্র: বাংলাপিডিয়া, বাংলাদেশ https://en.banglapedia.org/index.php?title=Bangladesh",
+      "language": "bn",
+      "difficulty": "easy",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "examYear": null
+    },
+    {
+      "subject": "সাধারণ জ্ঞান",
+      "chapter": "ভূগোল ও প্রশাসন",
+      "topic": "উপকূল",
+      "collection": "বাংলাদেশ — সাধারণ জ্ঞান অনুশীলন",
+      "question": "বাংলাদেশের উপকূল কোন জলভাগের দিকে মুখ করে আছে?",
+      "options": [
+        "লোহিত সাগর",
+        "আরব সাগর",
+        "বঙ্গোপসাগর",
+        "আন্দামান সাগর"
+      ],
+      "correctAnswer": 2,
+      "explanation": "বাংলাদেশের দক্ষিণ উপকূল বঙ্গোপসাগরের তীরে অবস্থিত।",
+      "source": "Admission Companion — নতুন অনুশীলনী। বিষয়বস্তুর তথ্যসূত্র: বাংলাপিডিয়া, বাংলাদেশ https://en.banglapedia.org/index.php?title=Bangladesh",
+      "language": "bn",
+      "difficulty": "easy",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "examYear": null
+    },
+    {
+      "subject": "সাধারণ জ্ঞান",
+      "chapter": "ভূগোল ও প্রশাসন",
+      "topic": "বদ্বীপ",
+      "collection": "বাংলাদেশ — সাধারণ জ্ঞান অনুশীলন",
+      "question": "সুন্দরবনের বদ্বীপ গঠনের সঙ্গে কোন নদীব্যবস্থা সংশ্লিষ্ট?",
+      "options": [
+        "কর্ণফুলী, হালদা ও সাঙ্গু",
+        "তিস্তা, ধরলা ও দুধকুমার",
+        "গঙ্গা, ব্রহ্মপুত্র ও মেঘনা",
+        "সুরমা, খোয়াই ও ধলাই"
+      ],
+      "correctAnswer": 2,
+      "explanation": "ইউনেসকোর বিবরণ অনুযায়ী সুন্দরবন গঙ্গা, ব্রহ্মপুত্র ও মেঘনার বদ্বীপে অবস্থিত।",
+      "source": "Admission Companion — নতুন অনুশীলনী। বিষয়বস্তুর তথ্যসূত্র: UNESCO World Heritage, The Sundarbans https://whc.unesco.org/en/list/798/",
+      "language": "bn",
+      "difficulty": "medium",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "examYear": null
+    },
+    {
+      "subject": "সাধারণ জ্ঞান",
+      "chapter": "ভূগোল ও প্রশাসন",
+      "topic": "কর্ণফুলী নদী",
+      "collection": "বাংলাদেশ — সাধারণ জ্ঞান অনুশীলন",
+      "question": "কাপ্তাইয়ের জলবিদ্যুৎকেন্দ্রের জন্য বাঁধটি কোন নদীতে নির্মিত?",
+      "options": [
+        "তিস্তা",
+        "সাঙ্গু",
+        "কর্ণফুলী",
+        "ফেনী"
+      ],
+      "correctAnswer": 2,
+      "explanation": "রাঙামাটির কাপ্তাইয়ে কর্ণফুলী নদীর ওপর বাঁধ নির্মাণ করে জলবিদ্যুৎ উৎপাদনের ব্যবস্থা করা হয়েছে।",
+      "source": "Admission Companion — নতুন অনুশীলনী। বিষয়বস্তুর তথ্যসূত্র: বাংলাপিডিয়া, কর্ণফুলী https://en.banglapedia.org/index.php?title=Karnafuli_River",
+      "language": "bn",
+      "difficulty": "medium",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "examYear": null
+    },
+    {
+      "subject": "সাধারণ জ্ঞান",
+      "chapter": "ভূগোল ও প্রশাসন",
+      "topic": "ব্রহ্মপুত্র ও যমুনা",
+      "collection": "বাংলাদেশ — সাধারণ জ্ঞান অনুশীলন",
+      "question": "বাংলাদেশে ব্রহ্মপুত্রের মূল প্রবাহ দক্ষিণ দিকে কোন নামে পরিচিত?",
+      "options": [
+        "সুরমা",
+        "ধলেশ্বরী",
+        "যমুনা",
+        "কুশিয়ারা"
+      ],
+      "correctAnswer": 2,
+      "explanation": "ব্রহ্মপুত্রের প্রধান প্রবাহ বাংলাদেশে যমুনা নামে দক্ষিণে নামে। পুরাতন ব্রহ্মপুত্র নামে এর আলাদা গতিপথও আছে।",
+      "source": "Admission Companion — নতুন অনুশীলনী। বিষয়বস্তুর তথ্যসূত্র: বাংলাপিডিয়া, ব্রহ্মপুত্র https://en.banglapedia.org/index.php?title=Brahmaputra_River",
+      "language": "bn",
+      "difficulty": "medium",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "examYear": null
+    },
+    {
+      "subject": "সাধারণ জ্ঞান",
+      "chapter": "ভূগোল ও প্রশাসন",
+      "topic": "হাওর",
+      "collection": "বাংলাদেশ — সাধারণ জ্ঞান অনুশীলন",
+      "question": "হাকালুকি হাওর কোন দুই জেলায় বিস্তৃত?",
+      "options": [
+        "সিলেট ও সুনামগঞ্জ",
+        "সুনামগঞ্জ ও নেত্রকোণা",
+        "হবিগঞ্জ ও কিশোরগঞ্জ",
+        "মৌলভীবাজার ও সিলেট"
+      ],
+      "correctAnswer": 3,
+      "explanation": "হাকালুকি হাওরের বিস্তৃতি মৌলভীবাজার ও সিলেট জেলার অংশজুড়ে।",
+      "source": "Admission Companion — নতুন অনুশীলনী। বিষয়বস্তুর তথ্যসূত্র: বাংলাপিডিয়া, হাকালুকি হাওর https://en.banglapedia.org/index.php?title=Hakaluki_Haor",
+      "language": "bn",
+      "difficulty": "medium",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "examYear": null
+    },
+    {
+      "subject": "সাধারণ জ্ঞান",
+      "chapter": "ভূগোল ও প্রশাসন",
+      "topic": "চট্টগ্রাম বন্দর",
+      "collection": "বাংলাদেশ — সাধারণ জ্ঞান অনুশীলন",
+      "question": "বাংলাপিডিয়ার নদীবিবরণ অনুযায়ী চট্টগ্রাম সমুদ্রবন্দর কোন নদীর তীরে?",
+      "options": [
+        "হালদা",
+        "কর্ণফুলী",
+        "সাঙ্গু",
+        "মাতামুহুরী"
+      ],
+      "correctAnswer": 1,
+      "explanation": "কর্ণফুলী নদীর তীর ধরে চট্টগ্রাম বন্দর গড়ে উঠেছে। নদীটি বঙ্গোপসাগরে গিয়ে মিশেছে।",
+      "source": "Admission Companion — নতুন অনুশীলনী। বিষয়বস্তুর তথ্যসূত্র: বাংলাপিডিয়া, কর্ণফুলী https://en.banglapedia.org/index.php?title=Karnafuli_River",
+      "language": "bn",
+      "difficulty": "medium",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "examYear": null
+    },
+    {
+      "subject": "সাধারণ জ্ঞান",
+      "chapter": "ইতিহাস ও মুক্তিযুদ্ধ",
+      "topic": "বঙ্গভঙ্গ",
+      "collection": "বাংলাদেশ — সাধারণ জ্ঞান অনুশীলন",
+      "question": "১৯০৫ সালের বঙ্গভঙ্গ কার্যকর হওয়ার সময় ভারতের ভাইসরয় কে ছিলেন?",
+      "options": [
+        "লর্ড মিন্টো",
+        "লর্ড হার্ডিঞ্জ",
+        "লর্ড মাউন্টব্যাটেন",
+        "লর্ড কার্জন"
+      ],
+      "correctAnswer": 3,
+      "explanation": "কার্জনের প্রশাসন ১৯০৫ সালের ১৬ অক্টোবর বঙ্গভঙ্গ কার্যকর করে।",
+      "source": "Admission Companion — নতুন অনুশীলনী। বিষয়বস্তুর তথ্যসূত্র: বাংলাপিডিয়া, বঙ্গভঙ্গ https://en.banglapedia.org/index.php?title=Partition_of_Bengal%2C_1905",
+      "language": "bn",
+      "difficulty": "medium",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "examYear": null
+    },
+    {
+      "subject": "সাধারণ জ্ঞান",
+      "chapter": "ইতিহাস ও মুক্তিযুদ্ধ",
+      "topic": "বঙ্গভঙ্গ রদ",
+      "collection": "বাংলাদেশ — সাধারণ জ্ঞান অনুশীলন",
+      "question": "১৯০৫ সালে কার্যকর বঙ্গভঙ্গ কোন সালে রদের ঘোষণা আসে?",
+      "options": [
+        "১৯৪৭",
+        "১৯০৬",
+        "১৯১৯",
+        "১৯১১"
+      ],
+      "correctAnswer": 3,
+      "explanation": "১৯১১ সালের দিল্লি দরবারে রাজা পঞ্চম জর্জ বঙ্গভঙ্গ রদের ঘোষণা দেন।",
+      "source": "Admission Companion — নতুন অনুশীলনী। বিষয়বস্তুর তথ্যসূত্র: বাংলাপিডিয়া, বঙ্গভঙ্গ রদ https://en.banglapedia.org/index.php?title=Annulment_of_Bengal_Partition",
+      "language": "bn",
+      "difficulty": "medium",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "examYear": null
+    },
+    {
+      "subject": "সাধারণ জ্ঞান",
+      "chapter": "ইতিহাস ও মুক্তিযুদ্ধ",
+      "topic": "মুসলিম লীগ",
+      "collection": "বাংলাদেশ — সাধারণ জ্ঞান অনুশীলন",
+      "question": "ঢাকায় সর্বভারতীয় মুসলিম লীগ কোন সালে প্রতিষ্ঠিত হয়?",
+      "options": [
+        "১৮৮৫",
+        "১৯০৬",
+        "১৯১১",
+        "১৯০৫"
+      ],
+      "correctAnswer": 1,
+      "explanation": "ঢাকায় ১৯০৬ সালের ডিসেম্বরের সম্মেলনে সর্বভারতীয় মুসলিম লীগ প্রতিষ্ঠিত হয়।",
+      "source": "Admission Companion — নতুন অনুশীলনী। বিষয়বস্তুর তথ্যসূত্র: বাংলাপিডিয়া, মুসলিম লীগ https://en.banglapedia.org/index.php?title=Muslim_League",
+      "language": "bn",
+      "difficulty": "medium",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "examYear": null
+    },
+    {
+      "subject": "সাধারণ জ্ঞান",
+      "chapter": "ইতিহাস ও মুক্তিযুদ্ধ",
+      "topic": "ভাষা আন্দোলন",
+      "collection": "বাংলাদেশ — সাধারণ জ্ঞান অনুশীলন",
+      "question": "১৯৪৮ সালে পাকিস্তান গণপরিষদে বাংলাকে পরিষদের ভাষা হিসেবে যুক্ত করার প্রস্তাব দেন কে?",
+      "options": [
+        "আবদুল মতিন",
+        "মওলানা আবদুল হামিদ খান ভাসানী",
+        "আবুল হাশিম",
+        "ধীরেন্দ্রনাথ দত্ত"
+      ],
+      "correctAnswer": 3,
+      "explanation": "ধীরেন্দ্রনাথ দত্ত ১৯৪৮ সালের ফেব্রুয়ারিতে প্রস্তাব করেন, গণপরিষদের কার্যক্রমে ইংরেজি ও উর্দুর পাশাপাশি বাংলা ব্যবহারের সুযোগ রাখা হোক।",
+      "source": "Admission Companion — নতুন অনুশীলনী। বিষয়বস্তুর তথ্যসূত্র: বাংলাপিডিয়া, ভাষা আন্দোলন https://en.banglapedia.org/index.php?title=Language_Movement",
+      "language": "bn",
+      "difficulty": "medium",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "examYear": null
+    },
+    {
+      "subject": "সাধারণ জ্ঞান",
+      "chapter": "ইতিহাস ও মুক্তিযুদ্ধ",
+      "topic": "ভাষা আন্দোলন",
+      "collection": "বাংলাদেশ — সাধারণ জ্ঞান অনুশীলন",
+      "question": "১৯৫২ সালের ২১ ফেব্রুয়ারি ছাত্ররা সমাবেশের ওপর জারি করা কোন ধারা অমান্য করেন?",
+      "options": [
+        "৫৪ ধারা",
+        "১৪৪ ধারা",
+        "৩০২ ধারা",
+        "১০৭ ধারা"
+      ],
+      "correctAnswer": 1,
+      "explanation": "ঢাকায় সমাবেশ ও মিছিল ঠেকাতে ১৪৪ ধারা জারি করা হয়েছিল। ছাত্ররা তা অমান্য করে বের হন।",
+      "source": "Admission Companion — নতুন অনুশীলনী। বিষয়বস্তুর তথ্যসূত্র: বাংলাপিডিয়া, ভাষা আন্দোলন https://en.banglapedia.org/index.php?title=Language_Movement",
+      "language": "bn",
+      "difficulty": "medium",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "examYear": null
+    },
+    {
+      "subject": "সাধারণ জ্ঞান",
+      "chapter": "ইতিহাস ও মুক্তিযুদ্ধ",
+      "topic": "প্রথম শহীদ মিনার",
+      "collection": "বাংলাদেশ — সাধারণ জ্ঞান অনুশীলন",
+      "question": "১৯৫২ সালের প্রথম শহীদ মিনারটি উদ্যোগ নিয়ে গড়ে তোলেন কারা?",
+      "options": [
+        "বাংলা একাডেমির গবেষকেরা",
+        "ঢাকা সিটি করপোরেশনের প্রকৌশলীরা",
+        "ঢাকা বিশ্ববিদ্যালয়ের সিনেট সদস্যরা",
+        "ঢাকা মেডিকেল কলেজের ছাত্ররা"
+      ],
+      "correctAnswer": 3,
+      "explanation": "গুলিতে নিহত ভাষা আন্দোলনকারীদের স্মরণে ঢাকা মেডিকেল কলেজের ছাত্ররা ২৩ ফেব্রুয়ারি প্রথম স্মৃতিস্তম্ভটি নির্মাণ করেন।",
+      "source": "Admission Companion — নতুন অনুশীলনী। বিষয়বস্তুর তথ্যসূত্র: বাংলাপিডিয়া, শহীদ মিনার https://en.banglapedia.org/index.php?title=Shaheed_Minar",
+      "language": "bn",
+      "difficulty": "medium",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "examYear": null
+    },
+    {
+      "subject": "সাধারণ জ্ঞান",
+      "chapter": "ইতিহাস ও মুক্তিযুদ্ধ",
+      "topic": "ভাষার সাংবিধানিক স্বীকৃতি",
+      "collection": "বাংলাদেশ — সাধারণ জ্ঞান অনুশীলন",
+      "question": "১৯৫৬ সালের পাকিস্তানের সংবিধানে উর্দুর সঙ্গে আর কোন ভাষা রাষ্ট্রভাষার স্বীকৃতি পায়?",
+      "options": [
+        "সিন্ধি",
+        "বাংলা",
+        "পাঞ্জাবি",
+        "পশতু"
+      ],
+      "correctAnswer": 1,
+      "explanation": "ভাষা আন্দোলনের পর ১৯৫৬ সালের সংবিধানে বাংলা ও উর্দু দুটি ভাষাকেই পাকিস্তানের রাষ্ট্রভাষা হিসেবে স্বীকৃতি দেওয়া হয়।",
+      "source": "Admission Companion — নতুন অনুশীলনী। বিষয়বস্তুর তথ্যসূত্র: বাংলাপিডিয়া, ভাষা আন্দোলন https://en.banglapedia.org/index.php?title=Language_Movement",
+      "language": "bn",
+      "difficulty": "medium",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "examYear": null
+    },
+    {
+      "subject": "সাধারণ জ্ঞান",
+      "chapter": "ইতিহাস ও মুক্তিযুদ্ধ",
+      "topic": "ছয় দফা",
+      "collection": "বাংলাদেশ — সাধারণ জ্ঞান অনুশীলন",
+      "question": "১৯৬৬ সালে ছয় দফা কর্মসূচি প্রথম যে রাজনৈতিক সম্মেলনে উপস্থাপিত হয়, সেটি কোন শহরে অনুষ্ঠিত হয়েছিল?",
+      "options": [
+        "ঢাকা",
+        "রাওয়ালপিন্ডি",
+        "করাচি",
+        "লাহোর"
+      ],
+      "correctAnswer": 3,
+      "explanation": "১৯৬৬ সালের ফেব্রুয়ারিতে লাহোরে বিরোধী রাজনৈতিক দলগুলোর সম্মেলনে শেখ মুজিবুর রহমান ছয় দফা দাবি উত্থাপন করেন।",
+      "source": "Admission Companion — নতুন অনুশীলনী। বিষয়বস্তুর তথ্যসূত্র: বাংলাপিডিয়া, ছয় দফা কর্মসূচি https://en.banglapedia.org/index.php?title=Six-point_Programme",
+      "language": "bn",
+      "difficulty": "medium",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "examYear": null
+    },
+    {
+      "subject": "সাধারণ জ্ঞান",
+      "chapter": "ইতিহাস ও মুক্তিযুদ্ধ",
+      "topic": "৭ মার্চের ভাষণ",
+      "collection": "বাংলাদেশ — সাধারণ জ্ঞান অনুশীলন",
+      "question": "যে ঐতিহাসিক ভাষণটি ইউনেসকোর মেমোরি অব দ্য ওয়ার্ল্ড নিবন্ধনে আছে, সেটি ১৯৭১ সালের কোন তারিখে দেওয়া হয়েছিল?",
+      "options": [
+        "১০ এপ্রিল",
+        "২৫ মার্চ",
+        "১ মার্চ",
+        "৭ মার্চ"
+      ],
+      "correctAnswer": 3,
+      "explanation": "ভাষণটি ঢাকায় ১৯৭১ সালের ৭ মার্চ দেওয়া হয়। ইউনেসকো ভাষণটির রেকর্ডকে প্রামাণ্য ঐতিহ্য হিসেবে নিবন্ধন করেছে।",
+      "source": "Admission Companion — নতুন অনুশীলনী। বিষয়বস্তুর তথ্যসূত্র: UNESCO Memory of the World https://www.unesco.org/en/memory-world/historic-7th-march-speech-bangabandhu-sheikh-mujibur-rahman",
+      "language": "bn",
+      "difficulty": "easy",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "examYear": null
+    },
+    {
+      "subject": "সাধারণ জ্ঞান",
+      "chapter": "ইতিহাস ও মুক্তিযুদ্ধ",
+      "topic": "মুজিবনগর সরকার",
+      "collection": "বাংলাদেশ — সাধারণ জ্ঞান অনুশীলন",
+      "question": "মুজিবনগর সরকার গঠনের তারিখ কোনটি?",
+      "options": [
+        "১০ এপ্রিল ১৯৭১",
+        "১৬ ডিসেম্বর ১৯৭১",
+        "২৬ মার্চ ১৯৭১",
+        "১৭ এপ্রিল ১৯৭১"
+      ],
+      "correctAnswer": 0,
+      "explanation": "সরকার গঠিত হয় ১০ এপ্রিল। মুজিবনগরে শপথ গ্রহণ অনুষ্ঠিত হয় ১৭ এপ্রিল।",
+      "source": "Admission Companion — নতুন অনুশীলনী। বিষয়বস্তুর তথ্যসূত্র: বাংলাপিডিয়া, মুজিবনগর সরকার https://en.banglapedia.org/index.php?title=Mujibnagar_Government",
+      "language": "bn",
+      "difficulty": "medium",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "examYear": null
+    },
+    {
+      "subject": "সাধারণ জ্ঞান",
+      "chapter": "ইতিহাস ও মুক্তিযুদ্ধ",
+      "topic": "মুজিবনগর সরকারের শপথ",
+      "collection": "বাংলাদেশ — সাধারণ জ্ঞান অনুশীলন",
+      "question": "১৯৭১ সালের ১৭ এপ্রিল মুজিবনগর সরকার যে স্থানে শপথ নেয়, তার আগের নাম কী ছিল?",
+      "options": [
+        "পল্টন ময়দান",
+        "বর্ধমান হাউস",
+        "রেসকোর্স ময়দান",
+        "বৈদ্যনাথতলা"
+      ],
+      "correctAnswer": 3,
+      "explanation": "মেহেরপুরের বৈদ্যনাথতলায় শপথ অনুষ্ঠান হয়। স্থানটির নাম পরে মুজিবনগর হয়।",
+      "source": "Admission Companion — নতুন অনুশীলনী। বিষয়বস্তুর তথ্যসূত্র: বাংলাপিডিয়া, মুজিবনগর সরকার https://en.banglapedia.org/index.php?title=Mujibnagar_Government",
+      "language": "bn",
+      "difficulty": "medium",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "examYear": null
+    },
+    {
+      "subject": "সাধারণ জ্ঞান",
+      "chapter": "ইতিহাস ও মুক্তিযুদ্ধ",
+      "topic": "অস্থায়ী রাষ্ট্রপতি",
+      "collection": "বাংলাদেশ — সাধারণ জ্ঞান অনুশীলন",
+      "question": "মুক্তিযুদ্ধের সময় মুজিবনগর সরকারের অস্থায়ী রাষ্ট্রপতির দায়িত্ব পালন করেন কে?",
+      "options": [
+        "এম মনসুর আলী",
+        "এ এইচ এম কামারুজ্জামান",
+        "তাজউদ্দীন আহমদ",
+        "সৈয়দ নজরুল ইসলাম"
+      ],
+      "correctAnswer": 3,
+      "explanation": "রাষ্ট্রপতি শেখ মুজিবুর রহমানের অনুপস্থিতিতে উপরাষ্ট্রপতি সৈয়দ নজরুল ইসলাম অস্থায়ী রাষ্ট্রপতির দায়িত্ব পালন করেন।",
+      "source": "Admission Companion — নতুন অনুশীলনী। বিষয়বস্তুর তথ্যসূত্র: বাংলাপিডিয়া, মুজিবনগর সরকার https://en.banglapedia.org/index.php?title=Mujibnagar_Government",
+      "language": "bn",
+      "difficulty": "medium",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "examYear": null
+    },
+    {
+      "subject": "সাধারণ জ্ঞান",
+      "chapter": "ইতিহাস ও মুক্তিযুদ্ধ",
+      "topic": "মুক্তিযুদ্ধের সেক্টর",
+      "collection": "বাংলাদেশ — সাধারণ জ্ঞান অনুশীলন",
+      "question": "মুক্তিযুদ্ধের নিয়মিত সামরিক পরিচালনার জন্য দেশকে মোট কতটি সেক্টরে ভাগ করা হয়েছিল?",
+      "options": [
+        "১১টি",
+        "১২টি",
+        "৮টি",
+        "৯টি"
+      ],
+      "correctAnswer": 0,
+      "explanation": "মুক্তিযুদ্ধের সময় সামরিক কার্যক্রম পরিচালনায় মোট ১১টি সেক্টর গঠিত হয়।",
+      "source": "Admission Companion — নতুন অনুশীলনী। বিষয়বস্তুর তথ্যসূত্র: বাংলাপিডিয়া, মুক্তিযুদ্ধ https://en.banglapedia.org/index.php?title=War_of_Liberation%2C_The",
+      "language": "bn",
+      "difficulty": "easy",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "examYear": null
+    },
+    {
+      "subject": "সাধারণ জ্ঞান",
+      "chapter": "ইতিহাস ও মুক্তিযুদ্ধ",
+      "topic": "মুক্তিবাহিনীর নেতৃত্ব",
+      "collection": "বাংলাদেশ — সাধারণ জ্ঞান অনুশীলন",
+      "question": "মুক্তিযুদ্ধকালে বাংলাদেশ বাহিনীর প্রধান সেনাপতি কে ছিলেন?",
+      "options": [
+        "এ কে খন্দকার",
+        "খালেদ মোশাররফ",
+        "এম এ জি ওসমানী",
+        "কে এম শফিউল্লাহ"
+      ],
+      "correctAnswer": 2,
+      "explanation": "এম এ জি ওসমানী যুদ্ধকালীন বাংলাদেশ বাহিনীর প্রধান সেনাপতির দায়িত্ব পালন করেন।",
+      "source": "Admission Companion — নতুন অনুশীলনী। বিষয়বস্তুর তথ্যসূত্র: বাংলাপিডিয়া, মুক্তিযুদ্ধ https://en.banglapedia.org/index.php?title=War_of_Liberation%2C_The",
+      "language": "bn",
+      "difficulty": "medium",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "examYear": null
+    },
+    {
+      "subject": "সাধারণ জ্ঞান",
+      "chapter": "ইতিহাস ও মুক্তিযুদ্ধ",
+      "topic": "আত্মসমর্পণ",
+      "collection": "বাংলাদেশ — সাধারণ জ্ঞান অনুশীলন",
+      "question": "১৯৭১ সালের ১৬ ডিসেম্বর ঢাকায় পাকিস্তানি বাহিনীর পক্ষে আত্মসমর্পণের দলিলে স্বাক্ষর করেন কে?",
+      "options": [
+        "ইয়াহিয়া খান",
+        "রাও ফরমান আলী",
+        "এ এ কে নিয়াজি",
+        "টিক্কা খান"
+      ],
+      "correctAnswer": 2,
+      "explanation": "পাকিস্তানের পূর্বাঞ্চলীয় বাহিনীর অধিনায়ক এ এ কে নিয়াজি আত্মসমর্পণপত্রে স্বাক্ষর করেন।",
+      "source": "Admission Companion — নতুন অনুশীলনী। বিষয়বস্তুর তথ্যসূত্র: বাংলাপিডিয়া, মুক্তিযুদ্ধ https://en.banglapedia.org/index.php?title=War_of_Liberation%2C_The",
+      "language": "bn",
+      "difficulty": "medium",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "examYear": null
+    },
+    {
+      "subject": "সাধারণ জ্ঞান",
+      "chapter": "ইতিহাস ও মুক্তিযুদ্ধ",
+      "topic": "জাতীয় দিবস",
+      "collection": "বাংলাদেশ — সাধারণ জ্ঞান অনুশীলন",
+      "question": "২৬ মার্চ এবং ১৬ ডিসেম্বরের সঠিক জোড়া কোনটি?",
+      "options": [
+        "শহীদ দিবস ও বিজয় দিবস",
+        "স্বাধীনতা দিবস ও সংবিধান দিবস",
+        "স্বাধীনতা দিবস ও বিজয় দিবস",
+        "বিজয় দিবস ও স্বাধীনতা দিবস"
+      ],
+      "correctAnswer": 2,
+      "explanation": "১৯৭১ সালের ২৬ মার্চ স্বাধীনতার সূচনা এবং ১৬ ডিসেম্বর পাকিস্তানি বাহিনীর আত্মসমর্পণের সঙ্গে সংশ্লিষ্ট।",
+      "source": "Admission Companion — নতুন অনুশীলনী। বিষয়বস্তুর তথ্যসূত্র: বাংলাপিডিয়া, মুক্তিযুদ্ধ https://en.banglapedia.org/index.php?title=War_of_Liberation%2C_The",
+      "language": "bn",
+      "difficulty": "easy",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "examYear": null
+    },
+    {
+      "subject": "সাধারণ জ্ঞান",
+      "chapter": "সংবিধান ও রাষ্ট্র",
+      "topic": "প্রজাতন্ত্র",
+      "collection": "বাংলাদেশ — সাধারণ জ্ঞান অনুশীলন",
+      "question": "সংবিধানের ১ অনুচ্ছেদে বাংলাদেশকে কী ধরনের রাষ্ট্র বলা হয়েছে?",
+      "options": [
+        "একক, স্বাধীন ও সার্বভৌম প্রজাতন্ত্র",
+        "সাংবিধানিক রাজতন্ত্র",
+        "ফেডারেল প্রজাতন্ত্র",
+        "স্বায়ত্তশাসিত প্রদেশ"
+      ],
+      "correctAnswer": 0,
+      "explanation": "১ অনুচ্ছেদ বাংলাদেশের রাষ্ট্ররূপকে একক, স্বাধীন ও সার্বভৌম প্রজাতন্ত্র হিসেবে নির্ধারণ করে।",
+      "source": "Admission Companion — নতুন অনুশীলনী। বিষয়বস্তুর তথ্যসূত্র: আইন মন্ত্রণালয়, বাংলাদেশের সংবিধান https://bdlaws.minlaw.gov.bd/act-367.html",
+      "language": "bn",
+      "difficulty": "medium",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "examYear": null
+    },
+    {
+      "subject": "সাধারণ জ্ঞান",
+      "chapter": "সংবিধান ও রাষ্ট্র",
+      "topic": "রাষ্ট্রভাষা",
+      "collection": "বাংলাদেশ — সাধারণ জ্ঞান অনুশীলন",
+      "question": "সংবিধানের কোন অনুচ্ছেদে প্রজাতন্ত্রের রাষ্ট্রভাষা বাংলা বলা হয়েছে?",
+      "options": [
+        "৭ অনুচ্ছেদ",
+        "৫ অনুচ্ছেদ",
+        "৩ অনুচ্ছেদ",
+        "১ অনুচ্ছেদ"
+      ],
+      "correctAnswer": 2,
+      "explanation": "রাষ্ট্রভাষার বিধান ৩ অনুচ্ছেদে। রাজধানীর বিধান আছে ৫ অনুচ্ছেদে।",
+      "source": "Admission Companion — নতুন অনুশীলনী। বিষয়বস্তুর তথ্যসূত্র: আইন মন্ত্রণালয়, বাংলাদেশের সংবিধান https://bdlaws.minlaw.gov.bd/act-367.html",
+      "language": "bn",
+      "difficulty": "medium",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "examYear": null
+    },
+    {
+      "subject": "সাধারণ জ্ঞান",
+      "chapter": "সংবিধান ও রাষ্ট্র",
+      "topic": "জাতীয় সংগীত",
+      "collection": "বাংলাদেশ — সাধারণ জ্ঞান অনুশীলন",
+      "question": "সংবিধান অনুযায়ী ‘আমার সোনার বাংলা’ গানের কতটুকু জাতীয় সংগীত?",
+      "options": [
+        "প্রথম বারো চরণ",
+        "সম্পূর্ণ গান",
+        "প্রথম দশ চরণ",
+        "প্রথম পাঁচ চরণ"
+      ],
+      "correctAnswer": 2,
+      "explanation": "সংবিধানের ৪ অনুচ্ছেদ জাতীয় সংগীত হিসেবে গানের প্রথম দশ চরণ নির্ধারণ করেছে।",
+      "source": "Admission Companion — নতুন অনুশীলনী। বিষয়বস্তুর তথ্যসূত্র: আইন মন্ত্রণালয়, বাংলাদেশের সংবিধান https://bdlaws.minlaw.gov.bd/act-367.html",
+      "language": "bn",
+      "difficulty": "medium",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "examYear": null
+    },
+    {
+      "subject": "সাধারণ জ্ঞান",
+      "chapter": "সংবিধান ও রাষ্ট্র",
+      "topic": "জাতীয় পতাকা",
+      "collection": "বাংলাদেশ — সাধারণ জ্ঞান অনুশীলন",
+      "question": "সংবিধানের বর্ণনা অনুযায়ী বাংলাদেশের জাতীয় পতাকার রঙ ও আকৃতির সঠিক সমন্বয় কোনটি?",
+      "options": [
+        "সবুজ ক্ষেত্রের ওপর লাল বৃত্ত",
+        "লাল ক্ষেত্রের ওপর সবুজ বৃত্ত",
+        "সাদা ক্ষেত্রের ওপর লাল বৃত্ত",
+        "সবুজ ক্ষেত্রের ওপর লাল ত্রিভুজ"
+      ],
+      "correctAnswer": 0,
+      "explanation": "৪ অনুচ্ছেদে পতাকার রূপ হিসেবে সবুজ পটভূমির ওপর লাল বৃত্তের উল্লেখ আছে।",
+      "source": "Admission Companion — নতুন অনুশীলনী। বিষয়বস্তুর তথ্যসূত্র: আইন মন্ত্রণালয়, বাংলাদেশের সংবিধান https://bdlaws.minlaw.gov.bd/act-367.html",
+      "language": "bn",
+      "difficulty": "easy",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "examYear": null
+    },
+    {
+      "subject": "সাধারণ জ্ঞান",
+      "chapter": "সংবিধান ও রাষ্ট্র",
+      "topic": "জাতীয় প্রতীক",
+      "collection": "বাংলাদেশ — সাধারণ জ্ঞান অনুশীলন",
+      "question": "সংবিধানে বর্ণিত বাংলাদেশের জাতীয় প্রতীকের মাঝখানে কোন ফুল রয়েছে?",
+      "options": [
+        "শিউলি",
+        "শাপলা",
+        "বকুল",
+        "কদম"
+      ],
+      "correctAnswer": 1,
+      "explanation": "জাতীয় প্রতীকের কেন্দ্রে পানির ওপর শাপলা রয়েছে। এর দুই পাশে ধানের শীষ এবং ওপরে পাটপাতা ও তারকা রয়েছে।",
+      "source": "Admission Companion — নতুন অনুশীলনী। বিষয়বস্তুর তথ্যসূত্র: আইন মন্ত্রণালয়, বাংলাদেশের সংবিধান https://bdlaws.minlaw.gov.bd/act-367.html",
+      "language": "bn",
+      "difficulty": "medium",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "examYear": null
+    },
+    {
+      "subject": "সাধারণ জ্ঞান",
+      "chapter": "সংবিধান ও রাষ্ট্র",
+      "topic": "রাজধানী",
+      "collection": "বাংলাদেশ — সাধারণ জ্ঞান অনুশীলন",
+      "question": "বাংলাদেশের সংবিধানের ৫ অনুচ্ছেদে কোন শহরকে রাজধানী নির্ধারণ করা হয়েছে?",
+      "options": [
+        "রাজশাহী",
+        "মুজিবনগর",
+        "ঢাকা",
+        "চট্টগ্রাম"
+      ],
+      "correctAnswer": 2,
+      "explanation": "সংবিধানের ৫ অনুচ্ছেদে ঢাকাকে প্রজাতন্ত্রের রাজধানী বলা হয়েছে।",
+      "source": "Admission Companion — নতুন অনুশীলনী। বিষয়বস্তুর তথ্যসূত্র: আইন মন্ত্রণালয়, বাংলাদেশের সংবিধান https://bdlaws.minlaw.gov.bd/act-367.html",
+      "language": "bn",
+      "difficulty": "easy",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "examYear": null
+    },
+    {
+      "subject": "সাধারণ জ্ঞান",
+      "chapter": "সংবিধান ও রাষ্ট্র",
+      "topic": "রাষ্ট্রীয় ক্ষমতা",
+      "collection": "বাংলাদেশ — সাধারণ জ্ঞান অনুশীলন",
+      "question": "সংবিধানের ৭ অনুচ্ছেদ অনুসারে প্রজাতন্ত্রের সব ক্ষমতার মালিক কারা?",
+      "options": [
+        "মন্ত্রিসভা",
+        "জনগণ",
+        "সংসদ সদস্যরা",
+        "রাষ্ট্রপতি"
+      ],
+      "correctAnswer": 1,
+      "explanation": "প্রজাতন্ত্রের ক্ষমতার উৎস জনগণ। সেই ক্ষমতা প্রয়োগ করতে হয় সংবিধানের অধীনে ও কর্তৃত্বে।",
+      "source": "Admission Companion — নতুন অনুশীলনী। বিষয়বস্তুর তথ্যসূত্র: আইন মন্ত্রণালয়, বাংলাদেশের সংবিধান https://bdlaws.minlaw.gov.bd/act-367.html",
+      "language": "bn",
+      "difficulty": "medium",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "examYear": null
+    },
+    {
+      "subject": "সাধারণ জ্ঞান",
+      "chapter": "সংবিধান ও রাষ্ট্র",
+      "topic": "সংবিধান গৃহীত",
+      "collection": "বাংলাদেশ — সাধারণ জ্ঞান অনুশীলন",
+      "question": "বাংলাদেশের সংবিধান গণপরিষদে গৃহীত হয় কোন তারিখে?",
+      "options": [
+        "৪ নভেম্বর ১৯৭২",
+        "১০ এপ্রিল ১৯৭১",
+        "১৬ ডিসেম্বর ১৯৭২",
+        "২৬ মার্চ ১৯৭১"
+      ],
+      "correctAnswer": 0,
+      "explanation": "গণপরিষদে সংবিধান গৃহীত হয় ১৯৭২ সালের ৪ নভেম্বর। এটি কার্যকর হয় একই বছরের ১৬ ডিসেম্বর।",
+      "source": "Admission Companion — নতুন অনুশীলনী। বিষয়বস্তুর তথ্যসূত্র: আইন মন্ত্রণালয়, বাংলাদেশের সংবিধান https://bdlaws.minlaw.gov.bd/act-367.html",
+      "language": "bn",
+      "difficulty": "medium",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "examYear": null
+    },
+    {
+      "subject": "সাধারণ জ্ঞান",
+      "chapter": "সংবিধান ও রাষ্ট্র",
+      "topic": "সংবিধান কার্যকর",
+      "collection": "বাংলাদেশ — সাধারণ জ্ঞান অনুশীলন",
+      "question": "সংবিধানের ১৫৩ অনুচ্ছেদ অনুযায়ী বাংলাদেশের সংবিধান কবে থেকে কার্যকর হয়?",
+      "options": [
+        "২৬ মার্চ ১৯৭২",
+        "১০ জানুয়ারি ১৯৭২",
+        "১৬ ডিসেম্বর ১৯৭২",
+        "৪ নভেম্বর ১৯৭২"
+      ],
+      "correctAnswer": 2,
+      "explanation": "১৫৩ অনুচ্ছেদে কার্যকর হওয়ার তারিখ ১৬ ডিসেম্বর ১৯৭২ নির্দিষ্ট আছে।",
+      "source": "Admission Companion — নতুন অনুশীলনী। বিষয়বস্তুর তথ্যসূত্র: আইন মন্ত্রণালয়, বাংলাদেশের সংবিধান https://bdlaws.minlaw.gov.bd/act-367.html",
+      "language": "bn",
+      "difficulty": "medium",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "examYear": null
+    },
+    {
+      "subject": "সাধারণ জ্ঞান",
+      "chapter": "সংবিধান ও রাষ্ট্র",
+      "topic": "আইনসভা",
+      "collection": "বাংলাদেশ — সাধারণ জ্ঞান অনুশীলন",
+      "question": "সংবিধানের ৬৫ অনুচ্ছেদ অনুসারে বাংলাদেশের আইনসভার নাম কী?",
+      "options": [
+        "গণপরিষদ",
+        "জাতীয় সংসদ",
+        "জাতীয় পরিষদ",
+        "মন্ত্রিপরিষদ"
+      ],
+      "correctAnswer": 1,
+      "explanation": "৬৫ অনুচ্ছেদে বাংলাদেশের আইনসভাকে জাতীয় সংসদ বলা হয়েছে।",
+      "source": "Admission Companion — নতুন অনুশীলনী। বিষয়বস্তুর তথ্যসূত্র: আইন মন্ত্রণালয়, বাংলাদেশের সংবিধান https://bdlaws.minlaw.gov.bd/act-367.html",
+      "language": "bn",
+      "difficulty": "easy",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "examYear": null
+    },
+    {
+      "subject": "সাধারণ জ্ঞান",
+      "chapter": "সংবিধান ও রাষ্ট্র",
+      "topic": "সুপ্রিম কোর্ট",
+      "collection": "বাংলাদেশ — সাধারণ জ্ঞান অনুশীলন",
+      "question": "বাংলাদেশের সুপ্রিম কোর্ট কোন দুই বিভাগ নিয়ে গঠিত?",
+      "options": [
+        "আপিল বিভাগ ও হাইকোর্ট বিভাগ",
+        "দেওয়ানি বিভাগ ও ফৌজদারি বিভাগ",
+        "হাইকোর্ট বিভাগ ও জেলা জজ আদালত",
+        "আপিল বিভাগ ও দায়রা আদালত"
+      ],
+      "correctAnswer": 0,
+      "explanation": "সংবিধানের ৯৪ অনুচ্ছেদ অনুযায়ী সুপ্রিম কোর্টের দুই বিভাগ হলো আপিল বিভাগ ও হাইকোর্ট বিভাগ।",
+      "source": "Admission Companion — নতুন অনুশীলনী। বিষয়বস্তুর তথ্যসূত্র: আইন মন্ত্রণালয়, বাংলাদেশের সংবিধান https://bdlaws.minlaw.gov.bd/act-367.html",
+      "language": "bn",
+      "difficulty": "medium",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "examYear": null
+    },
+    {
+      "subject": "সাধারণ জ্ঞান",
+      "chapter": "সংবিধান ও রাষ্ট্র",
+      "topic": "জাতীয় সংসদ ভবন",
+      "collection": "বাংলাদেশ — সাধারণ জ্ঞান অনুশীলন",
+      "question": "ঢাকার বর্তমান জাতীয় সংসদ ভবনের স্থপতি কে?",
+      "options": [
+        "হামিদুর রহমান",
+        "মাজহারুল ইসলাম",
+        "সৈয়দ মঈনুল হোসেন",
+        "লুই আই কান"
+      ],
+      "correctAnswer": 3,
+      "explanation": "সংসদের ইতিহাস পাতায় শেরেবাংলা নগরে অবস্থিত সংসদ ভবনের স্থপতি হিসেবে লুই আই কানের নাম দেওয়া হয়েছে।",
+      "source": "Admission Companion — নতুন অনুশীলনী। বিষয়বস্তুর তথ্যসূত্র: বাংলাদেশ জাতীয় সংসদ, ইতিহাস https://www.parliament.gov.bd/about/history",
+      "language": "bn",
+      "difficulty": "easy",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "examYear": null
+    },
+    {
+      "subject": "সাধারণ জ্ঞান",
+      "chapter": "সংবিধান ও রাষ্ট্র",
+      "topic": "জাতীয় সংসদ ভবন",
+      "collection": "বাংলাদেশ — সাধারণ জ্ঞান অনুশীলন",
+      "question": "ঢাকার বর্তমান জাতীয় সংসদ ভবনে প্রথম সংসদ অধিবেশন কোন সালে বসে?",
+      "options": [
+        "১৯৭৯",
+        "১৯৮২",
+        "১৯৯১",
+        "১৯৭২"
+      ],
+      "correctAnswer": 1,
+      "explanation": "সংসদের ইতিহাস অনুযায়ী বর্তমান ভবনে প্রথম অধিবেশন বসে ১৫ ফেব্রুয়ারি ১৯৮২।",
+      "source": "Admission Companion — নতুন অনুশীলনী। বিষয়বস্তুর তথ্যসূত্র: বাংলাদেশ জাতীয় সংসদ, ইতিহাস https://www.parliament.gov.bd/about/history",
+      "language": "bn",
+      "difficulty": "medium",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "examYear": null
+    },
+    {
+      "subject": "সাধারণ জ্ঞান",
+      "chapter": "ঐতিহ্য ও সংস্কৃতি",
+      "topic": "বাংলা একাডেমি",
+      "collection": "বাংলাদেশ — সাধারণ জ্ঞান অনুশীলন",
+      "question": "বাংলা একাডেমি কবে প্রতিষ্ঠিত হয়?",
+      "options": [
+        "১৬ ডিসেম্বর ১৯৭২",
+        "১৫ ফেব্রুয়ারি ১৯৬৯",
+        "২১ ফেব্রুয়ারি ১৯৫২",
+        "৩ ডিসেম্বর ১৯৫৫"
+      ],
+      "correctAnswer": 3,
+      "explanation": "ভাষা আন্দোলনের পর বাংলা ভাষা ও সাহিত্যের চর্চার জন্য ১৯৫৫ সালের ৩ ডিসেম্বর বাংলা একাডেমি প্রতিষ্ঠিত হয়।",
+      "source": "Admission Companion — নতুন অনুশীলনী। বিষয়বস্তুর তথ্যসূত্র: বাংলাপিডিয়া, বাংলা একাডেমি https://en.banglapedia.org/index.php?title=Bangla_Academy",
+      "language": "bn",
+      "difficulty": "medium",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "examYear": null
+    },
+    {
+      "subject": "সাধারণ জ্ঞান",
+      "chapter": "ঐতিহ্য ও সংস্কৃতি",
+      "topic": "বাংলা একাডেমি",
+      "collection": "বাংলাদেশ — সাধারণ জ্ঞান অনুশীলন",
+      "question": "বাংলা একাডেমি কোন ঐতিহাসিক ভবনে যাত্রা শুরু করে?",
+      "options": [
+        "কার্জন হল",
+        "বর্ধমান হাউস",
+        "নর্থব্রুক হল",
+        "আহসান মঞ্জিল"
+      ],
+      "correctAnswer": 1,
+      "explanation": "ঢাকার বর্ধমান হাউসে বাংলা একাডেমি প্রতিষ্ঠিত হয়।",
+      "source": "Admission Companion — নতুন অনুশীলনী। বিষয়বস্তুর তথ্যসূত্র: বাংলাপিডিয়া, বাংলা একাডেমি https://en.banglapedia.org/index.php?title=Bangla_Academy",
+      "language": "bn",
+      "difficulty": "medium",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "examYear": null
+    },
+    {
+      "subject": "সাধারণ জ্ঞান",
+      "chapter": "ঐতিহ্য ও সংস্কৃতি",
+      "topic": "জাতীয় স্মৃতিসৌধ",
+      "collection": "বাংলাদেশ — সাধারণ জ্ঞান অনুশীলন",
+      "question": "বাংলাদেশের জাতীয় স্মৃতিসৌধ ঢাকার কোন এলাকায় অবস্থিত?",
+      "options": [
+        "মিরপুর",
+        "রমনা",
+        "সাভার",
+        "লালবাগ"
+      ],
+      "correctAnswer": 2,
+      "explanation": "মুক্তিযুদ্ধে শহীদদের স্মরণে নির্মিত জাতীয় স্মৃতিসৌধ সাভারে অবস্থিত।",
+      "source": "Admission Companion — নতুন অনুশীলনী। বিষয়বস্তুর তথ্যসূত্র: বাংলাদেশ পর্যটন বোর্ড, জাতীয় স্মৃতিসৌধ https://beautifulbangladesh.gov.bd/cat/landmarks/93",
+      "language": "bn",
+      "difficulty": "easy",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "examYear": null
+    },
+    {
+      "subject": "সাধারণ জ্ঞান",
+      "chapter": "ঐতিহ্য ও সংস্কৃতি",
+      "topic": "জাতীয় স্মৃতিসৌধ",
+      "collection": "বাংলাদেশ — সাধারণ জ্ঞান অনুশীলন",
+      "question": "সাভারের জাতীয় স্মৃতিসৌধের স্থপতি কে?",
+      "options": [
+        "লুই আই কান",
+        "মাজহারুল ইসলাম",
+        "হামিদুর রহমান",
+        "সৈয়দ মঈনুল হোসেন"
+      ],
+      "correctAnswer": 3,
+      "explanation": "সাভারের জাতীয় স্মৃতিসৌধের নকশা করেন স্থপতি সৈয়দ মঈনুল হোসেন।",
+      "source": "Admission Companion — নতুন অনুশীলনী। বিষয়বস্তুর তথ্যসূত্র: বাংলাদেশ পর্যটন বোর্ড, জাতীয় স্মৃতিসৌধ https://beautifulbangladesh.gov.bd/cat/landmarks/93",
+      "language": "bn",
+      "difficulty": "medium",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "examYear": null
+    },
+    {
+      "subject": "সাধারণ জ্ঞান",
+      "chapter": "ঐতিহ্য ও সংস্কৃতি",
+      "topic": "বিশ্ব ঐতিহ্য",
+      "collection": "বাংলাদেশ — সাধারণ জ্ঞান অনুশীলন",
+      "question": "বাংলাদেশের কোন স্থানটি ইউনেসকোর বিশ্ব ঐতিহ্য তালিকায় প্রাকৃতিক স্থানের অন্তর্ভুক্ত?",
+      "options": [
+        "বাগেরহাটের ঐতিহাসিক মসজিদ নগরী",
+        "সুন্দরবন",
+        "লালবাগ কেল্লা",
+        "পাহাড়পুরের বৌদ্ধবিহার"
+      ],
+      "correctAnswer": 1,
+      "explanation": "সুন্দরবন প্রাকৃতিক বিশ্ব ঐতিহ্য। পাহাড়পুর ও বাগেরহাট সাংস্কৃতিক বিশ্ব ঐতিহ্য।",
+      "source": "Admission Companion — নতুন অনুশীলনী। বিষয়বস্তুর তথ্যসূত্র: UNESCO World Heritage, Bangladesh https://whc.unesco.org/en/statesparties/BD/",
+      "language": "bn",
+      "difficulty": "medium",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "examYear": null
+    },
+    {
+      "subject": "সাধারণ জ্ঞান",
+      "chapter": "ঐতিহ্য ও সংস্কৃতি",
+      "topic": "বিশ্ব ঐতিহ্য",
+      "collection": "বাংলাদেশ — সাধারণ জ্ঞান অনুশীলন",
+      "question": "বাংলাদেশের কোন দুটি সাংস্কৃতিক স্থান ১৯৮৫ সালে ইউনেসকোর বিশ্ব ঐতিহ্য তালিকায় ওঠে?",
+      "options": [
+        "বাগেরহাটের মসজিদ নগরী ও সুন্দরবন",
+        "সুন্দরবন ও পাহাড়পুর",
+        "ময়নামতি ও মহাস্থানগড়",
+        "পাহাড়পুর ও বাগেরহাটের মসজিদ নগরী"
+      ],
+      "correctAnswer": 3,
+      "explanation": "পাহাড়পুরের বৌদ্ধবিহার ও বাগেরহাটের মসজিদ নগরী ১৯৮৫ সালে তালিকাভুক্ত হয়। সুন্দরবন যুক্ত হয় ১৯৯৭ সালে।",
+      "source": "Admission Companion — নতুন অনুশীলনী। বিষয়বস্তুর তথ্যসূত্র: UNESCO World Heritage, Bangladesh https://whc.unesco.org/en/statesparties/BD/",
+      "language": "bn",
+      "difficulty": "medium",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "examYear": null
+    },
+    {
+      "subject": "সাধারণ জ্ঞান",
+      "chapter": "ঐতিহ্য ও সংস্কৃতি",
+      "topic": "পাহাড়পুর",
+      "collection": "বাংলাদেশ — সাধারণ জ্ঞান অনুশীলন",
+      "question": "সোমপুর মহাবিহার নামে পরিচিত ইউনেসকো বিশ্ব ঐতিহ্য কোনটি?",
+      "options": [
+        "পানাম নগর",
+        "পাহাড়পুরের বৌদ্ধবিহার",
+        "লালবাগ কেল্লা",
+        "বাগেরহাটের মসজিদ নগরী"
+      ],
+      "correctAnswer": 1,
+      "explanation": "ইউনেসকোর তালিকায় পাহাড়পুরের বৌদ্ধবিহারের ঐতিহাসিক নাম সোমপুর মহাবিহার।",
+      "source": "Admission Companion — নতুন অনুশীলনী। বিষয়বস্তুর তথ্যসূত্র: UNESCO World Heritage, Paharpur https://whc.unesco.org/en/list/322/",
+      "language": "bn",
+      "difficulty": "medium",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "examYear": null
+    },
+    {
+      "subject": "সাধারণ জ্ঞান",
+      "chapter": "ঐতিহ্য ও সংস্কৃতি",
+      "topic": "পাহাড়পুর",
+      "collection": "বাংলাদেশ — সাধারণ জ্ঞান অনুশীলন",
+      "question": "পাহাড়পুরের সোমপুর মহাবিহার কোন জেলায়?",
+      "options": [
+        "জয়পুরহাট",
+        "দিনাজপুর",
+        "নওগাঁ",
+        "বগুড়া"
+      ],
+      "correctAnswer": 2,
+      "explanation": "পাহাড়পুর বৌদ্ধবিহারের ধ্বংসাবশেষ নওগাঁ জেলায় অবস্থিত।",
+      "source": "Admission Companion — নতুন অনুশীলনী। বিষয়বস্তুর তথ্যসূত্র: UNESCO World Heritage, Paharpur https://whc.unesco.org/en/list/322/",
+      "language": "bn",
+      "difficulty": "easy",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "examYear": null
+    },
+    {
+      "subject": "সাধারণ জ্ঞান",
+      "chapter": "ঐতিহ্য ও সংস্কৃতি",
+      "topic": "বাগেরহাট",
+      "collection": "বাংলাদেশ — সাধারণ জ্ঞান অনুশীলন",
+      "question": "ইউনেসকোর বর্ণনায় বাগেরহাটের ঐতিহাসিক মসজিদ নগরী আগে কোন নামে পরিচিত ছিল?",
+      "options": [
+        "সোনারগাঁ",
+        "জাহাঙ্গীরনগর",
+        "খলিফাতাবাদ",
+        "গৌড়"
+      ],
+      "correctAnswer": 2,
+      "explanation": "খান জাহানের আমলে গড়ে ওঠা মসজিদ নগরীর ঐতিহাসিক নাম খলিফাতাবাদ।",
+      "source": "Admission Companion — নতুন অনুশীলনী। বিষয়বস্তুর তথ্যসূত্র: UNESCO World Heritage, Bagerhat https://whc.unesco.org/en/list/321/",
+      "language": "bn",
+      "difficulty": "medium",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "examYear": null
+    },
+    {
+      "subject": "সাধারণ জ্ঞান",
+      "chapter": "ঐতিহ্য ও সংস্কৃতি",
+      "topic": "বাগেরহাট",
+      "collection": "বাংলাদেশ — সাধারণ জ্ঞান অনুশীলন",
+      "question": "ষাট গম্বুজ মসজিদ কোন বিশ্ব ঐতিহ্যের অংশ?",
+      "options": [
+        "বাগেরহাটের ঐতিহাসিক মসজিদ নগরী",
+        "পাহাড়পুরের বৌদ্ধবিহার",
+        "সুন্দরবন",
+        "পুরান ঢাকার লালবাগ কেল্লা"
+      ],
+      "correctAnswer": 0,
+      "explanation": "ষাট গম্বুজ মসজিদ বাগেরহাটের ঐতিহাসিক মসজিদ নগরীর উল্লেখযোগ্য স্থাপনা।",
+      "source": "Admission Companion — নতুন অনুশীলনী। বিষয়বস্তুর তথ্যসূত্র: UNESCO World Heritage, Bagerhat https://whc.unesco.org/en/list/321/",
+      "language": "bn",
+      "difficulty": "easy",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "examYear": null
+    },
+    {
+      "subject": "সাধারণ জ্ঞান",
+      "chapter": "ঐতিহ্য ও সংস্কৃতি",
+      "topic": "জামদানি",
+      "collection": "বাংলাদেশ — সাধারণ জ্ঞান অনুশীলন",
+      "question": "ইউনেসকোর তালিকায় বাংলাদেশের ‘জামদানি’ কোন দক্ষতার সঙ্গে সম্পর্কিত?",
+      "options": [
+        "নৌকা নির্মাণ",
+        "ধাতব অলংকার গড়া",
+        "মৃৎপাত্র তৈরি",
+        "হাতে কাপড় বোনা"
+      ],
+      "correctAnswer": 3,
+      "explanation": "জামদানি হলো হাতে তাঁতে নকশা তুলে কাপড় বোনার ঐতিহ্য। এই বয়নশিল্প ইউনেসকোর অপরিমেয় সাংস্কৃতিক ঐতিহ্য তালিকায় রয়েছে।",
+      "source": "Admission Companion — নতুন অনুশীলনী। বিষয়বস্তুর তথ্যসূত্র: UNESCO Intangible Cultural Heritage, Bangladesh https://ich.unesco.org/en/state/bangladesh-BD?cp=BD&info=elements-on-the-lists&topic=mp",
+      "language": "bn",
+      "difficulty": "easy",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "examYear": null
+    },
+    {
+      "subject": "সাধারণ জ্ঞান",
+      "chapter": "ঐতিহ্য ও সংস্কৃতি",
+      "topic": "শীতলপাটি",
+      "collection": "বাংলাদেশ — সাধারণ জ্ঞান অনুশীলন",
+      "question": "ইউনেসকোর স্বীকৃত শীতলপাটি বয়নশিল্পের সঙ্গে কোন অঞ্চল যুক্ত?",
+      "options": [
+        "বরেন্দ্র",
+        "সিলেট",
+        "পার্বত্য চট্টগ্রাম",
+        "মধুপুর গড়"
+      ],
+      "correctAnswer": 1,
+      "explanation": "ইউনেসকোর নথিতে স্বীকৃত ঐতিহ্যটির নাম সিলেটের শীতলপাটি বয়নের ঐতিহ্যবাহী শিল্প।",
+      "source": "Admission Companion — নতুন অনুশীলনী। বিষয়বস্তুর তথ্যসূত্র: UNESCO Intangible Cultural Heritage, Bangladesh https://ich.unesco.org/en/state/bangladesh-BD?cp=BD&info=elements-on-the-lists&topic=mp",
+      "language": "bn",
+      "difficulty": "medium",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "examYear": null
+    },
+    {
+      "subject": "সাধারণ জ্ঞান",
+      "chapter": "ঐতিহ্য ও সংস্কৃতি",
+      "topic": "মঙ্গল শোভাযাত্রা",
+      "collection": "বাংলাদেশ — সাধারণ জ্ঞান অনুশীলন",
+      "question": "মঙ্গল শোভাযাত্রা কোন উপলক্ষের সঙ্গে সম্পর্কিত?",
+      "options": [
+        "পহেলা বৈশাখ",
+        "পৌষ সংক্রান্তি",
+        "স্বাধীনতা দিবস",
+        "বিজয় দিবস"
+      ],
+      "correctAnswer": 0,
+      "explanation": "বাংলা নববর্ষের প্রথম দিন পহেলা বৈশাখ উপলক্ষে মঙ্গল শোভাযাত্রার আয়োজন হয়।",
+      "source": "Admission Companion — নতুন অনুশীলনী। বিষয়বস্তুর তথ্যসূত্র: UNESCO Intangible Cultural Heritage, Bangladesh https://ich.unesco.org/en/state/bangladesh-BD?cp=BD&info=elements-on-the-lists&topic=mp",
+      "language": "bn",
+      "difficulty": "easy",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "examYear": null
+    },
+    {
+      "subject": "সাধারণ জ্ঞান",
+      "chapter": "ঐতিহ্য ও সংস্কৃতি",
+      "topic": "রিকশাচিত্র",
+      "collection": "বাংলাদেশ — সাধারণ জ্ঞান অনুশীলন",
+      "question": "২০২৩ সালে ইউনেসকোর অপরিমেয় সাংস্কৃতিক ঐতিহ্য তালিকায় বাংলাদেশের কোন শিল্পধারা যুক্ত হয়?",
+      "options": [
+        "বাউলগান",
+        "জামদানি বয়ন",
+        "শীতলপাটি বয়ন",
+        "ঢাকার রিকশা ও রিকশাচিত্র"
+      ],
+      "correctAnswer": 3,
+      "explanation": "ঢাকার রিকশা ও রিকশাচিত্র ২০২৩ সালে যুক্ত হয়। অন্য তিনটি ঐতিহ্য বাংলাদেশের তালিকায় আরও আগে যুক্ত হয়েছে।",
+      "source": "Admission Companion — নতুন অনুশীলনী। বিষয়বস্তুর তথ্যসূত্র: UNESCO Intangible Cultural Heritage, Bangladesh https://ich.unesco.org/en/state/bangladesh-BD?cp=BD&info=elements-on-the-lists&topic=mp",
+      "language": "bn",
+      "difficulty": "medium",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "examYear": null
+    },
+    {
+      "subject": "সাধারণ জ্ঞান",
+      "chapter": "বাংলাদেশ ও বিশ্ব",
+      "topic": "জাতিসংঘ সদস্যপদ",
+      "collection": "বাংলাদেশ — সাধারণ জ্ঞান অনুশীলন",
+      "question": "বাংলাদেশ জাতিসংঘের সদস্য হয় কবে?",
+      "options": [
+        "১৭ সেপ্টেম্বর ১৯৭৪",
+        "৮ ডিসেম্বর ১৯৮৫",
+        "২১ ফেব্রুয়ারি ১৯৫২",
+        "১৬ ডিসেম্বর ১৯৭২"
+      ],
+      "correctAnswer": 0,
+      "explanation": "জাতিসংঘের সাধারণ পরিষদ ১৭ সেপ্টেম্বর ১৯৭৪ তারিখে বাংলাদেশকে সদস্য হিসেবে গ্রহণ করে।",
+      "source": "Admission Companion — নতুন অনুশীলনী। বিষয়বস্তুর তথ্যসূত্র: UN General Assembly resolution 3203 (XXIX) https://digitallibrary.un.org/record/189825",
+      "language": "bn",
+      "difficulty": "medium",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "examYear": null
+    },
+    {
+      "subject": "সাধারণ জ্ঞান",
+      "chapter": "বাংলাদেশ ও বিশ্ব",
+      "topic": "জাতিসংঘ সদস্যপদ",
+      "collection": "বাংলাদেশ — সাধারণ জ্ঞান অনুশীলন",
+      "question": "বাংলাদেশকে জাতিসংঘে সদস্য হিসেবে গ্রহণের ৩২০৩ (XXIX) প্রস্তাবটি কোন অঙ্গ গ্রহণ করে?",
+      "options": [
+        "আন্তর্জাতিক বিচার আদালত",
+        "অর্থনৈতিক ও সামাজিক পরিষদ",
+        "সাধারণ পরিষদ",
+        "নিরাপত্তা পরিষদ"
+      ],
+      "correctAnswer": 2,
+      "explanation": "জাতিসংঘের ডিজিটাল লাইব্রেরিতে এটি সাধারণ পরিষদের ২৯তম অধিবেশনের প্রস্তাব হিসেবে নথিভুক্ত আছে।",
+      "source": "Admission Companion — নতুন অনুশীলনী। বিষয়বস্তুর তথ্যসূত্র: UN General Assembly resolution 3203 (XXIX) https://digitallibrary.un.org/record/189825",
+      "language": "bn",
+      "difficulty": "medium",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "examYear": null
+    },
+    {
+      "subject": "সাধারণ জ্ঞান",
+      "chapter": "বাংলাদেশ ও বিশ্ব",
+      "topic": "কমনওয়েলথ",
+      "collection": "বাংলাদেশ — সাধারণ জ্ঞান অনুশীলন",
+      "question": "বাংলাদেশ কোন সালে কমনওয়েলথে যোগ দেয়?",
+      "options": [
+        "১৯৭১",
+        "১৯৭৪",
+        "১৯৮৫",
+        "১৯৭২"
+      ],
+      "correctAnswer": 3,
+      "explanation": "কমনওয়েলথের দেশ-পরিচিতিতে বাংলাদেশের যোগদানের সাল ১৯৭২।",
+      "source": "Admission Companion — নতুন অনুশীলনী। বিষয়বস্তুর তথ্যসূত্র: The Commonwealth, Bangladesh https://thecommonwealth.org/our-member-countries/bangladesh",
+      "language": "bn",
+      "difficulty": "medium",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "examYear": null
+    },
+    {
+      "subject": "সাধারণ জ্ঞান",
+      "chapter": "বাংলাদেশ ও বিশ্ব",
+      "topic": "সার্ক প্রতিষ্ঠা",
+      "collection": "বাংলাদেশ — সাধারণ জ্ঞান অনুশীলন",
+      "question": "প্রতিষ্ঠাকালীন সার্ক সনদ কোথায় স্বাক্ষরিত হয়?",
+      "options": [
+        "কলম্বো",
+        "ঢাকা",
+        "নয়াদিল্লি",
+        "কাঠমান্ডু"
+      ],
+      "correctAnswer": 1,
+      "explanation": "১৯৮৫ সালের ডিসেম্বরে ঢাকায় প্রথম শীর্ষ সম্মেলনে সাতটি দক্ষিণ এশীয় দেশ সার্ক সনদে স্বাক্ষর করে।",
+      "source": "Admission Companion — নতুন অনুশীলনী। বিষয়বস্তুর তথ্যসূত্র: SAARC প্রথম শীর্ষ সম্মেলনের বিবৃতি https://www.saarc-sec.org/medias/FirstSaarcSummitDhaka1985_2026_05_11_04_58_26.pdf#page=4",
+      "language": "bn",
+      "difficulty": "medium",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "examYear": null
+    },
+    {
+      "subject": "সাধারণ জ্ঞান",
+      "chapter": "বাংলাদেশ ও বিশ্ব",
+      "topic": "সার্ক প্রতিষ্ঠা",
+      "collection": "বাংলাদেশ — সাধারণ জ্ঞান অনুশীলন",
+      "question": "ঢাকায় অনুষ্ঠিত প্রথম সার্ক শীর্ষ সম্মেলনে প্রতিষ্ঠাতা সদস্য দেশ ছিল কয়টি?",
+      "options": [
+        "৮টি",
+        "৬টি",
+        "৫টি",
+        "৭টি"
+      ],
+      "correctAnswer": 3,
+      "explanation": "বাংলাদেশসহ সাতটি দেশ সার্ক প্রতিষ্ঠায় অংশ নেয়। আফগানিস্তান পরে সদস্য হয়।",
+      "source": "Admission Companion — নতুন অনুশীলনী। বিষয়বস্তুর তথ্যসূত্র: SAARC প্রথম শীর্ষ সম্মেলনের বিবৃতি https://www.saarc-sec.org/medias/FirstSaarcSummitDhaka1985_2026_05_11_04_58_26.pdf#page=4",
+      "language": "bn",
+      "difficulty": "medium",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "examYear": null
+    },
+    {
+      "subject": "সাধারণ জ্ঞান",
+      "chapter": "বাংলাদেশ ও বিশ্ব",
+      "topic": "সার্ক সচিবালয়",
+      "collection": "বাংলাদেশ — সাধারণ জ্ঞান অনুশীলন",
+      "question": "সার্কের প্রথম শীর্ষ সম্মেলন ঢাকায় হলেও এর স্থায়ী সচিবালয় কোন শহরে?",
+      "options": [
+        "ইসলামাবাদ",
+        "থিম্পু",
+        "ঢাকা",
+        "কাঠমান্ডু"
+      ],
+      "correctAnswer": 3,
+      "explanation": "সার্ক সচিবালয় নেপালের কাঠমান্ডুতে স্থাপন করা হয়। প্রতিষ্ঠার শীর্ষ সম্মেলনটি ঢাকায় হয়েছিল।",
+      "source": "Admission Companion — নতুন অনুশীলনী। বিষয়বস্তুর তথ্যসূত্র: SAARC Secretariat https://www.saarc-sec.org/",
+      "language": "bn",
+      "difficulty": "medium",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "examYear": null
+    },
+    {
+      "subject": "সাধারণ জ্ঞান",
+      "chapter": "বাংলাদেশ ও বিশ্ব",
+      "topic": "আন্তর্জাতিক মাতৃভাষা দিবস",
+      "collection": "বাংলাদেশ — সাধারণ জ্ঞান অনুশীলন",
+      "question": "ইউনেসকো কোন সালে ২১ ফেব্রুয়ারিকে আন্তর্জাতিক মাতৃভাষা দিবস হিসেবে অনুমোদন করে?",
+      "options": [
+        "১৯৭৪",
+        "১৯৫২",
+        "২০০০",
+        "১৯৯৯"
+      ],
+      "correctAnswer": 3,
+      "explanation": "বাংলাদেশের উদ্যোগে ইউনেসকোর সাধারণ সম্মেলন ১৯৯৯ সালে দিবসটির অনুমোদন দেয়। বিশ্বজুড়ে পালিত হচ্ছে ২০০০ সাল থেকে।",
+      "source": "Admission Companion — নতুন অনুশীলনী। বিষয়বস্তুর তথ্যসূত্র: UNESCO International Mother Language Day https://www.unesco.org/en/days/mother-language",
+      "language": "bn",
+      "difficulty": "medium",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "examYear": null
+    },
+    {
+      "subject": "সাধারণ জ্ঞান",
+      "chapter": "বাংলাদেশ ও বিশ্ব",
+      "topic": "আন্তর্জাতিক মাতৃভাষা দিবস",
+      "collection": "বাংলাদেশ — সাধারণ জ্ঞান অনুশীলন",
+      "question": "ইউনেসকোর আন্তর্জাতিক মাতৃভাষা দিবস বিশ্বজুড়ে কোন তারিখে পালিত হয়?",
+      "options": [
+        "২৬ মার্চ",
+        "১০ ডিসেম্বর",
+        "২১ ফেব্রুয়ারি",
+        "৮ সেপ্টেম্বর"
+      ],
+      "correctAnswer": 2,
+      "explanation": "ভাষাগত ও সাংস্কৃতিক বৈচিত্র্যের প্রতি গুরুত্ব দিতে ২১ ফেব্রুয়ারি আন্তর্জাতিক মাতৃভাষা দিবস পালিত হয়।",
+      "source": "Admission Companion — নতুন অনুশীলনী। বিষয়বস্তুর তথ্যসূত্র: UNESCO International Mother Language Day https://www.unesco.org/en/days/mother-language",
+      "language": "bn",
+      "difficulty": "easy",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "examYear": null
+    },
+    {
+      "subject": "সাধারণ জ্ঞান",
+      "chapter": "বাংলাদেশ ও বিশ্ব",
+      "topic": "নোবেল শান্তি পুরস্কার",
+      "collection": "বাংলাদেশ — সাধারণ জ্ঞান অনুশীলন",
+      "question": "২০০৬ সালের নোবেল শান্তি পুরস্কারে মুহাম্মদ ইউনূসের সঙ্গে কোন প্রতিষ্ঠান যৌথভাবে পুরস্কৃত হয়?",
+      "options": [
+        "ব্র্যাক",
+        "পল্লী কর্ম-সহায়ক ফাউন্ডেশন",
+        "বাংলাদেশ ব্যাংক",
+        "গ্রামীণ ব্যাংক"
+      ],
+      "correctAnswer": 3,
+      "explanation": "নোবেল কমিটি তৃণমূল পর্যায়ে অর্থনৈতিক ও সামাজিক উন্নয়নের প্রচেষ্টার জন্য মুহাম্মদ ইউনূস ও গ্রামীণ ব্যাংককে যৌথভাবে পুরস্কার দেয়।",
+      "source": "Admission Companion — নতুন অনুশীলনী। বিষয়বস্তুর তথ্যসূত্র: Norwegian Nobel Institute, 2006 Peace Prize https://www.nobelpeaceprize.org/laureates/2006",
+      "language": "bn",
+      "difficulty": "medium",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "examYear": null
+    },
+    {
+      "subject": "সাধারণ জ্ঞান",
+      "chapter": "বাংলাদেশ ও বিশ্ব",
+      "topic": "প্রামাণ্য ঐতিহ্য",
+      "collection": "বাংলাদেশ — সাধারণ জ্ঞান অনুশীলন",
+      "question": "৭ মার্চের ভাষণ ইউনেসকোর কোন নিবন্ধনে অন্তর্ভুক্ত হয়েছে?",
+      "options": [
+        "মেমোরি অব দ্য ওয়ার্ল্ড",
+        "অপরিমেয় সাংস্কৃতিক ঐতিহ্যের প্রতিনিধি তালিকা",
+        "বিশ্ব জীবমণ্ডল সংরক্ষণ নেটওয়ার্ক",
+        "বিশ্ব ঐতিহ্য স্থানের তালিকা"
+      ],
+      "correctAnswer": 0,
+      "explanation": "ভাষণের নথিটি প্রামাণ্য ঐতিহ্য হিসেবে মেমোরি অব দ্য ওয়ার্ল্ড নিবন্ধনে রয়েছে। বিশ্ব ঐতিহ্য স্থানের তালিকা আলাদা।",
+      "source": "Admission Companion — নতুন অনুশীলনী। বিষয়বস্তুর তথ্যসূত্র: UNESCO Memory of the World https://www.unesco.org/en/memory-world/historic-7th-march-speech-bangabandhu-sheikh-mujibur-rahman",
+      "language": "bn",
+      "difficulty": "medium",
+      "admissionTargets": [
+        {
+          "targetId": "nu",
+          "unit": "",
+          "group": "Humanities"
+        },
+        {
+          "targetId": "gst",
+          "unit": "",
+          "group": "Humanities"
+        }
+      ],
+      "previousYears": [],
+      "examYear": null
+    }
+  ],
+  "provenance": {
+    "verification": "Original supplementary MCQs. Each answer includes an explanation and a subject reference.",
+    "chapterCounts": {
+      "ভূগোল ও প্রশাসন": 25,
+      "ইতিহাস ও মুক্তিযুদ্ধ": 16,
+      "সংবিধান ও রাষ্ট্র": 13,
+      "ঐতিহ্য ও সংস্কৃতি": 14,
+      "বাংলাদেশ ও বিশ্ব": 10
+    },
+    "references": {
+      "বাংলাদেশ জাতীয় তথ্য বাতায়ন, জেলা তালিকা": "https://bangladesh.gov.bd/views/district-list/",
+      "বাংলাপিডিয়া, বাংলাদেশ": "https://en.banglapedia.org/index.php?title=Bangladesh",
+      "UNESCO World Heritage, The Sundarbans": "https://whc.unesco.org/en/list/798/",
+      "বাংলাপিডিয়া, কর্ণফুলী": "https://en.banglapedia.org/index.php?title=Karnafuli_River",
+      "বাংলাপিডিয়া, ব্রহ্মপুত্র": "https://en.banglapedia.org/index.php?title=Brahmaputra_River",
+      "বাংলাপিডিয়া, হাকালুকি হাওর": "https://en.banglapedia.org/index.php?title=Hakaluki_Haor",
+      "বাংলাপিডিয়া, বঙ্গভঙ্গ": "https://en.banglapedia.org/index.php?title=Partition_of_Bengal%2C_1905",
+      "বাংলাপিডিয়া, বঙ্গভঙ্গ রদ": "https://en.banglapedia.org/index.php?title=Annulment_of_Bengal_Partition",
+      "বাংলাপিডিয়া, মুসলিম লীগ": "https://en.banglapedia.org/index.php?title=Muslim_League",
+      "বাংলাপিডিয়া, ভাষা আন্দোলন": "https://en.banglapedia.org/index.php?title=Language_Movement",
+      "বাংলাপিডিয়া, শহীদ মিনার": "https://en.banglapedia.org/index.php?title=Shaheed_Minar",
+      "বাংলাপিডিয়া, ছয় দফা কর্মসূচি": "https://en.banglapedia.org/index.php?title=Six-point_Programme",
+      "UNESCO Memory of the World": "https://www.unesco.org/en/memory-world/historic-7th-march-speech-bangabandhu-sheikh-mujibur-rahman",
+      "বাংলাপিডিয়া, মুজিবনগর সরকার": "https://en.banglapedia.org/index.php?title=Mujibnagar_Government",
+      "বাংলাপিডিয়া, মুক্তিযুদ্ধ": "https://en.banglapedia.org/index.php?title=War_of_Liberation%2C_The",
+      "আইন মন্ত্রণালয়, বাংলাদেশের সংবিধান": "https://bdlaws.minlaw.gov.bd/act-367.html",
+      "বাংলাদেশ জাতীয় সংসদ, ইতিহাস": "https://www.parliament.gov.bd/about/history",
+      "বাংলাপিডিয়া, বাংলা একাডেমি": "https://en.banglapedia.org/index.php?title=Bangla_Academy",
+      "বাংলাদেশ পর্যটন বোর্ড, জাতীয় স্মৃতিসৌধ": "https://beautifulbangladesh.gov.bd/cat/landmarks/93",
+      "UNESCO World Heritage, Bangladesh": "https://whc.unesco.org/en/statesparties/BD/",
+      "UNESCO World Heritage, Paharpur": "https://whc.unesco.org/en/list/322/",
+      "UNESCO World Heritage, Bagerhat": "https://whc.unesco.org/en/list/321/",
+      "UNESCO Intangible Cultural Heritage, Bangladesh": "https://ich.unesco.org/en/state/bangladesh-BD?cp=BD&info=elements-on-the-lists&topic=mp",
+      "UN General Assembly resolution 3203 (XXIX)": "https://digitallibrary.un.org/record/189825",
+      "The Commonwealth, Bangladesh": "https://thecommonwealth.org/our-member-countries/bangladesh",
+      "SAARC প্রথম শীর্ষ সম্মেলনের বিবৃতি": "https://www.saarc-sec.org/medias/FirstSaarcSummitDhaka1985_2026_05_11_04_58_26.pdf#page=4",
+      "SAARC Secretariat": "https://www.saarc-sec.org/",
+      "UNESCO International Mother Language Day": "https://www.unesco.org/en/days/mother-language",
+      "Norwegian Nobel Institute, 2006 Peace Prize": "https://www.nobelpeaceprize.org/laureates/2006"
+    }
+  }
+}
