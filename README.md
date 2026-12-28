@@ -10,13 +10,13 @@ The app includes **586 original practice questions** for NU and GST Humanities: 
 
 1. Serve this folder over HTTP locally or HTTPS on an ordinary static host.
 2. Open the app and wait for **Ready for offline study**. This confirms that the application files, fonts, icons, and question collections have been cached.
-3. Open **Practice → Question bank** (also available from Home and Profile).
-4. Load the collections you want. The bank shows the number of questions available and saved for each collection. Repeat imports skip duplicates. [Subject coverage](SUBJECT_COVERAGE.md)
-5. Browse a saved collection and choose **Practise collection** or **Create a test**. You can also select the collection directly in Practice or Examinations.
+3. The bundled questions load by themselves the first time you open the app. [Subject coverage](SUBJECT_COVERAGE.md)
+4. Choose **Take a test** for a ready-made test, or **Practise** to study without a time limit.
+5. Open **How to use** (the **?** at the top) for a guide in Bangla or English.
 
 A fresh dashboard shows zero attempts, zero completed tests, and an empty accuracy value. There are no fictional progress statistics.
 
-After an app update downloads, close all app tabs and windows, then reopen online. Wait for **Ready for offline study** before loading new collections. Questions from the collections bundled before 28 December 2026 no longer appear in study screens. They stay in exports and full backups. Saved test results, bookmarks and progress stay in the local database. If a large export produces several parts, download and import each part. A hosted copy needs a new deployment of the static package. [Reuse notices](THIRD_PARTY_NOTICES.md)
+After an app update downloads, close all app tabs and windows, then reopen online. New bundled questions load by themselves. Questions from the collections bundled before 28 December 2026 no longer appear in study screens. They stay in exports and full backups. Saved test results, bookmarks and progress stay in the local database. If a large export produces several parts, download and import each part. A hosted copy needs a new deployment of the static package. [Reuse notices](THIRD_PARTY_NOTICES.md)
 
 ## Run locally
 
@@ -51,7 +51,7 @@ This folder is the complete static site. Keep `index.html`, `manifest.json`, `se
 1. Review and commit the changed files in this repository. Push the commit to the branch that publishes your existing Pages site.
 2. For a first deployment, open **Settings → Pages** in GitHub, select **Deploy from a branch**, and select your branch and **/(root)**. [GitHub Pages publishing sources](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site)
 3. When deployment finishes, open your Pages address online. Once the update downloads, close all app tabs and installed windows, then reopen and wait for **Ready for offline study**.
-4. Open **Question bank** and load the collections you want. When updating, keep the same Pages address and browser profile to keep your existing study data.
+4. Questions load by themselves on the first visit. When updating, keep the same Pages address and browser profile to keep your existing study data.
 
 If you are moving from local testing to GitHub Pages, use **Settings → Download full backup** at the old address. At the new address use **Settings → Restore a full backup → Validate backup**. Restore replaces the current data at the new address, so back up any study there first.
 
@@ -62,7 +62,7 @@ Upload these static site files with [Netlify Drop](https://app.netlify.com/drop)
 ## Install on Android using Chrome
 
 1. Open the production HTTPS address in regular **Chrome**, outside private/incognito mode or an in-app browser.
-2. Stay online until **Ready for offline study** appears. Load collections in **Practice → Question bank**.
+2. Stay online until **Ready for offline study** appears.
 3. Open **Settings** using the gear, or **Profile → Settings**. Under **Install on your phone**, tap **Install App** and accept Chrome's installation dialog.
 4. If Chrome has not supplied the prompt, follow the displayed instructions: **Chrome ⋮ menu → Add to Home screen → Install**. Wording varies; another browser may require its own Add to Home screen option. If the app is already installed, open its existing icon.
 5. Open **Admission Companion** from the home screen. It should launch without the normal browser address bar and show the same questions/progress.
@@ -140,15 +140,15 @@ Question Bank supports subject/difficulty and chapter/topic/university/unit/year
 
 NU and GST are the default Humanities preparation targets. Bank, Practice and Examinations expose target/group/unit selectors and support additional configured universities. Questions can serve multiple targets through links or common preparation. Sourced previous-year records use separate fields. Existing question IDs and student records are preserved.
 
-See [ADMISSION_TARGETS.md](ADMISSION_TARGETS.md) for link/import fields, local configuration of units/groups and independent subject distributions/marking, and model-test generation. No official exam patterns are prefilled. See [QUESTION_SOURCES.md](QUESTION_SOURCES.md) for researched official portals and third-party question sources, including what could not be authenticated.
+See [ADMISSION_TARGETS.md](ADMISSION_TARGETS.md) for link/import fields, local configuration of units/groups and independent subject distributions/marking, and model-test generation. The ready-made NU and GST B tests follow the rules in SUBJECT_COVERAGE.md; the pattern configuration itself starts empty. See [QUESTION_SOURCES.md](QUESTION_SOURCES.md) for researched official portals and third-party question sources, including what could not be authenticated.
 
 ## Study features and calculations
 
-**Practice:** Select a subject or all subjects, then random or bank order. Each session uses each selected question once. Selecting an option immediately saves one attempt, reveals the correct answer and explanation, and unlocks Next. Bookmarks can be toggled from the question. A practice session itself is temporary; recorded answers and bookmarks persist.
+**Practice:** Select a subject and how many questions you want. University, chapter, topic and order are under **More options**. Each session uses each selected question once. Selecting an option immediately saves one attempt, reveals the correct answer and explanation, and unlocks Next. Bookmarks can be toggled from the question. A practice session itself is temporary; recorded answers and bookmarks persist.
 
 **Mistake Book:** Automatically includes any question whose latest saved attempt was incorrect, including submitted model-test attempts. A correct retry removes it from the active mistake book while preserving the full history. Review it from Practice, Home, or Profile. Bookmarks have a separate practice view.
 
-**Model tests.** Choose your questions, time limit and marking in **Examinations → Start model test**. The test opens on a dedicated screen with a countdown, large answer choices, Previous and Next controls and a question navigator. Tap **Questions** to open the navigator on a phone. Answers and the current question are saved as you go. If you exit, **Resume test** in Examinations returns you to the saved question. The countdown uses the original deadline. Check your unanswered count before you submit, then view your score, answers and explanations on the results page. Each test keeps its original questions and marking rules.
+**Model tests.** In **Examinations**, choose a ready-made test (Quick, NU, GST B unit or one subject), or open **Make your own test** to set the questions, time limit and marking. A ready-made test shows its rules before the clock starts. Use **Mark for review** to flag a question to return to. The test opens on a dedicated screen with a countdown, large answer choices, Previous and Next controls and a question navigator. Tap **Questions** to open the navigator on a phone. Answers and the current question are saved as you go. If you exit, **Resume test** in Examinations returns you to the saved question. The countdown uses the original deadline. Check your unanswered count before you submit, then view your score, results by subject, answers and explanations on the results page. You can show only wrong or unanswered questions. Each test keeps its original questions and marking rules.
 
 One active test is saved with question snapshots, answers, and an absolute deadline. Reloading or navigating away does not reset or pause the timer. If time expires while the app is closed, reopening Exams submits it automatically. A unique result ID prevents duplicate results/history on repeated submissions. Use one app tab for an active test; simultaneous editing across tabs is not supported.
 

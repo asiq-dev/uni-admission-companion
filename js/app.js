@@ -8,13 +8,16 @@ import { summarize } from './services/analytics.js';
 import { mountBank } from './bank.js';
 import { mountPastPapers } from './past-papers.js';
 import { mountPractice } from './practice.js';
-import { mountExamSetup, reviewHTML } from './examinations.js';
-import { mountExamSession } from './exam-session.js';
+import { mountGuide } from './guide.js';
+import { loadBundledQuestions, recheckBundledQuestions } from './services/bundled.js';
+import { mountExamSetup, mountReview } from './examinations.js';
+import { examSessionURL, mountExamSession } from './exam-session.js';
 import { refreshInstall } from './services/install.js';
 import { createBackup, validateBackup, restoreBackup, downloadBackup } from './services/backup.js';
 
 const routes = {dashboard:'Dashboard', practice:'Practice', examinations:'Examinations', progress:'Progress', profile:'Profile', settings:'Settings', bank:'Question bank', mistakes:'Mistake book', bookmarks:'Bookmarks'};
 routes['past-papers'] = 'Humanities past papers';
+routes.guide = 'How to use';
 routes.exam = 'Model test';
 routes['exam-result'] = 'Test results';
 const main = document.querySelector('#main');
@@ -31,15 +34,34 @@ function toast(message) {
 function report(error) { toast(error.message || 'Could not save local data. Please try again.'); }
 function stat(label, value, glyph) { return `<article class="panel stat-card"><div class="stat-top"><span>${label}</span>${icon(glyph)}</div><strong>${value}</strong></article>`; }
 function subjectCards(stats) {
-  return stats.subjects.map(subject => `<article class="panel subject-card"><div class="subject-top"><h3>${e(subject.subject)}</h3><span class="subject-percent">${subject.accuracy === null ? '—' : subject.accuracy + '%'}</span></div><p>${subject.total} attempts · ${subject.correct} correct</p><div class="progress" role="progressbar" aria-label="${e(subject.subject)} question coverage" aria-valuenow="${subject.coverage}" aria-valuemin="0" aria-valuemax="100"><div class="progress-bar green" style="width:${subject.coverage}%"></div></div><div class="subject-bottom"><span>${subject.attempted} / ${subject.available} bank questions tried</span><a href="#/practice?subject=${encodeURIComponent(subject.subject)}" aria-label="Practice ${e(subject.subject)}">${icon('arrow')}</a></div></article>`).join('');
+  return stats.subjects.filter(subject => subject.available || subject.total).map(subject => `<article class="panel subject-card"><div class="subject-top"><h3>${e(subject.subject)}</h3><span class="subject-percent">${subject.accuracy === null ? '—' : subject.accuracy + '%'}</span></div><p>${subject.total} attempts · ${subject.correct} correct</p><div class="progress" role="progressbar" aria-label="${e(subject.subject)} question coverage" aria-valuenow="${subject.coverage}" aria-valuemin="0" aria-valuemax="100"><div class="progress-bar green" style="width:${subject.coverage}%"></div></div><div class="subject-bottom"><span>${subject.attempted} / ${subject.available} bank questions tried</span><a href="#/practice?subject=${encodeURIComponent(subject.subject)}" aria-label="Practice ${e(subject.subject)}">${icon('arrow')}</a></div></article>`).join('');
 }
 function recentActivity(history) {
-  return history.length ? [...history].sort((a,b) => b.createdAt - a.createdAt).slice(0,6).map(answer => `<div class="activity-row"><span class="stat-icon ${answer.correct ? 'green' : 'orange'}">${icon(answer.correct ? 'check' : 'book')}</span><div class="activity-copy"><h3>${e(answer.subject)} · ${answer.source === 'exam' ? 'Model test' : 'Practice'}${answer.isSample ? ' · Testing sample' : ''}</h3><p>${e(answer.questionText.slice(0,90))}</p></div><div class="activity-result"><strong>${answer.correct ? 'Correct' : 'Revisit'}</strong><span>${e(new Date(answer.createdAt).toLocaleDateString('en-GB'))}</span></div></div>`).join('') : emptyState('Your story starts here', 'Import your questions, then answer your first MCQ. Every saved answer will count.', 'book', '<a class="btn btn-outline-primary" href="#/bank">Import questions</a>');
+  return history.length ? [...history].sort((a,b) => b.createdAt - a.createdAt).slice(0,6).map(answer => `<div class="activity-row"><span class="stat-icon ${answer.correct ? 'green' : 'orange'}">${icon(answer.correct ? 'check' : 'book')}</span><div class="activity-copy"><h3>${e(answer.subject)} · ${answer.source === 'exam' ? 'Model test' : 'Practice'}${answer.isSample ? ' · Testing sample' : ''}</h3><p>${e(answer.questionText.slice(0,90))}</p></div><div class="activity-result"><strong>${answer.correct ? 'Correct' : 'Revisit'}</strong><span>${e(new Date(answer.createdAt).toLocaleDateString('en-GB'))}</span></div></div>`).join('') : emptyState('Your story starts here', 'Answer your first question and it will show up here.', 'book', '<a class="btn btn-outline-primary" href="#/practice">Start practising</a>');
 }
-function renderDashboard(data, stats, profile, target) {
+function nextStep(data, active) {
+  if (active) return {
+    title:'You have a test in progress', text:`${active.answers.filter(answer => answer !== null).length} of ${active.questions.length} questions answered. The clock is still running.`,
+    actions:`<a class="btn btn-primary" href="${examSessionURL(active.id)}">Resume test →</a>`,
+  };
+  if (!data.questions.length) return {
+    title:'Questions are not loaded yet', text:'Connect to the internet and try again.',
+    actions:'<button type="button" class="btn btn-primary" id="retry-questions">Load questions</button><a class="text-link" href="#/bank">Open question bank</a>',
+  };
+  const mistakes = data.progress.filter(item => item.needsReview).length;
+  return {
+    title:data.history.length ? 'What would you like to do today?' : 'Ready to start?',
+    text:`${data.questions.length} questions are ready. Practise at your own pace, or take a timed test.`,
+    actions:`<a class="btn btn-primary" href="#/examinations">Take a test →</a><a class="btn btn-outline-primary" href="#/practice">Practise</a>${mistakes ? `<a class="text-link" href="#/mistakes">Mistake book (${mistakes})</a>` : ''}`,
+  };
+}
+const FIRST_STEPS = `<section class="first-steps panel" aria-labelledby="first-steps-title"><div class="section-heading"><h2 id="first-steps-title">How it works <span lang="bn">· যেভাবে শুরু করবেন</span></h2><a class="text-link" href="#/guide">Full guide · নির্দেশিকা</a></div><ol><li><strong>Practise</strong><span lang="bn">বিষয় বেছে নিয়ে অনুশীলন করুন। প্রতিটি উত্তরের সঙ্গে ব্যাখ্যা পাবেন।</span></li><li><strong>Take a test</strong><span lang="bn">সময় ধরে পরীক্ষা দিন। প্রথমে Quick test দিয়ে শুরু করুন।</span></li><li><strong>Fix mistakes</strong><span lang="bn">ভুল প্রশ্নগুলো Mistake book থেকে আবার চেষ্টা করুন।</span></li></ol></section>`;
+function renderDashboard(data, stats, profile, target, active) {
+  const step = nextStep(data, active);
   const remaining = Math.max(0,target - stats.today);
   main.innerHTML = heading('ONE QUESTION AT A TIME', `Welcome${profile.name ? ', ' + e(profile.name) : ' to your study space'}.`, 'A little practice today. A little more confidence tomorrow.') +
-    `<section class="study-welcome panel"><div><p class="eyebrow">YOUR NEXT STEP</p><h2>${data.questions.length ? 'Make room for a little learning.' : 'Bring your questions. Begin your journey.'}</h2><p class="muted">${data.questions.length ? `${data.questions.length} questions ready on this device. Choose a subject and start.` : 'Your progress starts at zero. Import your bank or try the clearly labeled testing questions.'}</p><div class="button-row"><a class="btn btn-primary" href="#/${data.questions.length ? 'practice' : 'bank'}">${data.questions.length ? 'Quick practice →' : 'Import questions →'}</a><a class="text-link" href="#/mistakes">Mistake book (${data.progress.filter(item => item.needsReview).length})</a></div></div><div class="daily-goal"><strong>${stats.today}<small> / ${target}</small></strong><span>today’s question target</span><p>${remaining ? `${remaining} to go. You can do this.` : 'Daily target reached. Well done!'}</p><a class="text-link" href="#/settings">Edit target</a></div></section><section class="stats-grid" aria-label="Your real study progress">${stat('Questions practiced',stats.total,'book')}${stat('Overall accuracy',stats.accuracy === null ? '—' : stats.accuracy + '%','target')}${stat('Completed model tests',stats.exams,'exam')}${stat('Questions in bank',data.questions.length,'cap')}</section><section class="subject-section"><div class="section-heading"><div><h2>Your subjects</h2><p>Accuracy from your saved answers; bars show question coverage.</p></div><a href="#/progress" class="text-link">See progress →</a></div><div class="subject-grid">${subjectCards(stats)}</div></section><section class="panel"><div class="panel-heading"><h2>Recent activity</h2><a class="text-link" href="#/bank">Manage questions</a></div>${recentActivity(data.history)}</section>`;
+    `<section class="study-welcome panel"><div><h2>${step.title}</h2><p class="muted">${step.text}</p><div class="button-row">${step.actions}</div></div><div class="daily-goal"><strong>${stats.today}<small> / ${target}</small></strong><span>today’s question target</span><p>${remaining ? `${remaining} to go. You can do this.` : 'Daily target reached. Well done!'}</p><a class="text-link" href="#/settings">Edit target</a></div></section>${data.history.length ? '' : FIRST_STEPS}<section class="stats-grid" aria-label="Your real study progress">${stat('Questions practiced',stats.total,'book')}${stat('Overall accuracy',stats.accuracy === null ? '—' : stats.accuracy + '%','target')}${stat('Completed model tests',stats.exams,'exam')}${stat('Questions in bank',data.questions.length,'cap')}</section><section class="subject-section"><div class="section-heading"><div><h2>Your subjects</h2><p>Accuracy from your saved answers; bars show question coverage.</p></div><a href="#/progress" class="text-link">See progress →</a></div><div class="subject-grid">${subjectCards(stats)}</div></section><section class="panel"><div class="panel-heading"><h2>Recent activity</h2><a class="text-link" href="#/bank">Manage questions</a></div>${recentActivity(data.history)}</section>`;
+  main.querySelector('#retry-questions')?.addEventListener('click', navigate);
 }
 function renderProgress(data, stats) {
   const weak = stats.subjects.filter(subject => subject.total > 0 && subject.accuracy < 60).sort((a,b) => a.accuracy - b.accuracy);
@@ -47,7 +69,7 @@ function renderProgress(data, stats) {
     `<section class="stats-grid">${stat('Total attempted',stats.total,'book')}${stat('Correct answers',stats.correct,'check')}${stat('Accuracy',stats.accuracy === null ? '—' : stats.accuracy + '%','target')}${stat('Completed tests',stats.exams,'exam')}</section><section class="panel p-4 mb-4"><h2>Where to focus next</h2><p class="muted mt-2">Subjects below 60% accuracy on your current attempts. Small samples are only an early signal.</p>${weak.length ? `<div class="button-row">${weak.map(subject => `<a href="#/practice?subject=${encodeURIComponent(subject.subject)}" class="btn btn-outline-primary">${e(subject.subject)} · ${subject.accuracy}% (${subject.total} attempts)</a>`).join('')}</div>` : '<p class="muted mb-0">No weak subjects identified yet. Keep practicing to build a clearer picture.</p>'}</section><section class="subject-section"><div class="section-heading"><h2>Subject-wise performance</h2></div><div class="subject-grid">${subjectCards(stats)}</div></section><section class="panel p-4"><h2>Model test history</h2><div id="exam-history" class="mt-3">${data.exams.length ? [...data.exams].sort((a,b) => b.finishedAt - a.finishedAt).map(exam => `<button class="history-test" data-result="${e(exam.id)}"><span>${e(new Date(exam.finishedAt).toLocaleString('en-GB'))}<small>${exam.correct} correct · ${exam.incorrect} incorrect · ${exam.unanswered} unanswered</small></span><strong>${exam.score} / ${exam.maxMarks ?? exam.total} →</strong></button>`).join('') : emptyState('Your first model test is ahead', 'Complete a test to see its score and detailed review here.', 'exam', '<a class="btn btn-outline-primary" href="#/examinations">Set up a model test</a>')}</div></section><div id="saved-review" class="mt-4"></div>`;
   main.querySelectorAll('[data-result]').forEach(button => button.addEventListener('click', () => {
     const view = main.querySelector('#saved-review');
-    view.innerHTML = reviewHTML(data.exams.find(exam => exam.id === button.dataset.result));
+    mountReview(view, data.exams.find(exam => exam.id === button.dataset.result));
     view.scrollIntoView({behavior:'instant',block:'start'});
   }));
 }
@@ -90,7 +112,7 @@ function renderSettings(target) {
       confirmation.querySelector('#cancel-restore').onclick = () => { confirmation.replaceChildren(); backupStatus.textContent = 'Restore cancelled. Current data is unchanged.'; };
       confirmation.querySelector('#confirm-restore').onclick = async event => {
         event.currentTarget.disabled = true;
-        try { await restoreBackup(backup); setTheme(await setting('theme','light')); await navigate(); toast('Full backup restored on this device.'); }
+        try { await restoreBackup(backup); recheckBundledQuestions(); setTheme(await setting('theme','light')); await navigate(); toast('Full backup restored on this device.'); }
         catch (error) { backupStatus.textContent = error.message; confirmation.replaceChildren(); }
       };
     } catch (error) { backupStatus.textContent = `Restore rejected: ${error.message} Current data is unchanged.`; }
@@ -141,14 +163,20 @@ async function navigate() {
           <div><h1>Test results</h1><p class="subtitle">${result ? e(new Intl.DateTimeFormat('en-GB', {dateStyle:'medium', timeStyle:'short', timeZone:'Asia/Dhaka'}).format(result.finishedAt)) : ''}</p></div>
           <div class="button-row"><a class="btn btn-outline-primary" href="#/progress">My progress</a><a class="btn btn-primary" href="#/examinations">New test</a></div>
         </div>
-        ${result ? `${result.expired ? '<p class="feature-note">Time is up. Your saved answers were submitted automatically.</p>' : ''}${reviewHTML(result)}` :
+        ${result ? `${result.expired ? '<p class="feature-note">Time is up. Your saved answers were submitted automatically.</p>' : ''}<div id="result-view"></div>` :
         emptyState('Result unavailable', 'Open Progress to find results saved on this device.', 'exam')}`;
+      if (result) mountReview(main.querySelector('#result-view'), result);
       refreshThemeControls();
       return;
     }
-    const [savedQuestions, history, savedBookmarks, exams, savedProgress, profile, target, admissions] = await Promise.all([
+    if (route === 'guide') { mountGuide(main); return; }
+    let [savedQuestions, history, savedBookmarks, exams, savedProgress, profile, target, admissions] = await Promise.all([
       all('questions'), all('history'), all('bookmarks'), all('exams'), all('progress'), setting('profile',{}), setting('target',50), admissionConfig(),
     ]);
+    if (!isCurrent()) return;
+    try {
+      if (await loadBundledQuestions(savedQuestions)) savedQuestions = await all('questions');
+    } catch (error) { report(error); }
     if (!isCurrent()) return;
     const questions = savedQuestions.filter(isStudyQuestion);
     const activeIds = new Set(questions.map(question => question.id));
@@ -157,7 +185,11 @@ async function navigate() {
     const data = {questions,history,bookmarks,exams,progress};
     const stats = summarize(history,questions,exams);
     document.querySelector('.topbar .avatar').textContent = Array.from(profile.name || 'S')[0];
-    if (route === 'dashboard') renderDashboard(data,stats,profile,target);
+    if (route === 'dashboard') {
+      const active = await setting('activeExam', null);
+      if (!isCurrent()) return;
+      renderDashboard(data,stats,profile,target,active);
+    }
     if (route === 'progress') renderProgress(data,stats);
     if (route === 'profile') renderProfile(profile);
     if (route === 'settings') renderSettings(target);
@@ -172,13 +204,13 @@ async function navigate() {
     }
     if (['practice','mistakes','bookmarks'].includes(route)) {
       const mode = route === 'mistakes' ? 'mistakes' : route === 'bookmarks' ? 'bookmarks' : 'all';
-      const titles = {practice:'Find your focus.', mistakes:'Turn mistakes into understanding.', bookmarks:'Keep the good questions close.'};
-      main.innerHTML = heading('A LITTLE PRACTICE, EVERY DAY',titles[route],mode === 'mistakes' ? 'Your most recently wrong answers. A correct retry clears a question from this book.' : 'One question at a time. Feedback, explanation, and a little more confidence.') + `<div class="study-tabs"><a href="#/practice" ${route === 'practice' ? 'aria-current="page"' : ''}>All practice</a><a href="#/mistakes" ${route === 'mistakes' ? 'aria-current="page"' : ''}>Mistake book (${progress.filter(item => item.needsReview).length})</a><a href="#/bookmarks" ${route === 'bookmarks' ? 'aria-current="page"' : ''}>Bookmarks (${bookmarks.length})</a><a href="#/bank">Question bank</a><a href="#/past-papers">Past papers by year</a></div><div id="practice-view"></div>`;
+      const titles = {practice:'Practise at your own pace.', mistakes:'Turn mistakes into understanding.', bookmarks:'Keep the good questions close.'};
+      main.innerHTML = heading('A LITTLE PRACTICE, EVERY DAY',titles[route],mode === 'mistakes' ? 'Your most recently wrong answers. A correct retry clears a question from this book.' : 'Choose a subject and start. You see the answer and explanation after each question.') + `<div class="study-tabs"><a href="#/practice" ${route === 'practice' ? 'aria-current="page"' : ''}>All practice</a><a href="#/mistakes" ${route === 'mistakes' ? 'aria-current="page"' : ''}>Mistake book (${progress.filter(item => item.needsReview).length})</a><a href="#/bookmarks" ${route === 'bookmarks' ? 'aria-current="page"' : ''}>Bookmarks (${bookmarks.length})</a><a href="#/bank">Question bank</a><a href="#/past-papers">Past papers by year</a></div><div id="practice-view"></div>`;
       mountPractice(main.querySelector('#practice-view'),data,mode,params.get('subject') || '',admissions,params.get('collection') || '');
     }
     if (route === 'examinations') {
-      main.innerHTML = '<div class="exam-result-heading"><div><h1>Set up a model test</h1><p class="subtitle">Choose your questions and time limit. Answers are saved as you go.</p></div><a class="btn btn-outline-primary" href="#/past-papers">Past papers by year</a></div><div id="exam-view"></div>';
-      await mountExamSetup(main.querySelector('#exam-view'), questions, {isCurrent, admissions, initialCollection:params.get('collection') || ''});
+      main.innerHTML = '<div class="exam-result-heading"><div><h1>Take a test</h1><p class="subtitle">Choose one to begin. You will see the rules before the clock starts.</p></div><div class="button-row"><a class="text-link" href="#/guide">How to use · নির্দেশিকা</a><a class="btn btn-outline-primary" href="#/past-papers">Past papers by year</a></div></div><div id="exam-view"></div>';
+      await mountExamSetup(main.querySelector('#exam-view'), questions, {isCurrent, admissions, presets:true, initialCollection:params.get('collection') || ''});
     }
     refreshThemeControls();
   } catch (error) {

@@ -3,35 +3,55 @@ import { DEFAULT_ADMISSIONS, generatePattern } from './services/admissions.js';
 import { mountQuestionFilters, questionMetadata, questionLanguage } from './components/question-filters.js';
 import { get, setting, startExam } from './services/db.js';
 import { SUBJECTS, shuffled } from './services/questions.js';
+import { EXAM_PRESETS, buildPresetExam, presetReady, presetTotal, subjectPreset } from './services/exam-presets.js';
+import { mountExamRules } from './guide.js';
 import { examSessionURL } from './exam-session.js';
 import { icon } from './components/icons.js';
 import { escapeHTML as e, emptyState } from './components/ui.js';
 
-export function reviewHTML(result) {
+export function mountReview(container, result) {
   const admission = result.admission;
   const context = admission && [
     admission.scopeLabel || admission.targetName, admission.unit, admission.group, admission.patternName, admission.session, admission.source,
   ].filter(Boolean).join(' · ');
   const marking = result.marking ? 'Scored using the saved marking pattern.' :
     `${result.correctMarks ?? 1} mark(s) per correct answer. ${result.negative} deducted per wrong answer.`;
-  return `
+  const state = index => result.answers[index] === null ? 'unanswered' :
+    result.answers[index] === result.questions[index].correctAnswer ? 'correct' : 'incorrect';
+  const subjects = new Map();
+  result.questions.forEach((question, index) => {
+    const row = subjects.get(question.subject) || {total:0, correct:0};
+    row.total++;
+    if (state(index) === 'correct') row.correct++;
+    subjects.set(question.subject, row);
+  });
+  const filters = [['all','All',result.total], ['incorrect','Wrong',result.incorrect], ['unanswered','Unanswered',result.unanswered], ['correct','Correct',result.correct]];
+  container.innerHTML = `
     <section class="panel exam-result-summary">
       <p class="muted small mb-1">Total score</p>
       <h2>${result.score} <span>/ ${result.maxMarks ?? result.total} marks</span></h2>
+      <p class="mt-2 mb-0">You answered ${result.correct} of ${result.total} questions correctly (${Math.round(result.correct / result.total * 100)}%).</p>
       <div class="result-counts">
         <span><strong>${result.correct}</strong> Correct</span>
-        <span><strong>${result.incorrect}</strong> Incorrect</span>
+        <span><strong>${result.incorrect}</strong> Wrong</span>
         <span><strong>${result.unanswered}</strong> Unanswered</span>
       </div>
+      ${subjects.size > 1 ? `
+        <details class="mb-3"><summary>Result by subject</summary>
+          <ul class="result-subjects">${[...subjects].map(([subject, row]) => `<li><span>${e(subject)}</span><strong>${row.correct} / ${row.total}</strong></li>`).join('')}</ul>
+        </details>` : ''}
+      ${result.incorrect ? '<a class="btn btn-outline-primary mb-3" href="#/mistakes">Practise my mistakes</a>' : ''}
       <p class="muted small mb-0">${marking} Unanswered questions earn zero.</p>
     </section>
     ${context ? `<p class="feature-note">${e(context)}</p>` : ''}
     <section class="review-list mt-4">
       <h2 class="mb-3">Answer review</h2>
+      <div class="study-tabs review-filters" role="group" aria-label="Show answers">
+        ${filters.map(([id, label, count]) => `<button type="button" data-review-filter="${id}" aria-pressed="${id === 'all'}" ${count ? '' : 'disabled'}>${label} (${count})</button>`).join('')}
+      </div>
       ${result.questions.map((question, index) => `
-        <article class="panel p-4 mb-3">
+        <article class="panel p-4 mb-3" data-review-state="${state(index)}">
           <p class="eyebrow">Question ${index + 1} · ${e(question.subject)} ${question.isSample ? '· TESTING SAMPLE' : ''}</p>
-          <p class="muted small">${questionMetadata(question)}</p>
           ${result.marking ? `<p class="muted small">Correct: +${result.marking[index].correct} · Wrong: −${result.marking[index].wrong}</p>` : ''}
           <h3 lang="${questionLanguage(question)}" class="question-text">${e(question.question)}</h3>
           <div class="answer-options" lang="${questionLanguage(question)}">
@@ -44,14 +64,81 @@ export function reviewHTML(result) {
             }).join('')}
           </div>
           <p class="mt-3"><strong>Your answer:</strong> ${result.answers[index] === null ? 'Unanswered' : e(question.options[result.answers[index]])}</p>
-          <p class="muted mb-0 question-explanation" lang="${questionLanguage(question)}">${e(question.explanation)}</p>
+          <p class="muted question-explanation" lang="${questionLanguage(question)}">${e(question.explanation)}</p>
+          <details class="muted small"><summary>Source and details</summary><p class="mt-2 mb-0">${questionMetadata(question)}</p></details>
         </article>
       `).join('')}
     </section>`;
+  const buttons = [...container.querySelectorAll('[data-review-filter]')];
+  for (const button of buttons) button.addEventListener('click', () => {
+    const chosen = button.dataset.reviewFilter;
+    for (const other of buttons) other.setAttribute('aria-pressed', String(other === button));
+    for (const article of container.querySelectorAll('[data-review-state]')) article.hidden = chosen !== 'all' && article.dataset.reviewState !== chosen;
+  });
+}
+
+function mountPresets(container, questions, admissions, isCurrent) {
+  const subjects = SUBJECTS.filter(subject => questions.some(question => question.subject === subject && !question.isSample));
+  const facts = preset => `<ul class="preset-facts"><li>${presetTotal(preset)} questions</li><li>${preset.durationMinutes} minutes</li><li>${preset.wrongPenalty ? `−${preset.wrongPenalty} for a wrong answer` : 'No penalty for wrong answers'}</li></ul>`;
+  container.innerHTML = `
+    <div class="preset-grid">
+      ${EXAM_PRESETS.filter(preset => presetReady(questions, preset, admissions)).map(preset => `
+        <article class="panel preset-card">
+          <h2>${preset.title}</h2>
+          <p class="muted">${preset.note}${preset.session ? ` Based on ${preset.session}.` : ''}</p>
+          ${facts(preset)}
+          <button class="btn ${preset.id === 'quick' ? 'btn-primary' : 'btn-outline-primary'}" type="button" data-preset="${preset.id}" aria-label="Take the ${preset.title}">Take this test</button>
+        </article>`).join('')}
+      ${subjects.length ? `
+        <article class="panel preset-card">
+          <h2>One subject</h2>
+          <p class="muted">Up to 20 questions from the subject you choose, one minute each.</p>
+          <label class="form-label" for="preset-subject">Subject</label>
+          <select class="form-select mb-3" id="preset-subject">${subjects.map(subject => `<option>${e(subject)}</option>`).join('')}</select>
+          <button class="btn btn-outline-primary" type="button" data-preset="subject">Take subject test</button>
+        </article>` : ''}
+    </div>
+    <dialog class="exam-confirm exam-intro-dialog" id="exam-intro" aria-labelledby="exam-intro-title">
+      <h2 id="exam-intro-title"></h2>
+      <div id="exam-intro-facts"></div>
+      <div id="exam-intro-rules"></div>
+      <p class="exam-submit-error" id="exam-intro-error" role="alert"></p>
+      <div class="button-row">
+        <button class="btn btn-outline-primary" type="button" id="exam-intro-cancel">Not now</button>
+        <button class="btn btn-primary" type="button" id="exam-intro-start" autofocus>Start test</button>
+      </div>
+    </dialog>`;
+  const dialog = container.querySelector('#exam-intro');
+  const start = dialog.querySelector('#exam-intro-start');
+  const error = dialog.querySelector('#exam-intro-error');
+  let preset;
+  for (const button of container.querySelectorAll('[data-preset]')) button.addEventListener('click', () => {
+    const subject = container.querySelector('#preset-subject')?.value;
+    preset = button.dataset.preset === 'subject'
+      ? subjectPreset(subject, questions.filter(question => question.subject === subject && !question.isSample).length)
+      : EXAM_PRESETS.find(item => item.id === button.dataset.preset);
+    dialog.querySelector('#exam-intro-title').textContent = preset.title;
+    dialog.querySelector('#exam-intro-facts').innerHTML = facts(preset);
+    mountExamRules(dialog.querySelector('#exam-intro-rules'));
+    error.textContent = '';
+    dialog.showModal();
+  });
+  dialog.querySelector('#exam-intro-cancel').addEventListener('click', () => dialog.close());
+  start.addEventListener('click', async () => {
+    start.disabled = true;
+    try {
+      const id = await startExam(buildPresetExam(questions, preset, admissions));
+      dialog.close();
+      if (isCurrent()) location.hash = examSessionURL(id);
+    } catch (failure) {
+      error.textContent = failure.message;
+      start.disabled = false;
+    }
+  });
 }
 
 export async function mountExamSetup(container, questions, {
-  isCurrent = () => true, admissions = DEFAULT_ADMISSIONS, scopeLabel = '', initialCount = 10, initialCollection = '',
+  isCurrent = () => true, admissions = DEFAULT_ADMISSIONS, scopeLabel = '', initialCount = 10, initialCollection = '', presets = false,
 } = {}) {
   const active = await setting('activeExam', null);
   const completed = active && await get('exams', active.id);
@@ -83,26 +170,41 @@ export async function mountExamSetup(container, questions, {
     return;
   }
 
+  if (presets) {
+    container.innerHTML = `
+      <div id="exam-presets"></div>
+      <details class="custom-test mt-4" ${initialCollection ? 'open' : ''}>
+        <summary>Make your own test</summary>
+        <div id="exam-custom" class="mt-3"></div>
+      </details>`;
+    mountPresets(container.querySelector('#exam-presets'), questions, admissions, isCurrent);
+    if (initialCollection) container.querySelector('.custom-test').after(container.querySelector('#exam-presets'));
+    container = container.querySelector('#exam-custom');
+  }
+  const subjects = SUBJECTS.filter(subject => questions.some(question => question.subject === subject));
   container.innerHTML = `
     <form class="panel exam-setup" id="exam-setup">
       <section class="exam-setup-section">
         <h2>Choose questions</h2>
         ${scopeLabel ? `<p class="muted mt-2">${e(scopeLabel)}</p>` : ''}
-        <div id="exam-targets" class="mt-3"></div>
         <div class="form-grid mt-3">
           <div>
             <label class="form-label" for="exam-subject">Subject</label>
             <select id="exam-subject" class="form-select">
-              <option value="">All subjects</option>${SUBJECTS.map(subject => `<option>${e(subject)}</option>`).join('')}
+              <option value="">All subjects</option>${subjects.map(subject => `<option>${e(subject)}</option>`).join('')}
             </select>
           </div>
-          <div>
+        </div>
+        <details class="more-options mt-3" id="exam-more" ${initialCollection ? 'open' : ''}>
+          <summary>More options: university, chapter, topic</summary>
+          <div id="exam-targets" class="mt-3"></div>
+          <div class="mt-3">
             <label class="form-label" for="exam-pattern">Examination pattern</label>
             <select class="form-select" id="exam-pattern"></select>
           </div>
-        </div>
-        <p class="form-text" id="exam-pattern-status">Custom settings are for personal practice.</p>
-        <div id="exam-filters"></div>
+          <p class="form-text" id="exam-pattern-status">Custom settings are for personal practice.</p>
+          <div id="exam-filters"></div>
+        </details>
         <p id="exam-empty-pool" class="form-text" hidden><a href="#/bank">Find more questions in Question bank</a> or widen the filters.</p>
       </section>
       <section class="exam-setup-section">

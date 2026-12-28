@@ -41,6 +41,8 @@ Old single-source fields (`university`, `admissionUnit`, `examYear`, `source`) s
 
 Open **Bank → Reuse questions for admission targets → Configure universities, units and examination patterns**. Export the configuration, edit the JSON file, then **Validate & save configuration**. This is entirely local, works offline, and is included in Settings full backups. Configuration imports are limited to 1 MiB. Reopen Examinations after saving. Keep all existing target IDs; add custom targets after the priority targets rather than reusing an ID for a different institution.
 
+The ready-made NU and GST B tests are built into the app and are separate from this configuration. Configured patterns appear under **Make your own test → More options**.
+
 Initial configuration:
 
 ```json
