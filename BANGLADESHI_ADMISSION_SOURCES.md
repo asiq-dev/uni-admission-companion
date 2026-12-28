@@ -21,7 +21,7 @@ These are source candidates for local subject coverage and teacher-led solutions
 
 ## Important correction: the supplied NU university-hosted PDF
 
-The supplied [university-hosted Bachelor of Arts sample](https://www.nu.ac.bd/Syllabus/Syllabus_Honours/Sample_Questions/Sample_Question_%28Session_2024-25%29_Bachelor_of_Arts.pdf) was successfully downloaded and inspected. It has **21 pages**. The cover identifies four-year B.A. Honours programme samples; the English page identifies Honours First Year, a course subject code, 80 marks and a four-hour written examination. This is **not an admission-MCQ sample paper**. Do not import it as NU admission questions or use its marks/time as an admission pattern. It is retained only as source-review evidence at `data/source-material/nu-official-arts-sample.pdf`; cover and English page were rendered for visual checking.
+The supplied [university-hosted Bachelor of Arts sample](https://www.nu.ac.bd/Syllabus/Syllabus_Honours/Sample_Questions/Sample_Question_%28Session_2024-25%29_Bachelor_of_Arts.pdf) was successfully downloaded and inspected. It has **21 pages**. The cover identifies four-year B.A. Honours programme samples; the English page identifies Honours First Year, a course subject code, 80 marks and a four-hour written examination. This is **not an admission-MCQ sample paper**. Do not import it as NU admission questions or use its marks/time as an admission pattern.
 
 ## Offline reuse and access limits
 
@@ -31,7 +31,7 @@ The supplied [university-hosted Bachelor of Arts sample](https://www.nu.ac.bd/Sy
 - [Fahim's GK terms](https://fahimsgk.com/terms) describe personal access and prohibit sharing exam content/redistributing paid material. No question-bank export permission was established.
 - Public PDF download buttons or course enrolment do not, by themselves, establish permission to reproduce a publisher's complete question bank in this app. Use an authorised export or permission covering the intended offline reuse. User-supplied study documents can be reviewed for conversion, retaining attribution and clear verification labels; missing keys or ambiguous scans must be resolved before practice import.
 
-The existing bank already contains Bangla/BD collections and a small attributed Satt starter pack, but its broad English/science/US-focused supplements are not a substitute for target-specific Bangladeshi admission material. Those older optional records have **not** been removed, relabelled as local past papers or silently replaced. No new authenticated-question count is claimed from this research.
+The current bank contains original practice questions only. See [QUESTION_SOURCES.md](QUESTION_SOURCES.md).
 
 ## Collection contract for the next usable local bank
 

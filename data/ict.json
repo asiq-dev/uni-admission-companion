@@ -1,0 +1,644 @@
+{
+ "questions": [
+  {
+   "subject": "ICT",
+   "collection": "মানবিক — তথ্য ও যোগাযোগ প্রযুক্তি",
+   "chapter": "তথ্য ও যোগাযোগ প্রযুক্তি",
+   "topic": "বিশ্বগ্রাম",
+   "question": "‘গ্লোবাল ভিলেজ’ ধারণার প্রবর্তক কে?",
+   "options": [
+    "বিল গেটস",
+    "টিম বার্নার্স-লি",
+    "ভিন্টন সার্ফ",
+    "মার্শাল ম্যাকলুহান"
+   ],
+   "correctAnswer": 3,
+   "explanation": "কানাডীয় চিন্তাবিদ ম্যাকলুহান ১৯৬০-এর দশকে ধারণাটি জনপ্রিয় করেন।",
+   "difficulty": "easy",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "ICT",
+   "collection": "মানবিক — তথ্য ও যোগাযোগ প্রযুক্তি",
+   "chapter": "তথ্য ও যোগাযোগ প্রযুক্তি",
+   "topic": "প্রযুক্তি",
+   "question": "হাতের ছাপ বা চোখের আইরিস দিয়ে ব্যক্তি শনাক্তের প্রযুক্তিকে কী বলে?",
+   "options": [
+    "বায়োমেট্রিক্স",
+    "রোবোটিকস",
+    "বায়োইনফরমেটিক্স",
+    "ন্যানোটেকনোলজি"
+   ],
+   "correctAnswer": 0,
+   "explanation": "মানুষের শারীরিক বা আচরণগত অনন্য বৈশিষ্ট্য ব্যবহার করা হয়।",
+   "difficulty": "easy",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "ICT",
+   "collection": "মানবিক — তথ্য ও যোগাযোগ প্রযুক্তি",
+   "chapter": "তথ্য ও যোগাযোগ প্রযুক্তি",
+   "topic": "প্রযুক্তি",
+   "question": "১ ন্যানোমিটার সমান কত মিটার?",
+   "options": [
+    "১০⁻³",
+    "১০⁻¹²",
+    "১০⁻⁹",
+    "১০⁻⁶"
+   ],
+   "correctAnswer": 2,
+   "explanation": "ন্যানো অর্থ একশ কোটি ভাগের এক ভাগ।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "ICT",
+   "collection": "মানবিক — তথ্য ও যোগাযোগ প্রযুক্তি",
+   "chapter": "তথ্য ও যোগাযোগ প্রযুক্তি",
+   "topic": "প্রযুক্তি",
+   "question": "কম্পিউটার দিয়ে কৃত্রিম ত্রিমাত্রিক পরিবেশকে বাস্তবের মতো অনুভব করানোর প্রযুক্তি কোনটি?",
+   "options": [
+    "ক্লাউড কম্পিউটিং",
+    "ভার্চুয়াল রিয়েলিটি",
+    "ই-কমার্স",
+    "জেনেটিক ইঞ্জিনিয়ারিং"
+   ],
+   "correctAnswer": 1,
+   "explanation": "ফ্লাইট সিমুলেটরে প্রশিক্ষণ এর একটি ব্যবহার।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "ICT",
+   "collection": "মানবিক — তথ্য ও যোগাযোগ প্রযুক্তি",
+   "chapter": "তথ্য ও যোগাযোগ প্রযুক্তি",
+   "topic": "নৈতিকতা",
+   "question": "ছদ্ম ওয়েবসাইট বা ইমেইলের মাধ্যমে পাসওয়ার্ডের মতো তথ্য হাতিয়ে নেওয়াকে কী বলে?",
+   "options": [
+    "ফিশিং",
+    "স্প্যামিং",
+    "পাইরেসি",
+    "প্লেজিয়ারিজম"
+   ],
+   "correctAnswer": 0,
+   "explanation": "প্লেজিয়ারিজম অন্যের লেখা নিজের বলে চালানো, স্প্যামিং অবাঞ্ছিত বার্তা পাঠানো।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "ICT",
+   "collection": "মানবিক — তথ্য ও যোগাযোগ প্রযুক্তি",
+   "chapter": "তথ্য ও যোগাযোগ প্রযুক্তি",
+   "topic": "নেটওয়ার্ক",
+   "question": "একটি ভবন বা কলেজ ক্যাম্পাসের মধ্যে গড়া নেটওয়ার্ককে কী বলে?",
+   "options": [
+    "PAN",
+    "WAN",
+    "MAN",
+    "LAN"
+   ],
+   "correctAnswer": 3,
+   "explanation": "MAN শহরজুড়ে, WAN দেশ বা বিশ্বজুড়ে, PAN ব্যক্তির আশপাশে।",
+   "difficulty": "easy",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "ICT",
+   "collection": "মানবিক — তথ্য ও যোগাযোগ প্রযুক্তি",
+   "chapter": "তথ্য ও যোগাযোগ প্রযুক্তি",
+   "topic": "নেটওয়ার্ক",
+   "question": "কোন টপোলজিতে সব কম্পিউটার একটি কেন্দ্রীয় হাব বা সুইচে যুক্ত থাকে?",
+   "options": [
+    "বাস",
+    "মেশ",
+    "স্টার",
+    "রিং"
+   ],
+   "correctAnswer": 2,
+   "explanation": "কোনো একটি কম্পিউটার নষ্ট হলেও অন্যগুলো চলে, তবে কেন্দ্রীয় যন্ত্র নষ্ট হলে পুরো নেটওয়ার্ক অচল হয়।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "ICT",
+   "collection": "মানবিক — তথ্য ও যোগাযোগ প্রযুক্তি",
+   "chapter": "তথ্য ও যোগাযোগ প্রযুক্তি",
+   "topic": "নেটওয়ার্ক",
+   "question": "আলোর পূর্ণ অভ্যন্তরীণ প্রতিফলন কাজে লাগিয়ে ডেটা পাঠায় কোন মাধ্যম?",
+   "options": [
+    "টুইস্টেড পেয়ার",
+    "অপটিক্যাল ফাইবার",
+    "মাইক্রোওয়েভ",
+    "কো-এক্সিয়াল কেবল"
+   ],
+   "correctAnswer": 1,
+   "explanation": "তড়িৎ-চৌম্বকীয় প্রভাবমুক্ত এবং ব্যান্ডউইডথ বেশি।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "ICT",
+   "collection": "মানবিক — তথ্য ও যোগাযোগ প্রযুক্তি",
+   "chapter": "তথ্য ও যোগাযোগ প্রযুক্তি",
+   "topic": "ডেটা কমিউনিকেশন",
+   "question": "ওয়াকিটকি কোন ট্রান্সমিশন মোডের উদাহরণ?",
+   "options": [
+    "মাল্টিকাস্ট",
+    "ফুল-ডুপ্লেক্স",
+    "হাফ-ডুপ্লেক্স",
+    "সিমপ্লেক্স"
+   ],
+   "correctAnswer": 2,
+   "explanation": "দুই দিকে যোগাযোগ হয় কিন্তু একসঙ্গে নয়। মোবাইল ফোন ফুল-ডুপ্লেক্স, রেডিও সম্প্রচার সিমপ্লেক্স।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "ICT",
+   "collection": "মানবিক — তথ্য ও যোগাযোগ প্রযুক্তি",
+   "chapter": "তথ্য ও যোগাযোগ প্রযুক্তি",
+   "topic": "সংখ্যা পদ্ধতি",
+   "question": "দশমিক ১০-এর বাইনারি মান কত?",
+   "options": [
+    "১০০১",
+    "১০১০",
+    "১১১০",
+    "১১০০"
+   ],
+   "correctAnswer": 1,
+   "explanation": "৮ + ২ = ১০, তাই ১০১০।",
+   "difficulty": "easy",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "ICT",
+   "collection": "মানবিক — তথ্য ও যোগাযোগ প্রযুক্তি",
+   "chapter": "তথ্য ও যোগাযোগ প্রযুক্তি",
+   "topic": "সংখ্যা পদ্ধতি",
+   "question": "হেক্সাডেসিমেল ‘F’-এর দশমিক মান কত?",
+   "options": [
+    "১৫",
+    "১৪",
+    "১০",
+    "১৬"
+   ],
+   "correctAnswer": 0,
+   "explanation": "হেক্সাডেসিমেলে A=১০ থেকে F=১৫।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "ICT",
+   "collection": "মানবিক — তথ্য ও যোগাযোগ প্রযুক্তি",
+   "chapter": "তথ্য ও যোগাযোগ প্রযুক্তি",
+   "topic": "সংখ্যা পদ্ধতি",
+   "question": "বাইনারি ১১০১১-এর দশমিক মান কত?",
+   "options": [
+    "২৯",
+    "২৬",
+    "২৫",
+    "২৭"
+   ],
+   "correctAnswer": 3,
+   "explanation": "১৬ + ৮ + ০ + ২ + ১ = ২৭।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "ICT",
+   "collection": "মানবিক — তথ্য ও যোগাযোগ প্রযুক্তি",
+   "chapter": "তথ্য ও যোগাযোগ প্রযুক্তি",
+   "topic": "লজিক গেট",
+   "question": "কোন গেটগুলোকে সর্বজনীন গেট বলা হয়?",
+   "options": [
+    "NAND ও NOR",
+    "XOR ও XNOR",
+    "NOT ও OR",
+    "AND ও OR"
+   ],
+   "correctAnswer": 0,
+   "explanation": "শুধু NAND বা শুধু NOR দিয়ে সব মৌলিক গেট তৈরি করা যায়।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "ICT",
+   "collection": "মানবিক — তথ্য ও যোগাযোগ প্রযুক্তি",
+   "chapter": "তথ্য ও যোগাযোগ প্রযুক্তি",
+   "topic": "লজিক গেট",
+   "question": "দুই ইনপুটের কোন গেটের আউটপুট ১ হয় শুধু ইনপুট দুটি ভিন্ন হলে?",
+   "options": [
+    "NOR",
+    "XNOR",
+    "AND",
+    "XOR"
+   ],
+   "correctAnswer": 3,
+   "explanation": "ইনপুট এক হলে XOR-এর আউটপুট ০, XNOR-এর আউটপুট ১।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "ICT",
+   "collection": "মানবিক — তথ্য ও যোগাযোগ প্রযুক্তি",
+   "chapter": "তথ্য ও যোগাযোগ প্রযুক্তি",
+   "topic": "ওয়েব",
+   "question": "HTML-এ হাইপারলিংক তৈরির ট্যাগ কোনটি?",
+   "options": [
+    "<p>",
+    "<a>",
+    "<link>",
+    "<img>"
+   ],
+   "correctAnswer": 1,
+   "explanation": "<a href=\"...\"> লিখে লিংক তৈরি হয়। <link> সাধারণত CSS ফাইল যুক্ত করতে ব্যবহৃত।",
+   "difficulty": "easy",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "ICT",
+   "collection": "মানবিক — তথ্য ও যোগাযোগ প্রযুক্তি",
+   "chapter": "তথ্য ও যোগাযোগ প্রযুক্তি",
+   "topic": "ওয়েব",
+   "question": "HTML-এ সবচেয়ে বড় শিরোনামের ট্যাগ কোনটি?",
+   "options": [
+    "<title>",
+    "<h6>",
+    "<h1>",
+    "<head>"
+   ],
+   "correctAnswer": 2,
+   "explanation": "h1 থেকে h6 পর্যন্ত শিরোনামের স্তর ক্রমে ছোট হয়।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "ICT",
+   "collection": "মানবিক — তথ্য ও যোগাযোগ প্রযুক্তি",
+   "chapter": "তথ্য ও যোগাযোগ প্রযুক্তি",
+   "topic": "প্রোগ্রামিং",
+   "question": "উচ্চস্তরের ভাষায় লেখা পুরো প্রোগ্রাম একবারে অনুবাদ করে কোনটি?",
+   "options": [
+    "লোডার",
+    "ইন্টারপ্রেটার",
+    "অ্যাসেম্বলার",
+    "কম্পাইলার"
+   ],
+   "correctAnswer": 3,
+   "explanation": "উচ্চস্তরের ভাষা একবারে অনুবাদ করে কম্পাইলার, ইন্টারপ্রেটার করে লাইন ধরে ধরে।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "ICT",
+   "collection": "মানবিক — তথ্য ও যোগাযোগ প্রযুক্তি",
+   "chapter": "তথ্য ও যোগাযোগ প্রযুক্তি",
+   "topic": "প্রোগ্রামিং",
+   "question": "C ভাষায় ৭ % ৩-এর মান কত?",
+   "options": [
+    "১",
+    "২",
+    "৩",
+    "২.৩৩"
+   ],
+   "correctAnswer": 0,
+   "explanation": "% ভাগশেষ দেয়: ৭ = ৩ × ২ + ১।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "ICT",
+   "collection": "মানবিক — তথ্য ও যোগাযোগ প্রযুক্তি",
+   "chapter": "তথ্য ও যোগাযোগ প্রযুক্তি",
+   "topic": "ডেটাবেজ",
+   "question": "ডেটাবেজ টেবিলের কোন ফিল্ড প্রতিটি রেকর্ডকে অনন্যভাবে শনাক্ত করে?",
+   "options": [
+    "ইনডেক্স",
+    "প্রাইমারি কি",
+    "কুয়েরি",
+    "ফরেন কি"
+   ],
+   "correctAnswer": 1,
+   "explanation": "প্রাইমারি কি-তে একই মান দুবার থাকতে পারে না।",
+   "difficulty": "easy",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "ICT",
+   "collection": "মানবিক — তথ্য ও যোগাযোগ প্রযুক্তি",
+   "chapter": "তথ্য ও যোগাযোগ প্রযুক্তি",
+   "topic": "ডেটাবেজ",
+   "question": "SQL-এ টেবিল থেকে তথ্য খুঁজে আনতে কোন কমান্ড ব্যবহৃত হয়?",
+   "options": [
+    "UPDATE",
+    "DELETE",
+    "SELECT",
+    "INSERT"
+   ],
+   "correctAnswer": 2,
+   "explanation": "যেমন: SELECT name FROM student;",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  }
+ ]
+}

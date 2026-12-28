@@ -8,7 +8,7 @@ Save **UTF-8 JSON**, using either a top-level array of questions or an object wi
 
 | Field | Type and rules | Required/default |
 | --- | --- | --- |
-| `subject` | One of the eight subject names below | Required |
+| `subject` | One of the subject names below | Required |
 | `question` | Nonblank string, at most 3000 characters | Required |
 | `options` | Exactly four nonblank strings, each at most 1000 characters; distinct after Unicode/case/whitespace normalization | Required |
 | `correctAnswer` | JSON integer `0`, `1`, `2`, or `3` | Required |
@@ -45,7 +45,7 @@ Subjects (use these names consistently):
 
 ## Complete five-question example
 
-These are **original format/testing exercises**, not authentic previous-year questions. University/unit/year are deliberately empty or null. Their source labels describe their actual origin, not an official examination. Copy the JSON contents into a `.json` file to import them. The downloadable `data/sample-questions.json` includes these five plus eleven other clearly labeled testing examples.
+These are **original format/testing exercises**, not authentic previous-year questions. University/unit/year are deliberately empty or null. Their source labels describe their actual origin, not an official examination. Copy the JSON contents into a `.json` file to import them. `data/sample-questions.json` is a one-question format example.
 
 ```json
 {
@@ -166,14 +166,6 @@ These are **original format/testing exercises**, not authentic previous-year que
 2. Copy an example object. Set the subject, chapter and topic using consistent spellings. Enter exactly four different options.
 3. Check the answer against a reliable source. Set the numeric correctAnswer using the mapping below, and write an explanation of **why** it is correct. Explain common traps or the rejected alternatives when useful. Do not merely repeat the answer.
 4. Record the actual source: document/book title, edition, page/question number, or an official paper URL plus page/question number. A URL is saved as reference text; HTTP(S) references are clickable, and are fetched only if you deliberately open them. Keep a local copy of any material needed while offline. Leave unknown sources empty; the app displays “Source: not recorded”. Validation checks structure, not factual accuracy or source authenticity.
-
-## Published subject collections and large exports
-
-See [SUBJECT_COVERAGE.md](SUBJECT_COVERAGE.md) for the active question collections, exact counts and limitations. They follow the existing schema and add `সমাজবিজ্ঞান` as an allowed subject. No IDs, original student questions or attempts are migrated or deleted. Each question can be reused across NU/GST Humanities through preparation links.
-
-BLUCK is an explicitly labelled **source-key-only** exception to the recommended detailed-rationale authoring standard: original MCQ stems/options/keys are retained, but feedback honestly states that no detailed rationale or original-paper/year link was supplied. It does not invent a rationale to satisfy the text field. Other packs retain original supporting paragraphs/worked answers or label mechanically selected section context. Keys and context are not independently expert-verified. These records must not be relabelled as authenticated NU/GST past papers.
-
-Question-bank exports larger than 20 MiB or 10,000 questions produce several **Download part N / M** buttons. Each compact JSON part has `questions` plus applicable `notices`, and is within the existing importer limits. Download/import **all** parts; no progress is included. Full backup remains the way to preserve attempts/bookmarks/exams/settings. Old single-array files and old full backups remain supported.
 5. Set difficulty as your own editorial estimate, then review it after your brother practices. Mark original exercises `isSample: true` so they cannot be confused with verified past papers. Do not invent institutions, units, years, citations or provenance.
 6. Save and open **Practice → Question bank → Validate & import**. Wait until “Saved on this device”. Validation reports one-based row numbers. Any invalid row rejects the entire file before writing; fix all reported errors and retry. Download the full report if there are many errors.
 7. Check bank previews and filters. Open **Practice** or **Examinations** immediately; no reload or restart is necessary. Under “Chapter, topic, university and other filters”, choose the desired subset. An empty combination disables starting; change a filter to widen the selection. Options come from the selected subject, and filters combine with AND.
@@ -206,13 +198,8 @@ Each import accepts **1–10,000 questions and up to 20 MiB (20 × 1024 × 1024 
 
 A whole-bank export contains every question, including source/language fields. If it exceeds an import limit, split its array into valid chunks before reimporting. A full backup has its separate 50 MiB restore limit. If storage fills, keep existing data, download a full backup, and free unrelated device storage before retrying. Do not clear browser/site data.
 
-## Licensed supplementary reading collection
+## Exports
 
-Question bank includes the **Bangla reading comprehension** collection (2,875 questions). These are original-source Bangla reading exercises adapted from an archived CC BY 4.0 release, not questions authenticated as NU/GST past papers. Every question includes the passage, source row/link, license/creator attribution and a source-key-plus-passage verification label. Explanations quote matching passage evidence and disclose the limited check. Passages may contain dated or inaccurate world facts: answer according to the supplied passage, and do not use them as current-affairs facts.
+Exports larger than 20 MiB or 10,000 questions produce several **Download part N / M** buttons. Import every part. Exports of older licensed collections carry a `notices` object; keep it with any copies.
 
-The same 2,875 records carry Humanities preparation links to both NU and GST and are stored once per device. Use the **Question collection** filter under the additional filters to select them in Bank, Practice or Examinations. Source questions with their same identity are not duplicated on a second import. See QUESTION_SOURCES.md for license, full row audit, exclusions and scope limits.
-## Bundled Bangla ICT and general knowledge
-
-Load **এইচএসসি আইসিটি · বাংলা অনুশীলন** (108 questions) or **সাধারণ জ্ঞান · বাংলাদেশ** (78 questions) under **Question bank → Question collections**. The new records use the same JSON schema above, with `language: "bn"`, `previousYears: []` and `examYear: null`. Both collections have Humanities preparation links for NU and GST, a Bangla explanation and a source URL on each question. Use the chapter, topic or collection filters in Practice and Examinations. [Collection coverage](SUBJECT_COVERAGE.md)
-
-Exports that include licensed material carry a `notices` object alongside `questions`. Keep those notices with any copies. Full backups include the applicable notices and preserve existing data.
+The bundled collections are listed in [SUBJECT_COVERAGE.md](SUBJECT_COVERAGE.md).

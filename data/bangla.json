@@ -1,0 +1,4100 @@
+{
+ "questions": [
+  {
+   "subject": "বাংলা",
+   "collection": "বাংলা — ভাষা ও সাহিত্য",
+   "chapter": "সাহিত্যপাঠ: গদ্য",
+   "topic": "অপরিচিতা",
+   "question": "‘অপরিচিতা’ গল্পের কথক কে?",
+   "options": [
+    "অনুপম",
+    "শম্ভুনাথ সেন",
+    "বিনুদাদা",
+    "হরিশ"
+   ],
+   "correctAnswer": 0,
+   "explanation": "গল্পটি অনুপমের জবানিতে উত্তম পুরুষে লেখা। হরিশ তার বন্ধু, বিনুদাদা পিসতুতো ভাই আর শম্ভুনাথ সেন কল্যাণীর বাবা।",
+   "difficulty": "easy",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "বাংলা",
+   "collection": "বাংলা — ভাষা ও সাহিত্য",
+   "chapter": "সাহিত্যপাঠ: গদ্য",
+   "topic": "অপরিচিতা",
+   "question": "‘অপরিচিতা’ গল্পে কল্যাণীর বাবা শম্ভুনাথ সেনের পেশা কী ছিল?",
+   "options": [
+    "উকিল",
+    "চিকিৎসক",
+    "শিক্ষক",
+    "জমিদার"
+   ],
+   "correctAnswer": 1,
+   "explanation": "শম্ভুনাথ সেন কানপুরে চিকিৎসা করতেন।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "বাংলা",
+   "collection": "বাংলা — ভাষা ও সাহিত্য",
+   "chapter": "সাহিত্যপাঠ: গদ্য",
+   "topic": "অপরিচিতা",
+   "question": "‘অপরিচিতা’ গল্পটি প্রথম কোন পত্রিকায় প্রকাশিত হয়?",
+   "options": [
+    "ভারতী",
+    "কল্লোল",
+    "বঙ্গদর্শন",
+    "সবুজপত্র"
+   ],
+   "correctAnswer": 3,
+   "explanation": "গল্পটি ১৯১৪ সালে প্রমথ চৌধুরী সম্পাদিত ‘সবুজপত্র’-এ প্রথম ছাপা হয়।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "বাংলা",
+   "collection": "বাংলা — ভাষা ও সাহিত্য",
+   "chapter": "সাহিত্যপাঠ: গদ্য",
+   "topic": "অপরিচিতা",
+   "question": "‘অপরিচিতা’ গল্পে বিয়ে ভেঙে যাওয়ার প্রত্যক্ষ কারণ কী?",
+   "options": [
+    "কনের অসুস্থতা",
+    "বরের অনুপস্থিতি",
+    "বরপক্ষের কনের গহনা যাচাই করা",
+    "কনের বয়স গোপন করা"
+   ],
+   "correctAnswer": 2,
+   "explanation": "বরের মামা সেকরা এনে বিয়ের আগেই গহনা যাচাই করান। এই অপমানের জবাবে শম্ভুনাথ সেন কন্যা সম্প্রদানে অস্বীকৃতি জানান।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "বাংলা",
+   "collection": "বাংলা — ভাষা ও সাহিত্য",
+   "chapter": "সাহিত্যপাঠ: গদ্য",
+   "topic": "অপরিচিতা",
+   "question": "‘অপরিচিতা’ গল্পে ‘গজাননের ছোটো ভাই’ বলতে কাকে বোঝানো হয়েছে?",
+   "options": [
+    "কার্তিক",
+    "ইন্দ্র",
+    "শিব",
+    "গণেশ"
+   ],
+   "correctAnswer": 0,
+   "explanation": "গজানন হলেন গণেশ; তাঁর ছোটো ভাই দেবসেনাপতি কার্তিক। অনুপম মায়ের কোলে কোলে বড় হওয়ায় নিজেকে নিয়ে এই ব্যঙ্গ করেছে।",
+   "difficulty": "hard",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "বাংলা",
+   "collection": "বাংলা — ভাষা ও সাহিত্য",
+   "chapter": "সাহিত্যপাঠ: গদ্য",
+   "topic": "বিলাসী",
+   "question": "‘বিলাসী’ গল্পের বর্ণনাকারী চরিত্রের নাম কী?",
+   "options": [
+    "ভূদেব",
+    "খুড়া",
+    "মৃত্যুঞ্জয়",
+    "ন্যাড়া"
+   ],
+   "correctAnswer": 3,
+   "explanation": "শরৎচন্দ্র চট্টোপাধ্যায়ের গল্পটি ন্যাড়া নামের এক যুবকের জবানিতে বলা।",
+   "difficulty": "easy",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "বাংলা",
+   "collection": "বাংলা — ভাষা ও সাহিত্য",
+   "chapter": "সাহিত্যপাঠ: গদ্য",
+   "topic": "বিলাসী",
+   "question": "‘বিলাসী’ গল্পে মৃত্যুঞ্জয়ের মৃত্যু হয় কীভাবে?",
+   "options": [
+    "জ্বরে ভুগে",
+    "সাপের কামড়ে",
+    "নদীতে ডুবে",
+    "আত্মহত্যা করে"
+   ],
+   "correctAnswer": 1,
+   "explanation": "সাপ ধরতে গিয়ে সাপের কামড়ে মৃত্যুঞ্জয় মারা যায়। পরে বিলাসী বিষপানে আত্মহত্যা করে।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "বাংলা",
+   "collection": "বাংলা — ভাষা ও সাহিত্য",
+   "chapter": "সাহিত্যপাঠ: গদ্য",
+   "topic": "বিলাসী",
+   "question": "‘বিলাসী’ গল্পে গ্রামবাসী মৃত্যুঞ্জয়ের কোন কাজকে সবচেয়ে বড় পাপ মনে করেছিল?",
+   "options": [
+    "খুড়ার সঙ্গে বিবাদ",
+    "স্কুল ছেড়ে দেওয়া",
+    "বিলাসীর হাতের ভাত খাওয়া",
+    "সাপ ধরা"
+   ],
+   "correctAnswer": 2,
+   "explanation": "নিচু জাত বলে গণ্য সাপুড়ের মেয়ের হাতে ভাত খাওয়াকে তারা ‘অন্নপাপ’ বলেছে। এর মাধ্যমে লেখক জাতপ্রথার অমানবিকতা দেখিয়েছেন।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "বাংলা",
+   "collection": "বাংলা — ভাষা ও সাহিত্য",
+   "chapter": "সাহিত্যপাঠ: গদ্য",
+   "topic": "আমার পথ",
+   "question": "‘আমার পথ’ প্রবন্ধটি কাজী নজরুল ইসলামের কোন গ্রন্থ থেকে সংকলিত?",
+   "options": [
+    "রাজবন্দীর জবানবন্দী",
+    "যুগবাণী",
+    "রুদ্র-মঙ্গল",
+    "দুর্দিনের যাত্রী"
+   ],
+   "correctAnswer": 2,
+   "explanation": "প্রবন্ধটি ‘রুদ্র-মঙ্গল’ গ্রন্থের অন্তর্ভুক্ত। বাকি তিনটিও নজরুলের গদ্য রচনা।",
+   "difficulty": "easy",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "বাংলা",
+   "collection": "বাংলা — ভাষা ও সাহিত্য",
+   "chapter": "সাহিত্যপাঠ: গদ্য",
+   "topic": "আমার পথ",
+   "question": "‘আমার পথ’ প্রবন্ধে লেখকের পথ দেখাবে কে?",
+   "options": [
+    "গুরু",
+    "নিজের সত্য",
+    "শাস্ত্র",
+    "রাষ্ট্র"
+   ],
+   "correctAnswer": 1,
+   "explanation": "নজরুল বলেছেন, তাঁর কর্ণধার তিনি নিজে এবং পথ দেখাবে তাঁর সত্য।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "বাংলা",
+   "collection": "বাংলা — ভাষা ও সাহিত্য",
+   "chapter": "সাহিত্যপাঠ: গদ্য",
+   "topic": "আমার পথ",
+   "question": "‘আমার পথ’ প্রবন্ধ অনুসারে কোনটি মানুষকে ক্রমেই ছোটো করে ফেলে?",
+   "options": [
+    "ভুল স্বীকার",
+    "স্পষ্টবাদিতা",
+    "আত্মবিশ্বাস",
+    "অতিরিক্ত মিথ্যা বিনয়"
+   ],
+   "correctAnswer": 3,
+   "explanation": "লেখকের মতে খুব বেশি বিনয় দেখাতে গিয়ে নিজের সত্যকে অস্বীকার করলে মানুষ ছোটো হয়ে যায়।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "বাংলা",
+   "collection": "বাংলা — ভাষা ও সাহিত্য",
+   "chapter": "সাহিত্যপাঠ: গদ্য",
+   "topic": "মানব-কল্যাণ",
+   "question": "‘মানব-কল্যাণ’ প্রবন্ধের রচয়িতা কে?",
+   "options": [
+    "আবুল ফজল",
+    "কাজী মোতাহার হোসেন",
+    "আহমদ শরীফ",
+    "মোতাহের হোসেন চৌধুরী"
+   ],
+   "correctAnswer": 0,
+   "explanation": "আবুল ফজলের প্রবন্ধটি তাঁর ‘মানবতন্ত্র’ গ্রন্থ থেকে নেওয়া।",
+   "difficulty": "easy",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "বাংলা",
+   "collection": "বাংলা — ভাষা ও সাহিত্য",
+   "chapter": "সাহিত্যপাঠ: গদ্য",
+   "topic": "মানব-কল্যাণ",
+   "question": "‘মানব-কল্যাণ’ প্রবন্ধে লেখকের মতে প্রকৃত মানব-কল্যাণ কী?",
+   "options": [
+    "নিয়মিত অনুদান বিতরণ",
+    "মানুষের মর্যাদা রক্ষা করে তাকে স্বাবলম্বী করা",
+    "কাঙালিভোজ করানো",
+    "মুষ্টিভিক্ষা দেওয়া"
+   ],
+   "correctAnswer": 1,
+   "explanation": "দান-খয়রাত মানুষের মর্যাদাবোধ নষ্ট করে। লেখক মানুষের আত্মমর্যাদা ও সামর্থ্য বাড়ানোকে প্রকৃত কল্যাণ বলেছেন।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "বাংলা",
+   "collection": "বাংলা — ভাষা ও সাহিত্য",
+   "chapter": "সাহিত্যপাঠ: গদ্য",
+   "topic": "মাসি-পিসি",
+   "question": "‘মাসি-পিসি’ গল্পে আহ্লাদির স্বামীর নাম কী?",
+   "options": [
+    "কৈলাশ",
+    "কানাই",
+    "জগু",
+    "গোকুল"
+   ],
+   "correctAnswer": 2,
+   "explanation": "অত্যাচারী স্বামী জগুর হাত থেকে মাসি-পিসি আহ্লাদিকে রক্ষা করে। গোকুল গাঁয়ের জোতদার, কানাই চৌকিদার।",
+   "difficulty": "easy",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "বাংলা",
+   "collection": "বাংলা — ভাষা ও সাহিত্য",
+   "chapter": "সাহিত্যপাঠ: গদ্য",
+   "topic": "মাসি-পিসি",
+   "question": "‘মাসি-পিসি’ গল্পে মাসি ও পিসি জীবিকার জন্য কী করত?",
+   "options": [
+    "সেলাই করত",
+    "ধান ভানত ধনীর বাড়িতে",
+    "মাছ ধরত",
+    "শহরের বাজারে শাকসবজি বেচত"
+   ],
+   "correctAnswer": 3,
+   "explanation": "দুর্ভিক্ষের পর তারা সালতি বেয়ে গ্রামের শাকসবজি শহরের বাজারে নিয়ে বেচত।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "বাংলা",
+   "collection": "বাংলা — ভাষা ও সাহিত্য",
+   "chapter": "সাহিত্যপাঠ: গদ্য",
+   "topic": "মাসি-পিসি",
+   "question": "‘মাসি-পিসি’ গল্পের লেখক মানিক বন্দ্যোপাধ্যায়ের প্রকৃত নাম কী?",
+   "options": [
+    "প্রবোধকুমার বন্দ্যোপাধ্যায়",
+    "বলাইচাঁদ মুখোপাধ্যায়",
+    "নীহাররঞ্জন গুপ্ত",
+    "সমরেশ বসু"
+   ],
+   "correctAnswer": 0,
+   "explanation": "মানিক তাঁর ডাকনাম। বলাইচাঁদ মুখোপাধ্যায়ের ছদ্মনাম বনফুল।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "বাংলা",
+   "collection": "বাংলা — ভাষা ও সাহিত্য",
+   "chapter": "সাহিত্যপাঠ: গদ্য",
+   "topic": "বায়ান্নর দিনগুলো",
+   "question": "‘বায়ান্নর দিনগুলো’ রচনাটি কোন গ্রন্থ থেকে সংকলিত?",
+   "options": [
+    "অসমাপ্ত আত্মজীবনী",
+    "কারাগারের রোজনামচা",
+    "একাত্তরের দিনগুলি",
+    "আমার দেখা নয়াচীন"
+   ],
+   "correctAnswer": 0,
+   "explanation": "শেখ মুজিবুর রহমানের ‘অসমাপ্ত আত্মজীবনী’ ২০১২ সালে প্রকাশিত হয়। রচনাটি এরই অংশ।",
+   "difficulty": "easy",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "বাংলা",
+   "collection": "বাংলা — ভাষা ও সাহিত্য",
+   "chapter": "সাহিত্যপাঠ: গদ্য",
+   "topic": "বায়ান্নর দিনগুলো",
+   "question": "‘বায়ান্নর দিনগুলো’ রচনায় শেখ মুজিবুর রহমানের সঙ্গে অনশনে কে ছিলেন?",
+   "options": [
+    "আতাউর রহমান খান",
+    "মহিউদ্দিন আহমদ",
+    "শামসুল হক",
+    "মওলানা ভাসানী"
+   ],
+   "correctAnswer": 1,
+   "explanation": "রাজবন্দিদের মুক্তির দাবিতে তাঁরা দুজন ফরিদপুর জেলে অনশন করেন।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "বাংলা",
+   "collection": "বাংলা — ভাষা ও সাহিত্য",
+   "chapter": "সাহিত্যপাঠ: গদ্য",
+   "topic": "বায়ান্নর দিনগুলো",
+   "question": "‘বায়ান্নর দিনগুলো’ রচনায় ১৯৫২ সালের ফেব্রুয়ারিতে শেখ মুজিবকে ঢাকা থেকে কোন জেলে পাঠানো হয়?",
+   "options": [
+    "খুলনা",
+    "বরিশাল",
+    "ফরিদপুর",
+    "রাজশাহী"
+   ],
+   "correctAnswer": 2,
+   "explanation": "অনশনের আগে তাঁকে ঢাকা জেল থেকে নারায়ণগঞ্জ হয়ে ফরিদপুর জেলে নেওয়া হয়।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "বাংলা",
+   "collection": "বাংলা — ভাষা ও সাহিত্য",
+   "chapter": "সাহিত্যপাঠ: গদ্য",
+   "topic": "রেইনকোট",
+   "question": "‘রেইনকোট’ গল্পের প্রধান চরিত্র নুরুল হুদা কোন বিষয়ের শিক্ষক?",
+   "options": [
+    "বাংলা",
+    "পদার্থবিজ্ঞান",
+    "ইতিহাস",
+    "রসায়ন"
+   ],
+   "correctAnswer": 3,
+   "explanation": "তিনি ঢাকা কলেজের রসায়নের প্রভাষক।",
+   "difficulty": "easy",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "বাংলা",
+   "collection": "বাংলা — ভাষা ও সাহিত্য",
+   "chapter": "সাহিত্যপাঠ: গদ্য",
+   "topic": "রেইনকোট",
+   "question": "‘রেইনকোট’ গল্পে রেইনকোটটি কার ছিল?",
+   "options": [
+    "ইসহাকের",
+    "মিন্টুর",
+    "প্রিনসিপ্যালের",
+    "আসগরের"
+   ],
+   "correctAnswer": 1,
+   "explanation": "রেইনকোটটি নুরুল হুদার মুক্তিযোদ্ধা শ্যালক মিন্টুর। সেটি পরে ভীরু নুরুল হুদার মধ্যে সাহস ও দেশপ্রেম সঞ্চারিত হয়।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "বাংলা",
+   "collection": "বাংলা — ভাষা ও সাহিত্য",
+   "chapter": "সাহিত্যপাঠ: গদ্য",
+   "topic": "রেইনকোট",
+   "question": "‘রেইনকোট’ গল্পটি আখতারুজ্জামান ইলিয়াসের কোন গল্পগ্রন্থের অন্তর্ভুক্ত?",
+   "options": [
+    "জাল স্বপ্ন, স্বপ্নের জাল",
+    "খোঁয়ারি",
+    "দুধভাতে উৎপাত",
+    "দোজখের ওম"
+   ],
+   "correctAnswer": 0,
+   "explanation": "চারটিই ইলিয়াসের গল্পগ্রন্থ; ‘রেইনকোট’ আছে ‘জাল স্বপ্ন, স্বপ্নের জাল’-এ।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "বাংলা",
+   "collection": "বাংলা — ভাষা ও সাহিত্য",
+   "chapter": "সাহিত্যপাঠ: কবিতা",
+   "topic": "সোনার তরী",
+   "question": "‘সোনার তরী’ কবিতাটি কোন ছন্দে রচিত?",
+   "options": [
+    "গদ্যছন্দ",
+    "অক্ষরবৃত্ত",
+    "মাত্রাবৃত্ত",
+    "স্বরবৃত্ত"
+   ],
+   "correctAnswer": 2,
+   "explanation": "কবিতাটি ৮+৫ মাত্রার পূর্ণ পর্বে মাত্রাবৃত্ত ছন্দে লেখা।",
+   "difficulty": "easy",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "বাংলা",
+   "collection": "বাংলা — ভাষা ও সাহিত্য",
+   "chapter": "সাহিত্যপাঠ: কবিতা",
+   "topic": "সোনার তরী",
+   "question": "‘সোনার তরী’ কবিতায় ‘সোনার ধান’ কীসের প্রতীক?",
+   "options": [
+    "যৌবন",
+    "প্রকৃতি",
+    "ধনসম্পদ",
+    "মানুষের সৃষ্টিকর্ম"
+   ],
+   "correctAnswer": 3,
+   "explanation": "মহাকাল মানুষের সৃষ্টিকে গ্রহণ করে, ব্যক্তিমানুষকে করে না। ধান তাই কর্মফল বা সৃষ্টির প্রতীক।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "বাংলা",
+   "collection": "বাংলা — ভাষা ও সাহিত্য",
+   "chapter": "সাহিত্যপাঠ: কবিতা",
+   "topic": "সোনার তরী",
+   "question": "‘সোনার তরী’ কবিতায় কোন ঋতুর চিত্র আছে?",
+   "options": [
+    "শরৎ",
+    "হেমন্ত",
+    "বসন্ত",
+    "বর্ষা"
+   ],
+   "correctAnswer": 3,
+   "explanation": "‘গগনে গরজে মেঘ, ঘন বরষা’ দিয়ে কবিতার শুরু।",
+   "difficulty": "easy",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "বাংলা",
+   "collection": "বাংলা — ভাষা ও সাহিত্য",
+   "chapter": "সাহিত্যপাঠ: কবিতা",
+   "topic": "বিদ্রোহী",
+   "question": "‘বিদ্রোহী’ কবিতাটি কোন কাব্যগ্রন্থের অন্তর্ভুক্ত?",
+   "options": [
+    "বিষের বাঁশী",
+    "ভাঙার গান",
+    "অগ্নিবীণা",
+    "সাম্যবাদী"
+   ],
+   "correctAnswer": 2,
+   "explanation": "১৯২২ সালে প্রকাশিত নজরুলের প্রথম কাব্যগ্রন্থ ‘অগ্নিবীণা’-র দ্বিতীয় কবিতা এটি।",
+   "difficulty": "easy",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "বাংলা",
+   "collection": "বাংলা — ভাষা ও সাহিত্য",
+   "chapter": "সাহিত্যপাঠ: কবিতা",
+   "topic": "বিদ্রোহী",
+   "question": "‘মম এক হাতে বাঁকা বাঁশের বাঁশরী, আর হাতে ____’। ‘বিদ্রোহী’ কবিতা অনুসারে শূন্যস্থানে কী হবে?",
+   "options": [
+    "তলোয়ার",
+    "রণ-তূর্য",
+    "বিষাণ",
+    "ত্রিশূল"
+   ],
+   "correctAnswer": 1,
+   "explanation": "চরণটিতে কবির প্রেমিক ও বিদ্রোহী সত্তা একসঙ্গে প্রকাশ পেয়েছে।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "বাংলা",
+   "collection": "বাংলা — ভাষা ও সাহিত্য",
+   "chapter": "সাহিত্যপাঠ: কবিতা",
+   "topic": "বিদ্রোহী",
+   "question": "‘বিদ্রোহী’ কবিতায় ‘নিঃক্ষত্রিয় করিব বিশ্ব’ প্রসঙ্গে কোন পৌরাণিক চরিত্রের কুঠারের কথা আছে?",
+   "options": [
+    "পরশুরাম",
+    "বলরাম",
+    "বিশ্বামিত্র",
+    "ভীম"
+   ],
+   "correctAnswer": 0,
+   "explanation": "পুরাণে পরশুরাম একুশবার পৃথিবী নিঃক্ষত্রিয় করেছিলেন। বলরামের অস্ত্র হল বা লাঙল।",
+   "difficulty": "hard",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "বাংলা",
+   "collection": "বাংলা — ভাষা ও সাহিত্য",
+   "chapter": "সাহিত্যপাঠ: কবিতা",
+   "topic": "প্রতিদান",
+   "question": "‘প্রতিদান’ কবিতাটি জসীমউদ্‌দীনের কোন কাব্যগ্রন্থ থেকে সংকলিত?",
+   "options": [
+    "ধানখেত",
+    "বালুচর",
+    "মাটির কান্না",
+    "রাখালী"
+   ],
+   "correctAnswer": 1,
+   "explanation": "কবিতাটি ‘বালুচর’ কাব্যের। চারটিই জসীমউদ্‌দীনের কাব্যগ্রন্থ।",
+   "difficulty": "easy",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "বাংলা",
+   "collection": "বাংলা — ভাষা ও সাহিত্য",
+   "chapter": "সাহিত্যপাঠ: কবিতা",
+   "topic": "প্রতিদান",
+   "question": "‘প্রতিদান’ কবিতার মূল সুর কোনটি?",
+   "options": [
+    "হারানো শৈশবের বেদনা",
+    "প্রকৃতির রূপমুগ্ধতা",
+    "প্রতিশোধের আকাঙ্ক্ষা",
+    "অনিষ্টকারীর প্রতিও ক্ষমা ও ভালোবাসা"
+   ],
+   "correctAnswer": 3,
+   "explanation": "যে ঘর ভেঙেছে কবি তার ঘর বাঁধেন। প্রতিহিংসার বদলে উপকারই কবিতার আদর্শ।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "বাংলা",
+   "collection": "বাংলা — ভাষা ও সাহিত্য",
+   "chapter": "সাহিত্যপাঠ: কবিতা",
+   "topic": "তাহারেই পড়ে মনে",
+   "question": "‘তাহারেই পড়ে মনে’ কবিতাটির রচয়িতা কে?",
+   "options": [
+    "বেগম রোকেয়া",
+    "সেলিনা হোসেন",
+    "সুফিয়া কামাল",
+    "কামিনী রায়"
+   ],
+   "correctAnswer": 2,
+   "explanation": "প্রিয়জন হারানোর শোকে বসন্তের আগমনেও কবির নীরবতা এই কবিতার বিষয়।",
+   "difficulty": "easy",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "বাংলা",
+   "collection": "বাংলা — ভাষা ও সাহিত্য",
+   "chapter": "সাহিত্যপাঠ: কবিতা",
+   "topic": "তাহারেই পড়ে মনে",
+   "question": "‘তাহারেই পড়ে মনে’ কবিতায় ‘মাঘের সন্ন্যাসী’ কীসের প্রতীক?",
+   "options": [
+    "শীত",
+    "ফাল্গুন",
+    "বসন্ত",
+    "কবিভক্ত"
+   ],
+   "correctAnswer": 0,
+   "explanation": "কুয়াশার চাদর গায়ে রিক্ত শীত বিদায় নিয়েছে; কবি তাকে সন্ন্যাসীরূপে কল্পনা করেছেন।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "বাংলা",
+   "collection": "বাংলা — ভাষা ও সাহিত্য",
+   "chapter": "সাহিত্যপাঠ: কবিতা",
+   "topic": "তাহারেই পড়ে মনে",
+   "question": "‘তাহারেই পড়ে মনে’ কবিতার গঠনগত বৈশিষ্ট্য কোনটি?",
+   "options": [
+    "চতুর্দশপদী বিন্যাস",
+    "পুথির ঢং",
+    "সংলাপনির্ভরতা",
+    "গদ্যছন্দ"
+   ],
+   "correctAnswer": 2,
+   "explanation": "কবি ও কবিভক্তের কথোপকথনের মধ্য দিয়ে কবিতাটি এগিয়েছে।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "বাংলা",
+   "collection": "বাংলা — ভাষা ও সাহিত্য",
+   "chapter": "সাহিত্যপাঠ: কবিতা",
+   "topic": "আঠারো বছর বয়স",
+   "question": "‘আঠারো বছর বয়স’ কবিতাটি কোন কাব্যগ্রন্থের অন্তর্ভুক্ত?",
+   "options": [
+    "মিঠেকড়া",
+    "ঘুম নেই",
+    "পূর্বাভাস",
+    "ছাড়পত্র"
+   ],
+   "correctAnswer": 3,
+   "explanation": "সুকান্ত ভট্টাচার্যের ‘ছাড়পত্র’ ১৯৪৮ সালে প্রকাশিত হয়।",
+   "difficulty": "easy",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "বাংলা",
+   "collection": "বাংলা — ভাষা ও সাহিত্য",
+   "chapter": "সাহিত্যপাঠ: কবিতা",
+   "topic": "আঠারো বছর বয়স",
+   "question": "‘এ দেশের বুকে ____ আসুক নেমে।’ সুকান্ত ভট্টাচার্যের কবিতা অনুসারে শূন্যস্থানে কী বসবে?",
+   "options": [
+    "স্বাধীনতা",
+    "আঠারো",
+    "ফাল্গুন",
+    "বিদ্রোহ"
+   ],
+   "correctAnswer": 1,
+   "explanation": "কবি তারুণ্যের সাহস ও প্রাণশক্তিকে জাতীয় জীবনের চালিকাশক্তি হিসেবে চেয়েছেন।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "বাংলা",
+   "collection": "বাংলা — ভাষা ও সাহিত্য",
+   "chapter": "সাহিত্যপাঠ: কবিতা",
+   "topic": "ফেব্রুয়ারি ১৯৬৯",
+   "question": "‘ফেব্রুয়ারি ১৯৬৯’ কবিতার পটভূমি কোনটি?",
+   "options": [
+    "উনসত্তরের গণ-অভ্যুত্থান",
+    "একাত্তরের মুক্তিযুদ্ধ",
+    "বায়ান্নর ভাষা আন্দোলন",
+    "ছয় দফা আন্দোলন"
+   ],
+   "correctAnswer": 0,
+   "explanation": "আইয়ুববিরোধী গণ-অভ্যুত্থানের সময় ভাষা আন্দোলনের চেতনা কীভাবে ফিরে আসে, কবিতাটি তা দেখায়।",
+   "difficulty": "easy",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "বাংলা",
+   "collection": "বাংলা — ভাষা ও সাহিত্য",
+   "chapter": "সাহিত্যপাঠ: কবিতা",
+   "topic": "ফেব্রুয়ারি ১৯৬৯",
+   "question": "‘ফেব্রুয়ারি ১৯৬৯’ কবিতায় কোন ফুলকে শহিদের রক্তের বুদ্‌বুদ বলে কল্পনা করা হয়েছে?",
+   "options": [
+    "রক্তজবা",
+    "পলাশ",
+    "শিমুল",
+    "কৃষ্ণচূড়া"
+   ],
+   "correctAnswer": 3,
+   "explanation": "থরে থরে ফোটা কৃষ্ণচূড়া কবির চোখে শহিদের ঝলকিত রক্তের বুদ্‌বুদ।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "বাংলা",
+   "collection": "বাংলা — ভাষা ও সাহিত্য",
+   "chapter": "সাহিত্যপাঠ: কবিতা",
+   "topic": "ফেব্রুয়ারি ১৯৬৯",
+   "question": "‘ফেব্রুয়ারি ১৯৬৯’ কবিতাটি শামসুর রাহমানের কোন কাব্যগ্রন্থের?",
+   "options": [
+    "বন্দী শিবির থেকে",
+    "বিধ্বস্ত নীলিমা",
+    "নিজ বাসভূমে",
+    "রৌদ্র করোটিতে"
+   ],
+   "correctAnswer": 2,
+   "explanation": "‘নিজ বাসভূমে’ ১৯৭০ সালে প্রকাশিত। ‘বন্দী শিবির থেকে’ মুক্তিযুদ্ধকালের কবিতার বই।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "বাংলা",
+   "collection": "বাংলা — ভাষা ও সাহিত্য",
+   "chapter": "সাহিত্যপাঠ: কবিতা",
+   "topic": "আমি কিংবদন্তির কথা বলছি",
+   "question": "‘আমি কিংবদন্তির কথা বলছি’ কবিতাটি কার লেখা?",
+   "options": [
+    "আহসান হাবীব",
+    "আবু জাফর ওবায়দুল্লাহ",
+    "সৈয়দ শামসুল হক",
+    "আল মাহমুদ"
+   ],
+   "correctAnswer": 1,
+   "explanation": "কবিতাটি একই নামের কাব্যগ্রন্থের নামকবিতা।",
+   "difficulty": "easy",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "বাংলা",
+   "collection": "বাংলা — ভাষা ও সাহিত্য",
+   "chapter": "সাহিত্যপাঠ: কবিতা",
+   "topic": "আমি কিংবদন্তির কথা বলছি",
+   "question": "‘আমি কিংবদন্তির কথা বলছি’ কবিতায় পূর্বপুরুষের পিঠের ক্ষতকে কীসের সঙ্গে তুলনা করা হয়েছে?",
+   "options": [
+    "রক্তজবা",
+    "কৃষ্ণচূড়া",
+    "পলাশ",
+    "গোলাপ"
+   ],
+   "correctAnswer": 0,
+   "explanation": "‘তাঁর পিঠে রক্তজবার মতো ক্ষত ছিল’; এতে ক্রীতদাস পূর্বপুরুষের ওপর নির্যাতনের ইতিহাস ধরা আছে।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "বাংলা",
+   "collection": "বাংলা — ভাষা ও সাহিত্য",
+   "chapter": "সহপাঠ: উপন্যাস ও নাটক",
+   "topic": "লালসালু",
+   "question": "‘লালসালু’ উপন্যাসে মজিদ কোন গ্রামে এসে মাজার প্রতিষ্ঠা করে?",
+   "options": [
+    "মহব্বতনগর",
+    "করিমগঞ্জ",
+    "মতিগঞ্জ",
+    "আওয়ালপুর"
+   ],
+   "correctAnswer": 0,
+   "explanation": "মতিগঞ্জের সড়ক হয়ে মজিদ মহব্বতনগরে ঢোকে। আওয়ালপুরে আরেক পীরের আগমন ঘটে।",
+   "difficulty": "easy",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "বাংলা",
+   "collection": "বাংলা — ভাষা ও সাহিত্য",
+   "chapter": "সহপাঠ: উপন্যাস ও নাটক",
+   "topic": "লালসালু",
+   "question": "‘লালসালু’ উপন্যাসে মজিদ কবরটিকে কার মাজার বলে প্রচার করে?",
+   "options": [
+    "খালেক ব্যাপারীর",
+    "শাহ জালালের",
+    "সোলেমন পীরের",
+    "মোদাচ্ছের পীরের"
+   ],
+   "correctAnswer": 3,
+   "explanation": "‘মোদাচ্ছের’ শব্দের অর্থ নাম-না-জানা। অজ্ঞাত এক কবর ঘিরেই মজিদের ব্যবসা।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "বাংলা",
+   "collection": "বাংলা — ভাষা ও সাহিত্য",
+   "chapter": "সহপাঠ: উপন্যাস ও নাটক",
+   "topic": "লালসালু",
+   "question": "‘লালসালু’ উপন্যাসে মজিদের দ্বিতীয় স্ত্রীর নাম কী?",
+   "options": [
+    "হাসুনির মা",
+    "জমিলা",
+    "আমেনা",
+    "রহিমা"
+   ],
+   "correctAnswer": 1,
+   "explanation": "কিশোরী জমিলা মজিদের কর্তৃত্ব মানতে চায় না। প্রথম স্ত্রী রহিমা; আমেনা খালেক ব্যাপারীর স্ত্রী।",
+   "difficulty": "easy",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "বাংলা",
+   "collection": "বাংলা — ভাষা ও সাহিত্য",
+   "chapter": "সহপাঠ: উপন্যাস ও নাটক",
+   "topic": "লালসালু",
+   "question": "‘লালসালু’ উপন্যাসে গ্রামে স্কুল প্রতিষ্ঠা করতে চেয়েছিল কে?",
+   "options": [
+    "কাদের",
+    "তাহের",
+    "আক্কাস",
+    "ধলা মিয়া"
+   ],
+   "correctAnswer": 2,
+   "explanation": "শিক্ষিত যুবক আক্কাসের উদ্যোগ মজিদ কৌশলে ভেস্তে দেয়, কারণ শিক্ষা তার প্রভাবের জন্য হুমকি।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "বাংলা",
+   "collection": "বাংলা — ভাষা ও সাহিত্য",
+   "chapter": "সহপাঠ: উপন্যাস ও নাটক",
+   "topic": "লালসালু",
+   "question": "‘লালসালু’ উপন্যাসের ইংরেজি অনুবাদের নাম কী?",
+   "options": [
+    "Cry, River, Cry",
+    "Tree Without Roots",
+    "The Red Shroud",
+    "The Ugly Asian"
+   ],
+   "correctAnswer": 1,
+   "explanation": "১৯৬৭ সালে ‘Tree Without Roots’ নামে ইংরেজি সংস্করণ বের হয়।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "বাংলা",
+   "collection": "বাংলা — ভাষা ও সাহিত্য",
+   "chapter": "সহপাঠ: উপন্যাস ও নাটক",
+   "topic": "সিরাজউদ্দৌলা",
+   "question": "পাঠ্য ‘সিরাজউদ্দৌলা’ নাটকের রচয়িতা কে?",
+   "options": [
+    "সিকান্দার আবু জাফর",
+    "মুনীর চৌধুরী",
+    "শচীন্দ্রনাথ সেনগুপ্ত",
+    "নুরুল মোমেন"
+   ],
+   "correctAnswer": 0,
+   "explanation": "শচীন্দ্রনাথ সেনগুপ্ত ও গিরিশচন্দ্র ঘোষও একই নামে নাটক লিখেছেন, তবে পাঠ্য নাটকটি সিকান্দার আবু জাফরের।",
+   "difficulty": "easy",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "বাংলা",
+   "collection": "বাংলা — ভাষা ও সাহিত্য",
+   "chapter": "সহপাঠ: উপন্যাস ও নাটক",
+   "topic": "সিরাজউদ্দৌলা",
+   "question": "সিকান্দার আবু জাফরের ‘সিরাজউদ্দৌলা’ নাটকে অঙ্ক কয়টি?",
+   "options": [
+    "তিনটি",
+    "পাঁচটি",
+    "চারটি",
+    "দুইটি"
+   ],
+   "correctAnswer": 2,
+   "explanation": "নাটকটি চার অঙ্ক ও বারো দৃশ্যে বিভক্ত।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "বাংলা",
+   "collection": "বাংলা — ভাষা ও সাহিত্য",
+   "chapter": "সহপাঠ: উপন্যাস ও নাটক",
+   "topic": "সিরাজউদ্দৌলা",
+   "question": "‘সিরাজউদ্দৌলা’ নাটকে নবাবকে হত্যা করে কে?",
+   "options": [
+    "মিরমর্দান",
+    "মোহনলাল",
+    "মিরন",
+    "মোহাম্মদি বেগ"
+   ],
+   "correctAnswer": 3,
+   "explanation": "মিরনের নির্দেশে মোহাম্মদি বেগ সিরাজকে হত্যা করে। মিরমর্দান ও মোহনলাল নবাবের বিশ্বস্ত সেনাপতি।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "বাংলা",
+   "collection": "বাংলা — ভাষা ও সাহিত্য",
+   "chapter": "সহপাঠ: উপন্যাস ও নাটক",
+   "topic": "সিরাজউদ্দৌলা",
+   "question": "‘সিরাজউদ্দৌলা’ নাটকে নবাবের খালা, যিনি তাঁর বিরুদ্ধে ষড়যন্ত্রে যুক্ত, তিনি কে?",
+   "options": [
+    "লুৎফুন্নেসা",
+    "আমিনা বেগম",
+    "ঘসেটি বেগম",
+    "রাইসুল জুহালা"
+   ],
+   "correctAnswer": 2,
+   "explanation": "আমিনা বেগম সিরাজের মা, লুৎফুন্নেসা স্ত্রী। রাইসুল জুহালা গুপ্তচর নারান সিংহের ছদ্মনাম।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "বাংলা",
+   "collection": "বাংলা — ভাষা ও সাহিত্য",
+   "chapter": "বাংলা সাহিত্যের ইতিহাস",
+   "topic": "প্রাচীন যুগ",
+   "question": "চর্যাপদ কে আবিষ্কার করেন?",
+   "options": [
+    "বসন্তরঞ্জন রায়",
+    "দীনেশচন্দ্র সেন",
+    "মুহম্মদ শহীদুল্লাহ",
+    "হরপ্রসাদ শাস্ত্রী"
+   ],
+   "correctAnswer": 3,
+   "explanation": "১৯০৭ সালে নেপালের রাজদরবারের গ্রন্থাগার থেকে তিনি পুথিটি আবিষ্কার করেন।",
+   "difficulty": "easy",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "বাংলা",
+   "collection": "বাংলা — ভাষা ও সাহিত্য",
+   "chapter": "বাংলা সাহিত্যের ইতিহাস",
+   "topic": "প্রাচীন যুগ",
+   "question": "চর্যাপদে সবচেয়ে বেশি পদ রচনা করেছেন কে?",
+   "options": [
+    "শবরপা",
+    "কাহ্নপা",
+    "লুইপা",
+    "ভুসুকুপা"
+   ],
+   "correctAnswer": 1,
+   "explanation": "কাহ্নপার পদ ১৩টি। দ্বিতীয় স্থানে ভুসুকুপা, তাঁর পদ ৮টি।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "বাংলা",
+   "collection": "বাংলা — ভাষা ও সাহিত্য",
+   "chapter": "বাংলা সাহিত্যের ইতিহাস",
+   "topic": "মধ্যযুগ",
+   "question": "‘শ্রীকৃষ্ণকীর্তন’ কাব্যের রচয়িতা কে?",
+   "options": [
+    "বড়ু চণ্ডীদাস",
+    "বিদ্যাপতি",
+    "জ্ঞানদাস",
+    "মালাধর বসু"
+   ],
+   "correctAnswer": 0,
+   "explanation": "বসন্তরঞ্জন রায় বিদ্বদ্বল্লভ ১৯০৯ সালে পুথিটি আবিষ্কার করেন।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "বাংলা",
+   "collection": "বাংলা — ভাষা ও সাহিত্য",
+   "chapter": "বাংলা সাহিত্যের ইতিহাস",
+   "topic": "মধ্যযুগ",
+   "question": "‘পদ্মাবতী’ কাব্যের রচয়িতা কে?",
+   "options": [
+    "আলাওল",
+    "সৈয়দ সুলতান",
+    "শাহ মুহম্মদ সগীর",
+    "দৌলত কাজী"
+   ],
+   "correctAnswer": 0,
+   "explanation": "মালিক মুহম্মদ জায়সীর হিন্দি ‘পদুমাবৎ’ অবলম্বনে আরাকান রাজসভার কবি আলাওল এটি রচনা করেন।",
+   "difficulty": "easy",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "বাংলা",
+   "collection": "বাংলা — ভাষা ও সাহিত্য",
+   "chapter": "বাংলা সাহিত্যের ইতিহাস",
+   "topic": "মধ্যযুগ",
+   "question": "‘আমার সন্তান যেন থাকে দুধে ভাতে’ প্রার্থনাটি কোন কাব্যের?",
+   "options": [
+    "মনসামঙ্গল",
+    "অন্নদামঙ্গল",
+    "চণ্ডীমঙ্গল",
+    "ধর্মমঙ্গল"
+   ],
+   "correctAnswer": 1,
+   "explanation": "ভারতচন্দ্র রায়গুণাকরের কাব্যে ঈশ্বরী পাটনী দেবীর কাছে এই বর চায়।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "বাংলা",
+   "collection": "বাংলা — ভাষা ও সাহিত্য",
+   "chapter": "বাংলা সাহিত্যের ইতিহাস",
+   "topic": "আধুনিক যুগ",
+   "question": "ফোর্ট উইলিয়াম কলেজে বাংলা বিভাগ চালু হয় কত সালে?",
+   "options": [
+    "১৮১৭",
+    "১৮০০",
+    "১৭৯৩",
+    "১৮০১"
+   ],
+   "correctAnswer": 3,
+   "explanation": "কলেজ প্রতিষ্ঠিত হয় ১৮০০ সালে, বাংলা বিভাগ চালু হয় পরের বছর উইলিয়াম কেরির নেতৃত্বে।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "বাংলা",
+   "collection": "বাংলা — ভাষা ও সাহিত্য",
+   "chapter": "বাংলা সাহিত্যের ইতিহাস",
+   "topic": "আধুনিক যুগ",
+   "question": "বাংলা সাহিত্যের প্রথম সার্থক উপন্যাস কোনটি?",
+   "options": [
+    "কপালকুণ্ডলা",
+    "আলালের ঘরের দুলাল",
+    "দুর্গেশনন্দিনী",
+    "বিষাদ-সিন্ধু"
+   ],
+   "correctAnswer": 2,
+   "explanation": "বঙ্কিমচন্দ্রের ‘দুর্গেশনন্দিনী’ (১৮৬৫) প্রথম সার্থক উপন্যাস। ‘আলালের ঘরের দুলাল’ (১৮৫৮) উপন্যাসের প্রথম প্রয়াস হিসেবে স্বীকৃত।",
+   "difficulty": "easy",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "বাংলা",
+   "collection": "বাংলা — ভাষা ও সাহিত্য",
+   "chapter": "বাংলা সাহিত্যের ইতিহাস",
+   "topic": "আধুনিক যুগ",
+   "question": "বাংলা সাহিত্যে চতুর্দশপদী কবিতার প্রবর্তক কে?",
+   "options": [
+    "বিহারীলাল চক্রবর্তী",
+    "রবীন্দ্রনাথ ঠাকুর",
+    "হেমচন্দ্র বন্দ্যোপাধ্যায়",
+    "মাইকেল মধুসূদন দত্ত"
+   ],
+   "correctAnswer": 3,
+   "explanation": "তিনি অমিত্রাক্ষর ছন্দ ও সনেট, দুটিরই প্রবর্তক।",
+   "difficulty": "easy",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "বাংলা",
+   "collection": "বাংলা — ভাষা ও সাহিত্য",
+   "chapter": "বাংলা সাহিত্যের ইতিহাস",
+   "topic": "আধুনিক যুগ",
+   "question": "‘নীলদর্পণ’ নাটকের রচয়িতা কে?",
+   "options": [
+    "দীনবন্ধু মিত্র",
+    "গিরিশচন্দ্র ঘোষ",
+    "রামনারায়ণ তর্করত্ন",
+    "মাইকেল মধুসূদন দত্ত"
+   ],
+   "correctAnswer": 0,
+   "explanation": "নীলকরদের অত্যাচার নিয়ে লেখা নাটকটি ১৮৬০ সালে ঢাকা থেকে প্রকাশিত হয়।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "বাংলা",
+   "collection": "বাংলা — ভাষা ও সাহিত্য",
+   "chapter": "বাংলা সাহিত্যের ইতিহাস",
+   "topic": "মুক্তিযুদ্ধের সাহিত্য",
+   "question": "মুক্তিযুদ্ধভিত্তিক উপন্যাস ‘রাইফেল রোটি আওরাত’-এর লেখক কে?",
+   "options": [
+    "শওকত ওসমান",
+    "সৈয়দ শামসুল হক",
+    "আনোয়ার পাশা",
+    "শহীদুল্লা কায়সার"
+   ],
+   "correctAnswer": 2,
+   "explanation": "১৯৭১ সালের এপ্রিল থেকে জুনের মধ্যে লেখা। লেখক ১৪ ডিসেম্বর শহিদ হন।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "বাংলা",
+   "collection": "বাংলা — ভাষা ও সাহিত্য",
+   "chapter": "বাংলা সাহিত্যের ইতিহাস",
+   "topic": "মুক্তিযুদ্ধের সাহিত্য",
+   "question": "‘হাঙর নদী গ্রেনেড’ উপন্যাসের লেখক কে?",
+   "options": [
+    "রিজিয়া রহমান",
+    "সেলিনা হোসেন",
+    "জাহানারা ইমাম",
+    "রাবেয়া খাতুন"
+   ],
+   "correctAnswer": 1,
+   "explanation": "মুক্তিযোদ্ধাদের বাঁচাতে এক মায়ের নিজের সন্তান উৎসর্গ করার কাহিনি।",
+   "difficulty": "easy",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "বাংলা",
+   "collection": "বাংলা — ভাষা ও সাহিত্য",
+   "chapter": "বাংলা সাহিত্যের ইতিহাস",
+   "topic": "ভাষা আন্দোলনের সাহিত্য",
+   "question": "ভাষা আন্দোলনভিত্তিক নাটক ‘কবর’ কোথায় বসে লেখা?",
+   "options": [
+    "বিশ্ববিদ্যালয় হলে",
+    "গ্রামের বাড়িতে",
+    "বিদেশে",
+    "কারাগারে"
+   ],
+   "correctAnswer": 3,
+   "explanation": "মুনীর চৌধুরী ১৯৫৩ সালে ঢাকা কেন্দ্রীয় কারাগারে বন্দি অবস্থায় নাটকটি লেখেন।",
+   "difficulty": "easy",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "বাংলা",
+   "collection": "বাংলা — ভাষা ও সাহিত্য",
+   "chapter": "বাংলা সাহিত্যের ইতিহাস",
+   "topic": "ভাষা আন্দোলনের সাহিত্য",
+   "question": "ভাষা আন্দোলনভিত্তিক উপন্যাস ‘আরেক ফাল্গুন’-এর রচয়িতা কে?",
+   "options": [
+    "আবদুল গাফ্‌ফার চৌধুরী",
+    "জহির রায়হান",
+    "হাসান হাফিজুর রহমান",
+    "আলাউদ্দিন আল আজাদ"
+   ],
+   "correctAnswer": 1,
+   "explanation": "হাসান হাফিজুর রহমান একুশের প্রথম সংকলন ‘একুশে ফেব্রুয়ারী’ সম্পাদনা করেন।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "বাংলা",
+   "collection": "বাংলা — ভাষা ও সাহিত্য",
+   "chapter": "বাংলা সাহিত্যের ইতিহাস",
+   "topic": "পত্রিকা ও ছদ্মনাম",
+   "question": "‘বীরবল’ কার ছদ্মনাম?",
+   "options": [
+    "প্যারীচাঁদ মিত্র",
+    "বলাইচাঁদ মুখোপাধ্যায়",
+    "প্রমথ চৌধুরী",
+    "কালীপ্রসন্ন সিংহ"
+   ],
+   "correctAnswer": 2,
+   "explanation": "প্যারীচাঁদের ছদ্মনাম টেকচাঁদ ঠাকুর, কালীপ্রসন্নের হুতোম প্যাঁচা, বলাইচাঁদের বনফুল।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "বাংলা",
+   "collection": "বাংলা — ভাষা ও সাহিত্য",
+   "chapter": "বাংলা সাহিত্যের ইতিহাস",
+   "topic": "পত্রিকা ও ছদ্মনাম",
+   "question": "‘ধূমকেতু’ পত্রিকার সম্পাদক কে ছিলেন?",
+   "options": [
+    "কাজী নজরুল ইসলাম",
+    "প্রমথ চৌধুরী",
+    "সিকান্দার আবু জাফর",
+    "মোহাম্মদ নাসিরউদ্দীন"
+   ],
+   "correctAnswer": 0,
+   "explanation": "১৯২২ সালে পত্রিকাটি বের হয়। নাসিরউদ্দীন ‘সওগাত’ ও সিকান্দার আবু জাফর ‘সমকাল’ সম্পাদনা করতেন।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "বাংলা",
+   "collection": "বাংলা — ভাষা ও সাহিত্য",
+   "chapter": "বাংলা সাহিত্যের ইতিহাস",
+   "topic": "নারী জাগরণ",
+   "question": "বেগম রোকেয়ার লেখা উপন্যাস কোনটি?",
+   "options": [
+    "সাঁঝের মায়া",
+    "মতিচূর",
+    "অবরোধবাসিনী",
+    "পদ্মরাগ"
+   ],
+   "correctAnswer": 3,
+   "explanation": "‘মতিচূর’ প্রবন্ধ সংকলন এবং ‘অবরোধবাসিনী’ কাহিনিমূলক গদ্য। ‘সাঁঝের মায়া’ সুফিয়া কামালের কাব্য।",
+   "difficulty": "easy",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "বাংলা",
+   "collection": "বাংলা — ভাষা ও সাহিত্য",
+   "chapter": "বাংলা সাহিত্যের ইতিহাস",
+   "topic": "উপন্যাস",
+   "question": "‘ক্রীতদাসের হাসি’ উপন্যাসের রচয়িতা কে?",
+   "options": [
+    "আবু ইসহাক",
+    "শওকত আলী",
+    "শওকত ওসমান",
+    "হাসান আজিজুল হক"
+   ],
+   "correctAnswer": 2,
+   "explanation": "রূপকের আড়ালে আইয়ুব খানের স্বৈরশাসনের সমালোচনা করা হয়েছে।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "বাংলা",
+   "collection": "বাংলা — ভাষা ও সাহিত্য",
+   "chapter": "বাংলা সাহিত্যের ইতিহাস",
+   "topic": "উপন্যাস",
+   "question": "‘সূর্য-দীঘল বাড়ী’ উপন্যাসের লেখক কে?",
+   "options": [
+    "শহীদুল্লা কায়সার",
+    "আবু ইসহাক",
+    "অদ্বৈত মল্লবর্মণ",
+    "সৈয়দ ওয়ালীউল্লাহ"
+   ],
+   "correctAnswer": 1,
+   "explanation": "প্রধান চরিত্র জয়গুন। অদ্বৈত মল্লবর্মণ ‘তিতাস একটি নদীর নাম’-এর লেখক।",
+   "difficulty": "easy",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "বাংলা",
+   "collection": "বাংলা — ভাষা ও সাহিত্য",
+   "chapter": "ব্যাকরণ: ধ্বনি, বানান ও সন্ধি",
+   "topic": "ধ্বনি",
+   "question": "বাংলা বর্ণমালায় মোট বর্ণ কয়টি?",
+   "options": [
+    "৫০টি",
+    "৫১টি",
+    "৪৭টি",
+    "৪৯টি"
+   ],
+   "correctAnswer": 0,
+   "explanation": "স্বরবর্ণ ১১টি ও ব্যঞ্জনবর্ণ ৩৯টি।",
+   "difficulty": "easy",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "বাংলা",
+   "collection": "বাংলা — ভাষা ও সাহিত্য",
+   "chapter": "ব্যাকরণ: ধ্বনি, বানান ও সন্ধি",
+   "topic": "ধ্বনি",
+   "question": "বাংলা ভাষায় মৌলিক স্বরধ্বনি কয়টি?",
+   "options": [
+    "৫টি",
+    "৭টি",
+    "১১টি",
+    "৯টি"
+   ],
+   "correctAnswer": 1,
+   "explanation": "মৌলিক স্বরধ্বনি: অ, আ, ই, উ, এ, ও, অ্যা।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "বাংলা",
+   "collection": "বাংলা — ভাষা ও সাহিত্য",
+   "chapter": "ব্যাকরণ: ধ্বনি, বানান ও সন্ধি",
+   "topic": "ধ্বনি",
+   "question": "বাংলা বর্ণমালায় যৌগিক স্বরধ্বনির প্রতীক বর্ণ কোন দুটি?",
+   "options": [
+    "ঐ, ঔ",
+    "ঋ, ঐ",
+    "এ, ও",
+    "ঈ, ঊ"
+   ],
+   "correctAnswer": 0,
+   "explanation": "ঐ (ও+ই) এবং ঔ (ও+উ) দুটি যৌগিক স্বরজ্ঞাপক বর্ণ।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "বাংলা",
+   "collection": "বাংলা — ভাষা ও সাহিত্য",
+   "chapter": "ব্যাকরণ: ধ্বনি, বানান ও সন্ধি",
+   "topic": "ধ্বনি",
+   "question": "‘প’ বর্গীয় ধ্বনিগুলোর উচ্চারণস্থান কোনটি?",
+   "options": [
+    "তালু",
+    "কণ্ঠ",
+    "ওষ্ঠ",
+    "দন্ত"
+   ],
+   "correctAnswer": 2,
+   "explanation": "প, ফ, ব, ভ, ম উচ্চারণে দুই ঠোঁট মেলে, তাই এগুলো ওষ্ঠ্য ধ্বনি।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "বাংলা",
+   "collection": "বাংলা — ভাষা ও সাহিত্য",
+   "chapter": "ব্যাকরণ: ধ্বনি, বানান ও সন্ধি",
+   "topic": "ধ্বনি পরিবর্তন",
+   "question": "‘রিকশা’ থেকে ‘রিসকা’ কোন ধরনের ধ্বনি পরিবর্তন?",
+   "options": [
+    "বিষমীভবন",
+    "সমীভবন",
+    "অপিনিহিতি",
+    "ধ্বনি বিপর্যয়"
+   ],
+   "correctAnswer": 3,
+   "explanation": "শব্দের মধ্যে দুটি ব্যঞ্জনের স্থান বদল হলে ধ্বনি বিপর্যয় হয়।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "বাংলা",
+   "collection": "বাংলা — ভাষা ও সাহিত্য",
+   "chapter": "ব্যাকরণ: ধ্বনি, বানান ও সন্ধি",
+   "topic": "ধ্বনি পরিবর্তন",
+   "question": "‘আজি’ থেকে ‘আইজ’ কোন ধরনের ধ্বনি পরিবর্তন?",
+   "options": [
+    "অভিশ্রুতি",
+    "অপিনিহিতি",
+    "স্বরাগম",
+    "স্বরসংগতি"
+   ],
+   "correctAnswer": 1,
+   "explanation": "পরের ই-কার আগে উচ্চারিত হলে অপিনিহিতি হয়।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "বাংলা",
+   "collection": "বাংলা — ভাষা ও সাহিত্য",
+   "chapter": "ব্যাকরণ: ধ্বনি, বানান ও সন্ধি",
+   "topic": "ণত্ব ও ষত্ব",
+   "question": "কোন শব্দে স্বভাবতই মূর্ধন্য-ণ হয়েছে?",
+   "options": [
+    "প্রণাম",
+    "ভীষণ",
+    "বাণিজ্য",
+    "কারণ"
+   ],
+   "correctAnswer": 2,
+   "explanation": "‘বাণিজ্য’ শব্দে ণ স্বাভাবিক। অন্যগুলোতে র/ষ-এর প্রভাবে ণত্ব বিধান অনুযায়ী ণ হয়েছে।",
+   "difficulty": "easy",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "বাংলা",
+   "collection": "বাংলা — ভাষা ও সাহিত্য",
+   "chapter": "ব্যাকরণ: ধ্বনি, বানান ও সন্ধি",
+   "topic": "ণত্ব ও ষত্ব",
+   "question": "ণত্ব বিধান কোন শ্রেণির শব্দে প্রযোজ্য?",
+   "options": [
+    "তৎসম",
+    "বিদেশি",
+    "দেশি",
+    "তদ্ভব"
+   ],
+   "correctAnswer": 0,
+   "explanation": "তদ্ভব, দেশি ও বিদেশি শব্দে মূর্ধন্য-ণ লেখার নিয়ম প্রযোজ্য নয়।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "বাংলা",
+   "collection": "বাংলা — ভাষা ও সাহিত্য",
+   "chapter": "ব্যাকরণ: ধ্বনি, বানান ও সন্ধি",
+   "topic": "বানান",
+   "question": "কোন বানানটি শুদ্ধ?",
+   "options": [
+    "মুমূর্ষূ",
+    "মুমুর্ষু",
+    "মূমুর্ষু",
+    "মুমূর্ষু"
+   ],
+   "correctAnswer": 3,
+   "explanation": "প্রথম ম-এ হ্রস্ব উ, দ্বিতীয় ম-এ দীর্ঘ ঊ এবং ষ-এ হ্রস্ব উ।",
+   "difficulty": "easy",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "বাংলা",
+   "collection": "বাংলা — ভাষা ও সাহিত্য",
+   "chapter": "ব্যাকরণ: ধ্বনি, বানান ও সন্ধি",
+   "topic": "বানান",
+   "question": "নিচের কোনটি শুদ্ধ বানান?",
+   "options": [
+    "দারিদ্রতা",
+    "দরিদ্র্যতা",
+    "দারিদ্র্য",
+    "দারীদ্র্য"
+   ],
+   "correctAnswer": 2,
+   "explanation": "‘দরিদ্র’ বিশেষণ থেকে বিশেষ্য ‘দারিদ্র্য’ বা ‘দরিদ্রতা’। দুটি প্রত্যয় একসঙ্গে বসে না।",
+   "difficulty": "easy",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "বাংলা",
+   "collection": "বাংলা — ভাষা ও সাহিত্য",
+   "chapter": "ব্যাকরণ: ধ্বনি, বানান ও সন্ধি",
+   "topic": "বানান",
+   "question": "শুদ্ধ বানান চিহ্নিত করো।",
+   "options": [
+    "পিপীলিকা",
+    "পিপিলিকা",
+    "পিপীলীকা",
+    "পীপিলিকা"
+   ],
+   "correctAnswer": 0,
+   "explanation": "দ্বিতীয় প-এ দীর্ঘ ঈ-কার, বাকি দুই স্থানে হ্রস্ব ই-কার।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "বাংলা",
+   "collection": "বাংলা — ভাষা ও সাহিত্য",
+   "chapter": "ব্যাকরণ: ধ্বনি, বানান ও সন্ধি",
+   "topic": "সন্ধি",
+   "question": "‘পরীক্ষা’ শব্দের সন্ধি বিচ্ছেদ কোনটি?",
+   "options": [
+    "পর + ঈক্ষা",
+    "পরি + ঈক্ষা",
+    "পরী + ক্ষা",
+    "পরি + ইক্ষা"
+   ],
+   "correctAnswer": 1,
+   "explanation": "ই + ঈ = ঈ।",
+   "difficulty": "easy",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "বাংলা",
+   "collection": "বাংলা — ভাষা ও সাহিত্য",
+   "chapter": "ব্যাকরণ: ধ্বনি, বানান ও সন্ধি",
+   "topic": "সন্ধি",
+   "question": "‘গবেষণা’ শব্দের সঠিক সন্ধি বিচ্ছেদ কোনটি?",
+   "options": [
+    "গব + এষণা",
+    "গো + ষণা",
+    "গবে + ষণা",
+    "গো + এষণা"
+   ],
+   "correctAnswer": 3,
+   "explanation": "ও-কারের পর ভিন্ন স্বর থাকলে ও স্থানে অব্ হয়।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "বাংলা",
+   "collection": "বাংলা — ভাষা ও সাহিত্য",
+   "chapter": "ব্যাকরণ: ধ্বনি, বানান ও সন্ধি",
+   "topic": "সন্ধি",
+   "question": "নিপাতনে সিদ্ধ সন্ধির উদাহরণ কোনটি?",
+   "options": [
+    "নয়ন",
+    "সদানন্দ",
+    "বিদ্যালয়",
+    "গোষ্পদ"
+   ],
+   "correctAnswer": 3,
+   "explanation": "গো + পদ = গোষ্পদ কোনো নিয়মে হয় না, তাই নিপাতনে সিদ্ধ।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "বাংলা",
+   "collection": "বাংলা — ভাষা ও সাহিত্য",
+   "chapter": "ব্যাকরণ: ধ্বনি, বানান ও সন্ধি",
+   "topic": "সন্ধি",
+   "question": "‘দুর্যোগ’ শব্দটি কোন সন্ধির উদাহরণ?",
+   "options": [
+    "বিসর্গ সন্ধি",
+    "ব্যঞ্জনসন্ধি",
+    "নিপাতনে সিদ্ধ সন্ধি",
+    "স্বরসন্ধি"
+   ],
+   "correctAnswer": 0,
+   "explanation": "দুঃ + যোগ = দুর্যোগ; বিসর্গ স্থানে র্ হয়েছে।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "বাংলা",
+   "collection": "বাংলা — ভাষা ও সাহিত্য",
+   "chapter": "ব্যাকরণ: ধ্বনি, বানান ও সন্ধি",
+   "topic": "সন্ধি",
+   "question": "‘উচ্ছ্বাস’ শব্দের সন্ধি বিচ্ছেদ কোনটি?",
+   "options": [
+    "উদ্ + ছ্বাস",
+    "উৎ + শ্বাস",
+    "উৎ + ছাস",
+    "উচ্ + শ্বাস"
+   ],
+   "correctAnswer": 1,
+   "explanation": "ত্/দ্-এর পর শ থাকলে ত্/দ্ স্থানে চ্ এবং শ স্থানে ছ হয়।",
+   "difficulty": "easy",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "বাংলা",
+   "collection": "বাংলা — ভাষা ও সাহিত্য",
+   "chapter": "ব্যাকরণ: শব্দ ও সমাস",
+   "topic": "শব্দের উৎস",
+   "question": "‘আনারস’ শব্দটি কোন ভাষা থেকে বাংলায় এসেছে?",
+   "options": [
+    "ফারসি",
+    "আরবি",
+    "পর্তুগিজ",
+    "তুর্কি"
+   ],
+   "correctAnswer": 2,
+   "explanation": "আলপিন, আলমারি, চাবি, বালতি, পাউরুটি শব্দগুলোও পর্তুগিজ।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "বাংলা",
+   "collection": "বাংলা — ভাষা ও সাহিত্য",
+   "chapter": "ব্যাকরণ: শব্দ ও সমাস",
+   "topic": "শব্দের উৎস",
+   "question": "‘চাকু’ ও ‘দারোগা’ শব্দ দুটি কোন ভাষার?",
+   "options": [
+    "গুজরাটি",
+    "ওলন্দাজ",
+    "ফরাসি",
+    "তুর্কি"
+   ],
+   "correctAnswer": 3,
+   "explanation": "চাকর, চাকু, তোপ, দারোগা তুর্কি শব্দ।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "বাংলা",
+   "collection": "বাংলা — ভাষা ও সাহিত্য",
+   "chapter": "ব্যাকরণ: শব্দ ও সমাস",
+   "topic": "শব্দের উৎস",
+   "question": "ওলন্দাজ ভাষা থেকে আসা শব্দ কোনটি?",
+   "options": [
+    "রিকশা",
+    "হরতাল",
+    "টেক্কা",
+    "কুপন"
+   ],
+   "correctAnswer": 2,
+   "explanation": "ইস্কাপন, টেক্কা, তুরুপ, রুইতন, হরতন ওলন্দাজ। কুপন ফরাসি, হরতাল গুজরাটি, রিকশা জাপানি।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "বাংলা",
+   "collection": "বাংলা — ভাষা ও সাহিত্য",
+   "chapter": "ব্যাকরণ: শব্দ ও সমাস",
+   "topic": "শব্দের গঠন",
+   "question": "‘রূঢ়ি’ শব্দের উদাহরণ কোনটি?",
+   "options": [
+    "সন্দেশ",
+    "পঙ্কজ",
+    "গায়ক",
+    "মধুর"
+   ],
+   "correctAnswer": 0,
+   "explanation": "‘সন্দেশ’-এর মূল অর্থ সংবাদ, প্রচলিত অর্থ মিষ্টান্ন। গায়ক ও মধুর যৌগিক, পঙ্কজ যোগরূঢ়।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "বাংলা",
+   "collection": "বাংলা — ভাষা ও সাহিত্য",
+   "chapter": "ব্যাকরণ: শব্দ ও সমাস",
+   "topic": "শব্দের গঠন",
+   "question": "‘জলদ’ কোন শ্রেণির শব্দ?",
+   "options": [
+    "মৌলিক",
+    "যোগরূঢ়",
+    "যৌগিক",
+    "রূঢ়ি"
+   ],
+   "correctAnswer": 1,
+   "explanation": "ব্যুৎপত্তিগত অর্থ ‘জল দেয় যে’, কিন্তু কেবল মেঘ অর্থে ব্যবহৃত।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "বাংলা",
+   "collection": "বাংলা — ভাষা ও সাহিত্য",
+   "chapter": "ব্যাকরণ: শব্দ ও সমাস",
+   "topic": "উপসর্গ",
+   "question": "খাঁটি বাংলা উপসর্গ কয়টি?",
+   "options": [
+    "২০টি",
+    "২১টি",
+    "১৯টি",
+    "২২টি"
+   ],
+   "correctAnswer": 1,
+   "explanation": "তৎসম উপসর্গ ২০টি এবং খাঁটি বাংলা উপসর্গ ২১টি।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "বাংলা",
+   "collection": "বাংলা — ভাষা ও সাহিত্য",
+   "chapter": "ব্যাকরণ: শব্দ ও সমাস",
+   "topic": "উপসর্গ",
+   "question": "কোন উপসর্গটি তৎসম ও বাংলা দুই শ্রেণিতেই আছে?",
+   "options": [
+    "পরা",
+    "প্র",
+    "সু",
+    "অজ"
+   ],
+   "correctAnswer": 2,
+   "explanation": "আ, সু, বি, নি এই চারটি উপসর্গ দুই শ্রেণিতেই পাওয়া যায়।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "বাংলা",
+   "collection": "বাংলা — ভাষা ও সাহিত্য",
+   "chapter": "ব্যাকরণ: শব্দ ও সমাস",
+   "topic": "উপসর্গ",
+   "question": "‘নিমরাজি’ শব্দে ‘নিম’ কোন ভাষার উপসর্গ?",
+   "options": [
+    "ইংরেজি",
+    "হিন্দি",
+    "আরবি",
+    "ফারসি"
+   ],
+   "correctAnswer": 3,
+   "explanation": "‘নিম’ অর্ধেক অর্থে ব্যবহৃত ফারসি উপসর্গ।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "বাংলা",
+   "collection": "বাংলা — ভাষা ও সাহিত্য",
+   "chapter": "ব্যাকরণ: শব্দ ও সমাস",
+   "topic": "প্রত্যয়",
+   "question": "‘চলন্ত’ শব্দের সঠিক প্রকৃতি ও প্রত্যয় কোনটি?",
+   "options": [
+    "√চল্ + অন্ত",
+    "√চল্ + তা",
+    "√চলন + ত",
+    "চল + ন্ত"
+   ],
+   "correctAnswer": 0,
+   "explanation": "ক্রিয়ামূলের সঙ্গে ‘অন্ত’ কৃৎ প্রত্যয় যোগে বিশেষণ হয়েছে।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "বাংলা",
+   "collection": "বাংলা — ভাষা ও সাহিত্য",
+   "chapter": "ব্যাকরণ: শব্দ ও সমাস",
+   "topic": "প্রত্যয়",
+   "question": "তদ্ধিত প্রত্যয়ান্ত শব্দ কোনটি?",
+   "options": [
+    "খেলনা",
+    "ঢাকাই",
+    "পড়ুয়া",
+    "দোলনা"
+   ],
+   "correctAnswer": 1,
+   "explanation": "ঢাকা + আই; নামশব্দের সঙ্গে যুক্ত বলে তদ্ধিত। অন্যগুলো ধাতুর সঙ্গে কৃৎ প্রত্যয় যোগে গঠিত।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "বাংলা",
+   "collection": "বাংলা — ভাষা ও সাহিত্য",
+   "chapter": "ব্যাকরণ: শব্দ ও সমাস",
+   "topic": "সমাস",
+   "question": "‘নীলপদ্ম’ কোন সমাস?",
+   "options": [
+    "কর্মধারয়",
+    "তৎপুরুষ",
+    "বহুব্রীহি",
+    "দ্বন্দ্ব"
+   ],
+   "correctAnswer": 0,
+   "explanation": "নীল যে পদ্ম; পরপদ ‘পদ্ম’-এর অর্থ প্রধান।",
+   "difficulty": "easy",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "বাংলা",
+   "collection": "বাংলা — ভাষা ও সাহিত্য",
+   "chapter": "ব্যাকরণ: শব্দ ও সমাস",
+   "topic": "সমাস",
+   "question": "‘মুখচন্দ্র’ কোন কর্মধারয় সমাস?",
+   "options": [
+    "উপমান",
+    "রূপক",
+    "উপমিত",
+    "মধ্যপদলোপী"
+   ],
+   "correctAnswer": 2,
+   "explanation": "মুখ চন্দ্রের ন্যায়; সাধারণ গুণের উল্লেখ নেই বলে উপমিত কর্মধারয়।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "বাংলা",
+   "collection": "বাংলা — ভাষা ও সাহিত্য",
+   "chapter": "ব্যাকরণ: শব্দ ও সমাস",
+   "topic": "সমাস",
+   "question": "‘বিষাদসিন্ধু’ কোন সমাস?",
+   "options": [
+    "বহুব্রীহি",
+    "উপমান কর্মধারয়",
+    "ষষ্ঠী তৎপুরুষ",
+    "রূপক কর্মধারয়"
+   ],
+   "correctAnswer": 3,
+   "explanation": "বিষাদ রূপ সিন্ধু; উপমেয় ও উপমানের অভেদ কল্পনা করা হয়েছে।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "বাংলা",
+   "collection": "বাংলা — ভাষা ও সাহিত্য",
+   "chapter": "ব্যাকরণ: শব্দ ও সমাস",
+   "topic": "সমাস",
+   "question": "‘ত্রিফলা’ কোন সমাস?",
+   "options": [
+    "দ্বন্দ্ব",
+    "বহুব্রীহি",
+    "দ্বিগু",
+    "অব্যয়ীভাব"
+   ],
+   "correctAnswer": 2,
+   "explanation": "তিন ফলের সমাহার; সংখ্যাবাচক পূর্বপদে সমাহার বোঝায়।",
+   "difficulty": "easy",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "বাংলা",
+   "collection": "বাংলা — ভাষা ও সাহিত্য",
+   "chapter": "ব্যাকরণ: শব্দ ও সমাস",
+   "topic": "সমাস",
+   "question": "‘উপকূল’ কোন সমাসের উদাহরণ?",
+   "options": [
+    "কর্মধারয়",
+    "অব্যয়ীভাব",
+    "নিত্য",
+    "প্রাদি"
+   ],
+   "correctAnswer": 1,
+   "explanation": "কূলের সমীপে; পূর্বপদের অব্যয়ের অর্থ প্রধান।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "বাংলা",
+   "collection": "বাংলা — ভাষা ও সাহিত্য",
+   "chapter": "ব্যাকরণ: শব্দ ও সমাস",
+   "topic": "সমাস",
+   "question": "‘গায়েহলুদ’ কোন সমাস?",
+   "options": [
+    "অলুক বহুব্রীহি",
+    "অলুক দ্বন্দ্ব",
+    "সপ্তমী তৎপুরুষ",
+    "মধ্যপদলোপী কর্মধারয়"
+   ],
+   "correctAnswer": 0,
+   "explanation": "গায়ে হলুদ দেওয়া হয় যে অনুষ্ঠানে; বিভক্তি লোপ পায়নি এবং অন্য অর্থ প্রধান।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "বাংলা",
+   "collection": "বাংলা — ভাষা ও সাহিত্য",
+   "chapter": "ব্যাকরণ: পদ, কারক ও বাক্য",
+   "topic": "পদ",
+   "question": "‘মরি মরি! কী সুন্দর প্রভাতের রূপ!’ বাক্যে ‘মরি মরি’ কোন শ্রেণির পদ?",
+   "options": [
+    "অনুসর্গ",
+    "ক্রিয়া",
+    "যোজক",
+    "আবেগ"
+   ],
+   "correctAnswer": 3,
+   "explanation": "এখানে শব্দ দুটি মুগ্ধতা প্রকাশ করেছে, ক্রিয়া বোঝায়নি।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "বাংলা",
+   "collection": "বাংলা — ভাষা ও সাহিত্য",
+   "chapter": "ব্যাকরণ: পদ, কারক ও বাক্য",
+   "topic": "পদ",
+   "question": "‘তুমি না বলেছিলে আসবে?’ বাক্যে ‘না’ কী অর্থে ব্যবহৃত?",
+   "options": [
+    "প্রশ্ন ও স্মরণ করানো",
+    "সংশয়",
+    "বিকল্প",
+    "নিষেধ"
+   ],
+   "correctAnswer": 0,
+   "explanation": "এখানে ‘না’ নেতিবাচক নয়; আগের কথা মনে করিয়ে প্রশ্নে জোর দিচ্ছে।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "বাংলা",
+   "collection": "বাংলা — ভাষা ও সাহিত্য",
+   "chapter": "ব্যাকরণ: পদ, কারক ও বাক্য",
+   "topic": "পদ",
+   "question": "‘দরিদ্রকে দান করো’ বাক্যে ‘দরিদ্র’ কোন পদরূপে ব্যবহৃত?",
+   "options": [
+    "সর্বনাম",
+    "ক্রিয়াবিশেষণ",
+    "বিশেষণ",
+    "বিশেষ্য"
+   ],
+   "correctAnswer": 3,
+   "explanation": "বিশেষণ শব্দটি এখানে দরিদ্র মানুষ বোঝাতে বিশেষ্যরূপে বসেছে।",
+   "difficulty": "easy",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "বাংলা",
+   "collection": "বাংলা — ভাষা ও সাহিত্য",
+   "chapter": "ব্যাকরণ: পদ, কারক ও বাক্য",
+   "topic": "ক্রিয়া",
+   "question": "‘মা শিশুকে চাঁদ দেখাচ্ছেন’ বাক্যের ক্রিয়াটি কোন ধরনের?",
+   "options": [
+    "নামধাতুজ",
+    "অকর্মক",
+    "প্রযোজক",
+    "অসমাপিকা"
+   ],
+   "correctAnswer": 2,
+   "explanation": "মা অন্যকে দিয়ে দেখার কাজ করাচ্ছেন, তাই ক্রিয়াটি প্রযোজক।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "বাংলা",
+   "collection": "বাংলা — ভাষা ও সাহিত্য",
+   "chapter": "ব্যাকরণ: পদ, কারক ও বাক্য",
+   "topic": "কারক",
+   "question": "‘তিলে তৈল হয়’ বাক্যে ‘তিলে’ কোন কারক?",
+   "options": [
+    "অধিকরণ",
+    "অপাদান",
+    "কর্ম",
+    "করণ"
+   ],
+   "correctAnswer": 1,
+   "explanation": "তিল থেকে তেল উৎপন্ন হয়, তাই অপাদান। ‘তিলে তৈল আছে’ হলে অধিকরণ হতো।",
+   "difficulty": "easy",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "বাংলা",
+   "collection": "বাংলা — ভাষা ও সাহিত্য",
+   "chapter": "ব্যাকরণ: পদ, কারক ও বাক্য",
+   "topic": "কারক",
+   "question": "‘আমরা কান দিয়ে শুনি’ বাক্যে ‘কান দিয়ে’ কোন কারক?",
+   "options": [
+    "করণ",
+    "অধিকরণ",
+    "কর্তৃ",
+    "কর্ম"
+   ],
+   "correctAnswer": 0,
+   "explanation": "ক্রিয়া সম্পাদনের উপায় বা যন্ত্র বোঝাচ্ছে।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "বাংলা",
+   "collection": "বাংলা — ভাষা ও সাহিত্য",
+   "chapter": "ব্যাকরণ: পদ, কারক ও বাক্য",
+   "topic": "কারক",
+   "question": "‘পাগলে কী না বলে’ বাক্যে ‘পাগলে’ কোন কারকে কোন বিভক্তি?",
+   "options": [
+    "কর্মকারকে সপ্তমী",
+    "কর্তৃকারকে সপ্তমী",
+    "করণকারকে সপ্তমী",
+    "কর্তৃকারকে শূন্য"
+   ],
+   "correctAnswer": 1,
+   "explanation": "‘কে বলে’ প্রশ্নের উত্তর কর্তা; ‘এ’ সপ্তমী বিভক্তি।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "বাংলা",
+   "collection": "বাংলা — ভাষা ও সাহিত্য",
+   "chapter": "ব্যাকরণ: পদ, কারক ও বাক্য",
+   "topic": "বাক্য",
+   "question": "‘যে পরিশ্রম করে, সে সফল হয়।’ কোন ধরনের বাক্য?",
+   "options": [
+    "আদেশসূচক",
+    "সরল",
+    "জটিল",
+    "যৌগিক"
+   ],
+   "correctAnswer": 2,
+   "explanation": "যে-সে সাপেক্ষ সর্বনাম দিয়ে আশ্রিত ও প্রধান খণ্ডবাক্য যুক্ত হয়েছে।",
+   "difficulty": "easy",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "বাংলা",
+   "collection": "বাংলা — ভাষা ও সাহিত্য",
+   "chapter": "ব্যাকরণ: পদ, কারক ও বাক্য",
+   "topic": "বাক্য",
+   "question": "‘তিনি ধনী কিন্তু কৃপণ।’ বাক্যটির সরল রূপ কোনটি?",
+   "options": [
+    "যদিও তিনি ধনী তবু কৃপণ।",
+    "তিনি ধনী এবং কৃপণ।",
+    "যিনি ধনী তিনি কৃপণ।",
+    "তিনি ধনী হলেও কৃপণ।"
+   ],
+   "correctAnswer": 3,
+   "explanation": "সরল বাক্যে একটি উদ্দেশ্য ও একটি বিধেয় থাকে। যদিও-তবু ও যিনি-তিনি জটিল বাক্য তৈরি করে।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "বাংলা",
+   "collection": "বাংলা — ভাষা ও সাহিত্য",
+   "chapter": "ব্যাকরণ: পদ, কারক ও বাক্য",
+   "topic": "বাক্যশুদ্ধি",
+   "question": "বহুবচনের প্রয়োগ শুদ্ধ হয়েছে কোন বাক্যে?",
+   "options": [
+    "সব ছাত্রবৃন্দ উপস্থিত ছিলেন।",
+    "সব ছাত্ররা উপস্থিত ছিল।",
+    "সব ছাত্র উপস্থিত ছিল।",
+    "সকল ছাত্রগণ উপস্থিত ছিল।"
+   ],
+   "correctAnswer": 2,
+   "explanation": "‘সব’ বহুবচন বোঝায়, এরপর আবার বহুবচন চিহ্ন দিলে বাহুল্য দোষ হয়।",
+   "difficulty": "easy",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "বাংলা",
+   "collection": "বাংলা — ভাষা ও সাহিত্য",
+   "chapter": "ব্যাকরণ: পদ, কারক ও বাক্য",
+   "topic": "বাক্যশুদ্ধি",
+   "question": "নিচের কোন বাক্যটি শুদ্ধ?",
+   "options": [
+    "তাঁর সৌজন্যতায় মুগ্ধ হয়েছি।",
+    "তাঁর সৌজন্যে মুগ্ধ হয়েছি।",
+    "তাঁর সৌজন্যতাতে মুগ্ধ হয়েছি।",
+    "তার সৌজন্নে মুগ্ধ হয়েছি।"
+   ],
+   "correctAnswer": 1,
+   "explanation": "‘সৌজন্য’ নিজেই বিশেষ্য, এর সঙ্গে ‘তা’ যোগ করা ভুল।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "বাংলা",
+   "collection": "বাংলা — ভাষা ও সাহিত্য",
+   "chapter": "ব্যাকরণ: পদ, কারক ও বাক্য",
+   "topic": "বাচ্য",
+   "question": "‘পুলিশ চোরটিকে ধরেছে।’ বাক্যের কর্মবাচ্য কোনটি?",
+   "options": [
+    "পুলিশ চোরটিকে ধরে ফেলল।",
+    "চোরটি পুলিশকে ধরেছে।",
+    "পুলিশের চোরটিকে ধরা হয়েছে।",
+    "চোরটি পুলিশ কর্তৃক ধৃত হয়েছে।"
+   ],
+   "correctAnswer": 3,
+   "explanation": "কর্মবাচ্যে কর্ম প্রধান হয় এবং কর্তার সঙ্গে ‘কর্তৃক’ বা ‘দ্বারা’ বসে।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "বাংলা",
+   "collection": "বাংলা — ভাষা ও সাহিত্য",
+   "chapter": "ব্যাকরণ: পদ, কারক ও বাক্য",
+   "topic": "যতিচিহ্ন",
+   "question": "সেমিকোলনে কমার তুলনায় বিরতির সময় কেমন?",
+   "options": [
+    "বেশি",
+    "কম",
+    "সমান",
+    "বিরতি নেই"
+   ],
+   "correctAnswer": 0,
+   "explanation": "কমায় ১ বলতে যে সময় লাগে, সেমিকোলনে ১ বলার দ্বিগুণ সময় থামতে হয়।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "বাংলা",
+   "collection": "বাংলা — ভাষা ও সাহিত্য",
+   "chapter": "নির্মিতি: শব্দার্থ ও প্রকাশ",
+   "topic": "সমার্থক শব্দ",
+   "question": "‘সূর্য’-এর সমার্থক শব্দ কোনটি?",
+   "options": [
+    "সুধাংশু",
+    "পবন",
+    "আদিত্য",
+    "অনল"
+   ],
+   "correctAnswer": 2,
+   "explanation": "সুধাংশু অর্থ চাঁদ, অনল অর্থ আগুন, পবন অর্থ বাতাস।",
+   "difficulty": "easy",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "বাংলা",
+   "collection": "বাংলা — ভাষা ও সাহিত্য",
+   "chapter": "নির্মিতি: শব্দার্থ ও প্রকাশ",
+   "topic": "সমার্থক শব্দ",
+   "question": "‘বারিধি’ শব্দের অর্থ কী?",
+   "options": [
+    "নদীতীর",
+    "মেঘ",
+    "বৃষ্টি",
+    "সমুদ্র"
+   ],
+   "correctAnswer": 3,
+   "explanation": "বারি (জল) ধারণ করে যা। মেঘের সমার্থক বারিদ।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "বাংলা",
+   "collection": "বাংলা — ভাষা ও সাহিত্য",
+   "chapter": "নির্মিতি: শব্দার্থ ও প্রকাশ",
+   "topic": "সমার্থক শব্দ",
+   "question": "‘কৃপাণ’ শব্দের অর্থ কী?",
+   "options": [
+    "তলোয়ার",
+    "কৃপণ ব্যক্তি",
+    "দয়ালু",
+    "ধনুক"
+   ],
+   "correctAnswer": 0,
+   "explanation": "কৃপাণ, অসি, খড়্গ সমার্থক।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "বাংলা",
+   "collection": "বাংলা — ভাষা ও সাহিত্য",
+   "chapter": "নির্মিতি: শব্দার্থ ও প্রকাশ",
+   "topic": "বিপরীত শব্দ",
+   "question": "‘আবির্ভাব’-এর বিপরীত শব্দ কোনটি?",
+   "options": [
+    "প্রাদুর্ভাব",
+    "তিরোভাব",
+    "সদ্ভাব",
+    "অভাব"
+   ],
+   "correctAnswer": 1,
+   "explanation": "আবির্ভাব অর্থ প্রকাশ, তিরোভাব অর্থ অন্তর্ধান।",
+   "difficulty": "easy",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "বাংলা",
+   "collection": "বাংলা — ভাষা ও সাহিত্য",
+   "chapter": "নির্মিতি: শব্দার্থ ও প্রকাশ",
+   "topic": "বিপরীত শব্দ",
+   "question": "‘ঊষর’-এর বিপরীত শব্দ কোনটি?",
+   "options": [
+    "উর্বর",
+    "ধূসর",
+    "অনুর্বর",
+    "মরু"
+   ],
+   "correctAnswer": 0,
+   "explanation": "ঊষর অর্থ অনুর্বর।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "বাংলা",
+   "collection": "বাংলা — ভাষা ও সাহিত্য",
+   "chapter": "নির্মিতি: শব্দার্থ ও প্রকাশ",
+   "topic": "বিপরীত শব্দ",
+   "question": "‘অনুলোম’-এর বিপরীত শব্দ কোনটি?",
+   "options": [
+    "অপলাপ",
+    "সুলোম",
+    "অনুকূল",
+    "প্রতিলোম"
+   ],
+   "correctAnswer": 3,
+   "explanation": "অনুলোম অর্থ যথাক্রম বা অনুকূল ক্রম, প্রতিলোম তার উল্টো।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "বাংলা",
+   "collection": "বাংলা — ভাষা ও সাহিত্য",
+   "chapter": "নির্মিতি: শব্দার্থ ও প্রকাশ",
+   "topic": "এক কথায় প্রকাশ",
+   "question": "‘যা সহজে অতিক্রম করা যায় না’ এক কথায় কী হবে?",
+   "options": [
+    "অনতিক্রান্ত",
+    "দুর্গম",
+    "দুরতিক্রম্য",
+    "অলঙ্ঘ্য"
+   ],
+   "correctAnswer": 2,
+   "explanation": "দুর্গম অর্থ যেখানে সহজে যাওয়া যায় না; অলঙ্ঘ্য অর্থ যা একেবারেই লঙ্ঘন করা যায় না।",
+   "difficulty": "easy",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "বাংলা",
+   "collection": "বাংলা — ভাষা ও সাহিত্য",
+   "chapter": "নির্মিতি: শব্দার্থ ও প্রকাশ",
+   "topic": "এক কথায় প্রকাশ",
+   "question": "‘যে নারীর স্বামী বিদেশে থাকে’ এক কথায় কী?",
+   "options": [
+    "অসূর্যম্পশ্যা",
+    "প্রোষিতভর্তৃকা",
+    "বীরপ্রসূ",
+    "অনূঢ়া"
+   ],
+   "correctAnswer": 1,
+   "explanation": "অনূঢ়া অর্থ অবিবাহিতা, অসূর্যম্পশ্যা অর্থ যে নারী সূর্যও দেখে না।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "বাংলা",
+   "collection": "বাংলা — ভাষা ও সাহিত্য",
+   "chapter": "নির্মিতি: শব্দার্থ ও প্রকাশ",
+   "topic": "এক কথায় প্রকাশ",
+   "question": "‘জানবার ইচ্ছা’ এক কথায় কী?",
+   "options": [
+    "জিগীষা",
+    "জিজ্ঞাসা",
+    "জিজীবিষা",
+    "জিঘাংসা"
+   ],
+   "correctAnswer": 1,
+   "explanation": "জিগীষা জয়ের ইচ্ছা, জিঘাংসা হত্যার ইচ্ছা, জিজীবিষা বেঁচে থাকার ইচ্ছা।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "বাংলা",
+   "collection": "বাংলা — ভাষা ও সাহিত্য",
+   "chapter": "নির্মিতি: শব্দার্থ ও প্রকাশ",
+   "topic": "বাগধারা",
+   "question": "‘অকাল কুষ্মাণ্ড’ বাগধারার অর্থ কী?",
+   "options": [
+    "সৌভাগ্যবান",
+    "অসময়ের ফল",
+    "দুর্লভ বস্তু",
+    "অপদার্থ"
+   ],
+   "correctAnswer": 3,
+   "explanation": "কাজের অযোগ্য ব্যক্তি বোঝাতে ব্যবহৃত হয়।",
+   "difficulty": "easy",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "বাংলা",
+   "collection": "বাংলা — ভাষা ও সাহিত্য",
+   "chapter": "নির্মিতি: শব্দার্থ ও প্রকাশ",
+   "topic": "বাগধারা",
+   "question": "‘শাঁখের করাত’ বাগধারার অর্থ কী?",
+   "options": [
+    "কঠোর পরিশ্রম",
+    "তীক্ষ্ণ বুদ্ধি",
+    "উভয় সংকট",
+    "মধুর সম্পর্ক"
+   ],
+   "correctAnswer": 2,
+   "explanation": "শাঁখের করাত যেতেও কাটে, আসতেও কাটে। দুই দিকেই বিপদ বোঝায়।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "বাংলা",
+   "collection": "বাংলা — ভাষা ও সাহিত্য",
+   "chapter": "নির্মিতি: শব্দার্থ ও প্রকাশ",
+   "topic": "বাগধারা",
+   "question": "‘রাবণের চিতা’ বাগধারার অর্থ কী?",
+   "options": [
+    "চির অশান্তি",
+    "বিশাল আয়োজন",
+    "অপমৃত্যু",
+    "মহাযুদ্ধ"
+   ],
+   "correctAnswer": 0,
+   "explanation": "রাবণের চিতা চিরকাল জ্বলছে, এই বিশ্বাস থেকে অর্থটি এসেছে।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "বাংলা",
+   "collection": "বাংলা — ভাষা ও সাহিত্য",
+   "chapter": "নির্মিতি: শব্দার্থ ও প্রকাশ",
+   "topic": "পারিভাষিক শব্দ",
+   "question": "‘Manifesto’-এর বাংলা পারিভাষিক শব্দ কোনটি?",
+   "options": [
+    "ইশতেহার",
+    "সংবিধি",
+    "সনদ",
+    "প্রজ্ঞাপন"
+   ],
+   "correctAnswer": 0,
+   "explanation": "সনদ Charter, প্রজ্ঞাপন Notification, সংবিধি Statute।",
+   "difficulty": "easy",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "বাংলা",
+   "collection": "বাংলা — ভাষা ও সাহিত্য",
+   "chapter": "নির্মিতি: শব্দার্থ ও প্রকাশ",
+   "topic": "পারিভাষিক শব্দ",
+   "question": "‘Quorum’-এর সঠিক অর্থ কোনটি?",
+   "options": [
+    "কার্যবিবরণী",
+    "আলোচ্যসূচি",
+    "গণপূর্তি",
+    "মুলতবি"
+   ],
+   "correctAnswer": 2,
+   "explanation": "সভার কাজ চালানোর ন্যূনতম সদস্যসংখ্যা। মুলতবি Adjournment, আলোচ্যসূচি Agenda।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "বাংলা",
+   "collection": "বাংলা — ভাষা ও সাহিত্য",
+   "chapter": "নির্মিতি: শব্দার্থ ও প্রকাশ",
+   "topic": "অলংকার ও ছন্দ",
+   "question": "স্বরবৃত্ত ছন্দে পূর্ণ পর্বের মাত্রাসংখ্যা সাধারণত কত?",
+   "options": [
+    "১০",
+    "৪",
+    "৮",
+    "৬"
+   ],
+   "correctAnswer": 1,
+   "explanation": "স্বরবৃত্ত লৌকিক ছন্দ বা ছড়ার ছন্দ, এর মূল পর্ব ৪ মাত্রার।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "বাংলা",
+   "collection": "বাংলা — ভাষা ও সাহিত্য",
+   "chapter": "নির্মিতি: শব্দার্থ ও প্রকাশ",
+   "topic": "অলংকার ও ছন্দ",
+   "question": "‘পূর্ণিমা-চাঁদ যেন ঝলসানো রুটি’ চরণে কোন অলংকার আছে?",
+   "options": [
+    "যমক",
+    "শ্লেষ",
+    "অনুপ্রাস",
+    "উৎপ্রেক্ষা"
+   ],
+   "correctAnswer": 3,
+   "explanation": "‘যেন’ দিয়ে উপমেয়কে উপমান বলে সংশয় প্রকাশ করা হয়েছে। সুকান্তের ‘হে মহাজীবন’ কবিতার চরণ।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  }
+ ]
+}

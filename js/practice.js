@@ -22,11 +22,11 @@ export function mountPractice(container, data, mode = 'all', initialSubject = ''
     message.hidden = count > 0;
     if (count > 0) { message.replaceChildren(); return; }
     if (!data.questions.length) {
-      message.innerHTML = '<div><strong>No questions have been imported in this browser.</strong><p>Open Question bank to load English vocabulary, general knowledge, licensed Bangla reading or sourced practice, import your JSON file, or try the 16 testing questions. Questions saved at a different website address, port, or browser are stored separately.</p><a class="btn btn-outline-primary" href="#/bank">Open question bank</a></div>';
+      message.innerHTML = '<div><strong>No questions have been imported in this browser.</strong><p>Open Question bank to load Bangla, English, general knowledge and Humanities collections, or import your JSON file. Questions saved at a different website address, port, or browser are stored separately.</p><a class="btn btn-outline-primary" href="#/bank">Open question bank</a></div>';
     } else if (!pool.length) {
       message.innerHTML = `<div><strong>${mode === 'mistakes' ? 'No questions currently need a mistake retry.' : 'No questions are bookmarked yet.'}</strong><p>${data.questions.length} questions are stored in your bank. You can use All practice to study them.</p><a class="btn btn-outline-primary" href="#/practice">Open all practice</a></div>`;
     } else {
-      message.innerHTML = `<div><strong>No questions match the selected filters.</strong><p>${data.questions.length} questions are available in this browser. Selecting NU or GST shows linked or explicitly common questions. Testing samples have no university links until you add them in Question bank. Previous-year mode requires sourced records.</p><div class="button-row"><button type="button" class="btn btn-outline-primary" id="practice-reset-filters">${mode === 'all' ? 'Show all bank questions' : 'Reset filters in this view'}</button><a class="text-link" href="#/bank">Manage question links</a></div></div>`;
+      message.innerHTML = `<div><strong>No questions match the selected filters.</strong><p>${data.questions.length} questions are available in this browser. Selecting NU or GST shows linked or explicitly common questions. Previous-year mode requires sourced records.</p><div class="button-row"><button type="button" class="btn btn-outline-primary" id="practice-reset-filters">${mode === 'all' ? 'Show all bank questions' : 'Reset filters in this view'}</button><a class="text-link" href="#/bank">Manage question links</a></div></div>`;
       message.querySelector('#practice-reset-filters').onclick = () => { targets.reset(); subjectInput.value=''; filters.update(pool); filters.reset(); updateCount(); };
     }
   };

@@ -1,0 +1,4100 @@
+{
+ "questions": [
+  {
+   "subject": "English",
+   "collection": "English — Grammar, Vocabulary and Reading",
+   "chapter": "Grammar: Verbs and Agreement",
+   "topic": "Subject-verb agreement",
+   "question": "Neither the students nor the teacher ______ present at the meeting.",
+   "options": [
+    "have been",
+    "are",
+    "were",
+    "was"
+   ],
+   "correctAnswer": 3,
+   "explanation": "neither ... nor থাকলে verb কাছের subject অনুযায়ী হয়। এখানে কাছের subject ‘the teacher’ singular।",
+   "difficulty": "easy",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "mixed",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "English",
+   "collection": "English — Grammar, Vocabulary and Reading",
+   "chapter": "Grammar: Verbs and Agreement",
+   "topic": "Subject-verb agreement",
+   "question": "One of my friends ______ in Chattogram.",
+   "options": [
+    "are living",
+    "lives",
+    "have lived",
+    "live"
+   ],
+   "correctAnswer": 1,
+   "explanation": "‘One of + plural noun’-এর মূল subject হলো One, তাই singular verb।",
+   "difficulty": "easy",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "mixed",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "English",
+   "collection": "English — Grammar, Vocabulary and Reading",
+   "chapter": "Grammar: Verbs and Agreement",
+   "topic": "Subject-verb agreement",
+   "question": "A number of candidates ______ absent yesterday.",
+   "options": [
+    "was",
+    "is",
+    "were",
+    "has been"
+   ],
+   "correctAnswer": 2,
+   "explanation": "‘A number of’ plural verb নেয়, কিন্তু ‘The number of’ singular verb নেয়।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "mixed",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "English",
+   "collection": "English — Grammar, Vocabulary and Reading",
+   "chapter": "Grammar: Verbs and Agreement",
+   "topic": "Subject-verb agreement",
+   "question": "The quality of these mangoes ______ not good.",
+   "options": [
+    "is",
+    "are",
+    "have",
+    "were"
+   ],
+   "correctAnswer": 0,
+   "explanation": "মূল subject ‘quality’, ‘mangoes’ নয়।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "mixed",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "English",
+   "collection": "English — Grammar, Vocabulary and Reading",
+   "chapter": "Grammar: Verbs and Agreement",
+   "topic": "Subject-verb agreement",
+   "question": "The captain, along with his players, ______ arrived.",
+   "options": [
+    "has",
+    "are",
+    "have",
+    "were"
+   ],
+   "correctAnswer": 0,
+   "explanation": "along with, as well as, together with দিয়ে যোগ হওয়া অংশ verb-এর সংখ্যা বদলায় না।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "mixed",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "English",
+   "collection": "English — Grammar, Vocabulary and Reading",
+   "chapter": "Grammar: Verbs and Agreement",
+   "topic": "Subject-verb agreement",
+   "question": "Fifty miles ______ a long distance to walk.",
+   "options": [
+    "have been",
+    "are",
+    "is",
+    "were"
+   ],
+   "correctAnswer": 2,
+   "explanation": "দূরত্ব, সময় বা টাকার পরিমাণকে একক ধরলে singular verb বসে।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "mixed",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "English",
+   "collection": "English — Grammar, Vocabulary and Reading",
+   "chapter": "Grammar: Verbs and Agreement",
+   "topic": "Tense",
+   "question": "The train ______ before we reached the station.",
+   "options": [
+    "leaves",
+    "was leaving",
+    "has left",
+    "had left"
+   ],
+   "correctAnswer": 3,
+   "explanation": "অতীতের দুটি কাজের মধ্যে আগে ঘটা কাজটি past perfect হয়।",
+   "difficulty": "easy",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "mixed",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "English",
+   "collection": "English — Grammar, Vocabulary and Reading",
+   "chapter": "Grammar: Verbs and Agreement",
+   "topic": "Tense",
+   "question": "She ______ here since 2020.",
+   "options": [
+    "is working",
+    "has been working",
+    "works",
+    "was working"
+   ],
+   "correctAnswer": 1,
+   "explanation": "অতীতে শুরু হয়ে এখনো চলছে এবং since আছে, তাই present perfect continuous।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "mixed",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "English",
+   "collection": "English — Grammar, Vocabulary and Reading",
+   "chapter": "Grammar: Verbs and Agreement",
+   "topic": "Tense",
+   "question": "By this time next year, I ______ my graduation.",
+   "options": [
+    "am completing",
+    "will complete",
+    "will have completed",
+    "have completed"
+   ],
+   "correctAnswer": 2,
+   "explanation": "ভবিষ্যতের নির্দিষ্ট সময়ের আগেই কাজ শেষ হবে বোঝাতে future perfect।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "mixed",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "English",
+   "collection": "English — Grammar, Vocabulary and Reading",
+   "chapter": "Grammar: Verbs and Agreement",
+   "topic": "Tense",
+   "question": "It is high time we ______ our bad habits.",
+   "options": [
+    "changed",
+    "change",
+    "have changed",
+    "will change"
+   ],
+   "correctAnswer": 0,
+   "explanation": "‘It is high time + subject’-এর পর verb-এর past form বসে।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "mixed",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "English",
+   "collection": "English — Grammar, Vocabulary and Reading",
+   "chapter": "Grammar: Verbs and Agreement",
+   "topic": "Conditionals",
+   "question": "If I ______ a bird, I would fly to you.",
+   "options": [
+    "am",
+    "were",
+    "have been",
+    "will be"
+   ],
+   "correctAnswer": 1,
+   "explanation": "অবাস্তব কল্পনায় (second conditional) সব subject-এর সঙ্গে were বসে।",
+   "difficulty": "easy",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "mixed",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "English",
+   "collection": "English — Grammar, Vocabulary and Reading",
+   "chapter": "Grammar: Verbs and Agreement",
+   "topic": "Conditionals",
+   "question": "If he had worked hard, he ______ the examination.",
+   "options": [
+    "would pass",
+    "will pass",
+    "had passed",
+    "would have passed"
+   ],
+   "correctAnswer": 3,
+   "explanation": "If + past perfect থাকলে অন্য অংশে would have + past participle হয়।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "mixed",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "English",
+   "collection": "English — Grammar, Vocabulary and Reading",
+   "chapter": "Grammar: Verbs and Agreement",
+   "topic": "Conditionals",
+   "question": "Had I known your address, I ______ you a letter.",
+   "options": [
+    "will write",
+    "would write",
+    "would have written",
+    "had written"
+   ],
+   "correctAnswer": 2,
+   "explanation": "‘If I had known’-এর inversion রূপ, তাই third conditional।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "mixed",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "English",
+   "collection": "English — Grammar, Vocabulary and Reading",
+   "chapter": "Grammar: Verbs and Agreement",
+   "topic": "Conditionals",
+   "question": "You cannot succeed ______ you work hard.",
+   "options": [
+    "unless",
+    "because",
+    "until",
+    "if"
+   ],
+   "correctAnswer": 0,
+   "explanation": "unless অর্থ if not। এরপর আর not বসে না।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "mixed",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "English",
+   "collection": "English — Grammar, Vocabulary and Reading",
+   "chapter": "Grammar: Verbs and Agreement",
+   "topic": "Causative verbs",
+   "question": "I had my hair ______ yesterday.",
+   "options": [
+    "to be cut",
+    "to cut",
+    "cutting",
+    "cut"
+   ],
+   "correctAnswer": 3,
+   "explanation": "have + object (বস্তু) + past participle; cut-এর past participle-ও cut।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "mixed",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "English",
+   "collection": "English — Grammar, Vocabulary and Reading",
+   "chapter": "Grammar: Verbs and Agreement",
+   "topic": "Causative verbs",
+   "question": "The teacher made the boys ______ the poem again.",
+   "options": [
+    "to recite",
+    "recite",
+    "reciting",
+    "recited"
+   ],
+   "correctAnswer": 1,
+   "explanation": "make + person + base form, অর্থাৎ to ছাড়া infinitive।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "mixed",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "English",
+   "collection": "English — Grammar, Vocabulary and Reading",
+   "chapter": "Grammar: Verbs and Agreement",
+   "topic": "Gerund and infinitive",
+   "question": "Would you mind ______ the window?",
+   "options": [
+    "opening",
+    "opened",
+    "open",
+    "to open"
+   ],
+   "correctAnswer": 0,
+   "explanation": "mind-এর পর gerund বসে।",
+   "difficulty": "easy",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "mixed",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "English",
+   "collection": "English — Grammar, Vocabulary and Reading",
+   "chapter": "Grammar: Verbs and Agreement",
+   "topic": "Gerund and infinitive",
+   "question": "I am looking forward to ______ you soon.",
+   "options": [
+    "meet",
+    "be meeting",
+    "meeting",
+    "met"
+   ],
+   "correctAnswer": 2,
+   "explanation": "এখানে to একটি preposition, তাই এরপর gerund।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "mixed",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "English",
+   "collection": "English — Grammar, Vocabulary and Reading",
+   "chapter": "Grammar: Verbs and Agreement",
+   "topic": "Gerund and infinitive",
+   "question": "He is used to ______ late at night.",
+   "options": [
+    "studied",
+    "studies",
+    "study",
+    "studying"
+   ],
+   "correctAnswer": 3,
+   "explanation": "be used to অর্থ অভ্যস্ত; এরপর gerund বা noun বসে।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "mixed",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "English",
+   "collection": "English — Grammar, Vocabulary and Reading",
+   "chapter": "Grammar: Verbs and Agreement",
+   "topic": "Gerund and infinitive",
+   "question": "He decided ______ the job offer.",
+   "options": [
+    "accept",
+    "to accept",
+    "accepted",
+    "accepting"
+   ],
+   "correctAnswer": 1,
+   "explanation": "decide-এর পর to-infinitive বসে।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "mixed",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "English",
+   "collection": "English — Grammar, Vocabulary and Reading",
+   "chapter": "Grammar: Verbs and Agreement",
+   "topic": "Verb forms",
+   "question": "The boy was found ______ on the grass.",
+   "options": [
+    "laying",
+    "laid",
+    "lying",
+    "lieing"
+   ],
+   "correctAnswer": 2,
+   "explanation": "lie (শোয়া) থেকে lying। lay অর্থ রাখা বা ডিম পাড়া।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "mixed",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "English",
+   "collection": "English — Grammar, Vocabulary and Reading",
+   "chapter": "Grammar: Verbs and Agreement",
+   "topic": "Verb forms",
+   "question": "The picture was ______ on the wall.",
+   "options": [
+    "hang",
+    "hanged",
+    "hanging",
+    "hung"
+   ],
+   "correctAnswer": 3,
+   "explanation": "বস্তু ঝোলানো অর্থে past participle hung; ফাঁসি দেওয়া অর্থে hanged।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "mixed",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "English",
+   "collection": "English — Grammar, Vocabulary and Reading",
+   "chapter": "Grammar: Verbs and Agreement",
+   "topic": "Subjunctive",
+   "question": "The doctor suggested that he ______ smoking.",
+   "options": [
+    "give up",
+    "gave up",
+    "gives up",
+    "has given up"
+   ],
+   "correctAnswer": 0,
+   "explanation": "suggest, recommend, demand + that-এর পর subject যা-ই হোক, verb-এর base form বসে।",
+   "difficulty": "hard",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "mixed",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "English",
+   "collection": "English — Grammar, Vocabulary and Reading",
+   "chapter": "Grammar: Verbs and Agreement",
+   "topic": "Modals",
+   "question": "You ______ have told me earlier; I could have helped you.",
+   "options": [
+    "can",
+    "should",
+    "will",
+    "must"
+   ],
+   "correctAnswer": 1,
+   "explanation": "should have + past participle অতীতে করা উচিত ছিল কিন্তু হয়নি বোঝায়।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "mixed",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "English",
+   "collection": "English — Grammar, Vocabulary and Reading",
+   "chapter": "Grammar: Parts of Speech and Structure",
+   "topic": "Parts of speech",
+   "question": "What is the noun form of ‘poor’?",
+   "options": [
+    "impoverish",
+    "poorly",
+    "poorish",
+    "poverty"
+   ],
+   "correctAnswer": 3,
+   "explanation": "poorly adverb, impoverish verb।",
+   "difficulty": "easy",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "mixed",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "English",
+   "collection": "English — Grammar, Vocabulary and Reading",
+   "chapter": "Grammar: Parts of Speech and Structure",
+   "topic": "Parts of speech",
+   "question": "In ‘He walked homeward’, the word ‘homeward’ is ______ .",
+   "options": [
+    "a noun",
+    "an adverb",
+    "an adjective",
+    "a preposition"
+   ],
+   "correctAnswer": 1,
+   "explanation": "walked verb-এর দিক বোঝাচ্ছে, তাই adverb।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "mixed",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "English",
+   "collection": "English — Grammar, Vocabulary and Reading",
+   "chapter": "Grammar: Parts of Speech and Structure",
+   "topic": "Parts of speech",
+   "question": "What is the verb form of ‘beauty’?",
+   "options": [
+    "beauteous",
+    "beautifully",
+    "beautify",
+    "beautiful"
+   ],
+   "correctAnswer": 2,
+   "explanation": "beautiful ও beauteous adjective, beautifully adverb।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "mixed",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "English",
+   "collection": "English — Grammar, Vocabulary and Reading",
+   "chapter": "Grammar: Parts of Speech and Structure",
+   "topic": "Parts of speech",
+   "question": "In ‘He is a fast runner’, the word ‘fast’ is ______ .",
+   "options": [
+    "an adjective",
+    "an adverb",
+    "a noun",
+    "a verb"
+   ],
+   "correctAnswer": 0,
+   "explanation": "runner noun-কে বিশেষিত করছে। ‘He runs fast’-এ fast হতো adverb।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "mixed",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "English",
+   "collection": "English — Grammar, Vocabulary and Reading",
+   "chapter": "Grammar: Parts of Speech and Structure",
+   "topic": "Parts of speech",
+   "question": "Choose the adjective form of ‘courage’.",
+   "options": [
+    "courageously",
+    "encouragement",
+    "courageous",
+    "encourage"
+   ],
+   "correctAnswer": 2,
+   "explanation": "encourage verb, encouragement noun, courageously adverb।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "mixed",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "English",
+   "collection": "English — Grammar, Vocabulary and Reading",
+   "chapter": "Grammar: Parts of Speech and Structure",
+   "topic": "Articles",
+   "question": "He is ______ honest man.",
+   "options": [
+    "an",
+    "a",
+    "the",
+    "no article"
+   ],
+   "correctAnswer": 0,
+   "explanation": "honest-এর h অনুচ্চারিত, উচ্চারণ স্বরধ্বনি দিয়ে শুরু।",
+   "difficulty": "easy",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "mixed",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "English",
+   "collection": "English — Grammar, Vocabulary and Reading",
+   "chapter": "Grammar: Parts of Speech and Structure",
+   "topic": "Articles",
+   "question": "He studies at ______ university in Dhaka.",
+   "options": [
+    "an",
+    "a",
+    "some",
+    "no article"
+   ],
+   "correctAnswer": 1,
+   "explanation": "university-এর শুরুর উচ্চারণ ‘ইউ’ ব্যঞ্জনধ্বনির মতো, তাই a।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "mixed",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "English",
+   "collection": "English — Grammar, Vocabulary and Reading",
+   "chapter": "Grammar: Parts of Speech and Structure",
+   "topic": "Articles",
+   "question": "______ Padma is a mighty river.",
+   "options": [
+    "An",
+    "A",
+    "No article",
+    "The"
+   ],
+   "correctAnswer": 3,
+   "explanation": "নদীর নামের আগে the বসে।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "mixed",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "English",
+   "collection": "English — Grammar, Vocabulary and Reading",
+   "chapter": "Grammar: Parts of Speech and Structure",
+   "topic": "Degree",
+   "question": "Which sentence means the same as ‘Dhaka is the largest city in Bangladesh’?",
+   "options": [
+    "No other city in Bangladesh is as large as Dhaka.",
+    "Dhaka is one of the largest cities in Bangladesh.",
+    "Dhaka is larger than most cities in Bangladesh.",
+    "Very few cities in Bangladesh are as large as Dhaka."
+   ],
+   "correctAnswer": 0,
+   "explanation": "the largest-এর positive রূপ: No other + singular noun + as ... as। অন্য বাক্যগুলোতে Dhaka একমাত্র বৃহত্তম থাকে না।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "mixed",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "English",
+   "collection": "English — Grammar, Vocabulary and Reading",
+   "chapter": "Grammar: Parts of Speech and Structure",
+   "topic": "Degree",
+   "question": "This cloth is superior ______ that.",
+   "options": [
+    "from",
+    "over",
+    "than",
+    "to"
+   ],
+   "correctAnswer": 3,
+   "explanation": "superior, inferior, senior, junior, prior-এর পর to বসে।",
+   "difficulty": "easy",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "mixed",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "English",
+   "collection": "English — Grammar, Vocabulary and Reading",
+   "chapter": "Grammar: Parts of Speech and Structure",
+   "topic": "Quantifiers",
+   "question": "There is ______ milk in the jug, so we cannot make tea.",
+   "options": [
+    "few",
+    "little",
+    "a few",
+    "a little"
+   ],
+   "correctAnswer": 1,
+   "explanation": "milk uncountable; little অর্থ প্রায় নেই, a little অর্থ সামান্য আছে।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "mixed",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "English",
+   "collection": "English — Grammar, Vocabulary and Reading",
+   "chapter": "Grammar: Parts of Speech and Structure",
+   "topic": "Clauses",
+   "question": "‘I know where he lives.’ The part ‘where he lives’ is ______ .",
+   "options": [
+    "a principal clause",
+    "an adjective clause",
+    "a noun clause",
+    "an adverbial clause"
+   ],
+   "correctAnswer": 2,
+   "explanation": "know verb-এর object হিসেবে বসেছে, তাই noun clause।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "mixed",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "English",
+   "collection": "English — Grammar, Vocabulary and Reading",
+   "chapter": "Grammar: Parts of Speech and Structure",
+   "topic": "Clauses",
+   "question": "‘This is the house where I was born.’ Here ‘where I was born’ is ______ .",
+   "options": [
+    "an adverbial clause",
+    "a noun clause",
+    "an adjective clause",
+    "an independent clause"
+   ],
+   "correctAnswer": 2,
+   "explanation": "house noun-কে বিশেষিত করছে, তাই adjective বা relative clause।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "mixed",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "English",
+   "collection": "English — Grammar, Vocabulary and Reading",
+   "chapter": "Grammar: Parts of Speech and Structure",
+   "topic": "Relative pronouns",
+   "question": "The man ______ car was stolen went to the police.",
+   "options": [
+    "whom",
+    "whose",
+    "who",
+    "which"
+   ],
+   "correctAnswer": 1,
+   "explanation": "মালিকানা বোঝাতে whose।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "mixed",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "English",
+   "collection": "English — Grammar, Vocabulary and Reading",
+   "chapter": "Grammar: Parts of Speech and Structure",
+   "topic": "Tag questions",
+   "question": "Let us go out for a walk, ______ ?",
+   "options": [
+    "shall we",
+    "don’t we",
+    "do we",
+    "will you"
+   ],
+   "correctAnswer": 0,
+   "explanation": "Let us দিয়ে প্রস্তাব করলে tag হয় shall we।",
+   "difficulty": "easy",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "mixed",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "English",
+   "collection": "English — Grammar, Vocabulary and Reading",
+   "chapter": "Grammar: Parts of Speech and Structure",
+   "topic": "Tag questions",
+   "question": "He hardly speaks in class, ______ ?",
+   "options": [
+    "doesn’t he",
+    "isn’t he",
+    "is he",
+    "does he"
+   ],
+   "correctAnswer": 3,
+   "explanation": "hardly negative অর্থ দেয়, তাই tag positive হবে।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "mixed",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "English",
+   "collection": "English — Grammar, Vocabulary and Reading",
+   "chapter": "Grammar: Parts of Speech and Structure",
+   "topic": "Tag questions",
+   "question": "Everybody hates a liar, ______ ?",
+   "options": [
+    "don’t they",
+    "doesn’t he",
+    "isn’t it",
+    "do they"
+   ],
+   "correctAnswer": 0,
+   "explanation": "everybody, everyone, somebody-এর tag-এ they বসে।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "mixed",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "English",
+   "collection": "English — Grammar, Vocabulary and Reading",
+   "chapter": "Grammar: Parts of Speech and Structure",
+   "topic": "Inversion",
+   "question": "No sooner had the bell rung ______ the students left the room.",
+   "options": [
+    "when",
+    "then",
+    "than",
+    "before"
+   ],
+   "correctAnswer": 2,
+   "explanation": "No sooner ... than এবং Hardly/Scarcely ... when একসঙ্গে বসে।",
+   "difficulty": "hard",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "mixed",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "English",
+   "collection": "English — Grammar, Vocabulary and Reading",
+   "chapter": "Grammar: Parts of Speech and Structure",
+   "topic": "Question words",
+   "question": "______ do you go to the library? — Twice a week.",
+   "options": [
+    "How far",
+    "How long",
+    "How much",
+    "How often"
+   ],
+   "correctAnswer": 3,
+   "explanation": "কতবার বা পুনরাবৃত্তির হার জানতে How often।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "mixed",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "English",
+   "collection": "English — Grammar, Vocabulary and Reading",
+   "chapter": "Grammar: Transformation",
+   "topic": "Voice",
+   "question": "Choose the passive form of ‘Who wrote this book?’",
+   "options": [
+    "By who was this book written?",
+    "By whom was this book written?",
+    "By whom this book was written?",
+    "Whom was this book written?"
+   ],
+   "correctAnswer": 1,
+   "explanation": "Who-এর passive রূপ By whom, এরপর auxiliary verb আগে বসে।",
+   "difficulty": "easy",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "mixed",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "English",
+   "collection": "English — Grammar, Vocabulary and Reading",
+   "chapter": "Grammar: Transformation",
+   "topic": "Voice",
+   "question": "Choose the passive form of ‘Do the work.’",
+   "options": [
+    "The work is done.",
+    "The work should do.",
+    "Let the work done.",
+    "Let the work be done."
+   ],
+   "correctAnswer": 3,
+   "explanation": "Imperative-এর passive: Let + object + be + past participle।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "mixed",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "English",
+   "collection": "English — Grammar, Vocabulary and Reading",
+   "chapter": "Grammar: Transformation",
+   "topic": "Voice",
+   "question": "Choose the passive form of ‘They are building a bridge.’",
+   "options": [
+    "A bridge is being built by them.",
+    "A bridge is built by them.",
+    "A bridge has been built by them.",
+    "A bridge was being built by them."
+   ],
+   "correctAnswer": 0,
+   "explanation": "Present continuous-এর passive: am/is/are + being + past participle।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "mixed",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "English",
+   "collection": "English — Grammar, Vocabulary and Reading",
+   "chapter": "Grammar: Transformation",
+   "topic": "Voice",
+   "question": "Choose the active form of ‘He was laughed at by all.’",
+   "options": [
+    "All were laughing at him.",
+    "All laugh at him.",
+    "All laughed at him.",
+    "All laughed him."
+   ],
+   "correctAnswer": 2,
+   "explanation": "laugh at group verb, তাই at থেকে যাবে এবং tense past indefinite।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "mixed",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "English",
+   "collection": "English — Grammar, Vocabulary and Reading",
+   "chapter": "Grammar: Transformation",
+   "topic": "Narration",
+   "question": "He said, “I am ill.” The indirect form is ______ .",
+   "options": [
+    "He told that he was ill.",
+    "He said that he was ill.",
+    "He said that he is ill.",
+    "He said that I was ill."
+   ],
+   "correctAnswer": 1,
+   "explanation": "Reporting verb past হলে am বদলে was হয়, I বদলে he হয়। told-এর পর object লাগে।",
+   "difficulty": "easy",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "mixed",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "English",
+   "collection": "English — Grammar, Vocabulary and Reading",
+   "chapter": "Grammar: Transformation",
+   "topic": "Narration",
+   "question": "Rina said to me, “Where do you live?” The indirect form is ______ .",
+   "options": [
+    "Rina told me that where I lived.",
+    "Rina asked me where do I live.",
+    "Rina asked me where I lived.",
+    "Rina asked me where did I live."
+   ],
+   "correctAnswer": 2,
+   "explanation": "Indirect question-এ subject আগে বসে এবং do/did থাকে না।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "mixed",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "English",
+   "collection": "English — Grammar, Vocabulary and Reading",
+   "chapter": "Grammar: Transformation",
+   "topic": "Narration",
+   "question": "The teacher said, “The earth moves round the sun.” The indirect form is ______ .",
+   "options": [
+    "The teacher said that the earth moved round the sun.",
+    "The teacher said that the earth moves round the sun.",
+    "The teacher told that the earth is moving round the sun.",
+    "The teacher said that the earth had moved round the sun."
+   ],
+   "correctAnswer": 1,
+   "explanation": "চিরন্তন সত্যে tense বদলায় না।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "mixed",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "English",
+   "collection": "English — Grammar, Vocabulary and Reading",
+   "chapter": "Grammar: Transformation",
+   "topic": "Narration",
+   "question": "He said to me, “Please help me.” The indirect form is ______ .",
+   "options": [
+    "He requested me to help him.",
+    "He ordered me to help him.",
+    "He said me to help him.",
+    "He requested me that I help me."
+   ],
+   "correctAnswer": 0,
+   "explanation": "Please থাকলে requested + object + to-infinitive।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "mixed",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "English",
+   "collection": "English — Grammar, Vocabulary and Reading",
+   "chapter": "Grammar: Transformation",
+   "topic": "Sentence transformation",
+   "question": "Choose the simple form of ‘As he was ill, he could not attend.’",
+   "options": [
+    "He was ill and could not attend.",
+    "He was so ill that he could not attend.",
+    "He could not attend because he was ill.",
+    "Being ill, he could not attend."
+   ],
+   "correctAnswer": 3,
+   "explanation": "Simple sentence-এ একটি finite verb থাকে। অন্যগুলোতে দুটি করে আছে।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "mixed",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "English",
+   "collection": "English — Grammar, Vocabulary and Reading",
+   "chapter": "Grammar: Transformation",
+   "topic": "Sentence transformation",
+   "question": "‘He is too weak to walk.’ means ______ .",
+   "options": [
+    "He is very weak, so he walks slowly.",
+    "He is so weak that he cannot walk.",
+    "He is weak but he walks.",
+    "He is so weak that he can walk."
+   ],
+   "correctAnswer": 1,
+   "explanation": "too ... to = so ... that ... cannot।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "mixed",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "English",
+   "collection": "English — Grammar, Vocabulary and Reading",
+   "chapter": "Grammar: Transformation",
+   "topic": "Sentence transformation",
+   "question": "Choose the negative sentence that keeps the meaning of ‘Everyone loves flowers.’",
+   "options": [
+    "There is no one who does not love flowers.",
+    "No one loves flowers.",
+    "Not everyone loves flowers.",
+    "Everyone does not love flowers."
+   ],
+   "correctAnswer": 0,
+   "explanation": "দুটি negative মিলে মূল affirmative অর্থ রক্ষা করে।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "mixed",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "English",
+   "collection": "English — Grammar, Vocabulary and Reading",
+   "chapter": "Grammar: Transformation",
+   "topic": "Sentence transformation",
+   "question": "The exclamatory form of ‘It is a very beautiful garden’ is ______ .",
+   "options": [
+    "How a beautiful garden it is!",
+    "What beautiful garden is it!",
+    "How beautiful garden it is!",
+    "What a beautiful garden it is!"
+   ],
+   "correctAnswer": 3,
+   "explanation": "What a + adjective + noun + subject + verb।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "mixed",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "English",
+   "collection": "English — Grammar, Vocabulary and Reading",
+   "chapter": "Grammar: Transformation",
+   "topic": "Sentence correction",
+   "question": "Which sentence uses the word ‘cousin’ correctly?",
+   "options": [
+    "He is my cousin’s brother-like.",
+    "He is cousin of me brother.",
+    "He is my cousin.",
+    "He is my cousin brother."
+   ],
+   "correctAnswer": 2,
+   "explanation": "ইংরেজিতে cousin ছেলেমেয়ে উভয়কে বোঝায়; cousin brother ভুল।",
+   "difficulty": "easy",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "mixed",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "English",
+   "collection": "English — Grammar, Vocabulary and Reading",
+   "chapter": "Grammar: Transformation",
+   "topic": "Sentence correction",
+   "question": "Which sentence is correct?",
+   "options": [
+    "I prefer tea than coffee.",
+    "I more prefer tea to coffee.",
+    "I prefer tea over than coffee.",
+    "I prefer tea to coffee."
+   ],
+   "correctAnswer": 3,
+   "explanation": "prefer-এর পর to বসে, than বা more বসে না।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "mixed",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "English",
+   "collection": "English — Grammar, Vocabulary and Reading",
+   "chapter": "Grammar: Transformation",
+   "topic": "Sentence correction",
+   "question": "Which of the following sentences is correct?",
+   "options": [
+    "She gave me many advice.",
+    "She gave me some good advices.",
+    "She gave me some good advice.",
+    "She gave me a good advice."
+   ],
+   "correctAnswer": 2,
+   "explanation": "advice uncountable noun, তাই a, many বা plural -s হয় না।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "mixed",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "English",
+   "collection": "English — Grammar, Vocabulary and Reading",
+   "chapter": "Grammar: Transformation",
+   "topic": "Sentence correction",
+   "question": "Identify the correct sentence.",
+   "options": [
+    "He entered the room.",
+    "He entered into the room.",
+    "He entered to the room.",
+    "He entered in the room."
+   ],
+   "correctAnswer": 0,
+   "explanation": "কোনো স্থানে প্রবেশ অর্থে enter-এর পর preposition লাগে না।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "mixed",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "English",
+   "collection": "English — Grammar, Vocabulary and Reading",
+   "chapter": "Grammar: Transformation",
+   "topic": "Sentence correction",
+   "question": "Which sentence has a correctly placed modifier?",
+   "options": [
+    "Walking along the road, a snake was seen.",
+    "Walking along the road, I saw a snake.",
+    "Walking along the road, it was a snake.",
+    "Walking along the road, a snake bit him."
+   ],
+   "correctAnswer": 1,
+   "explanation": "Participle phrase-এর কর্তা প্রধান বাক্যের subject হতে হবে; হাঁটছিল I, snake নয়।",
+   "difficulty": "hard",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "mixed",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "English",
+   "collection": "English — Grammar, Vocabulary and Reading",
+   "chapter": "Prepositions, Phrases and Idioms",
+   "topic": "Prepositions",
+   "question": "He is good ______ mathematics.",
+   "options": [
+    "with",
+    "at",
+    "on",
+    "in"
+   ],
+   "correctAnswer": 1,
+   "explanation": "দক্ষতা বোঝাতে good at।",
+   "difficulty": "easy",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "mixed",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "English",
+   "collection": "English — Grammar, Vocabulary and Reading",
+   "chapter": "Prepositions, Phrases and Idioms",
+   "topic": "Prepositions",
+   "question": "She was born ______ 16 December 2008.",
+   "options": [
+    "at",
+    "by",
+    "on",
+    "in"
+   ],
+   "correctAnswer": 2,
+   "explanation": "নির্দিষ্ট তারিখের আগে on।",
+   "difficulty": "easy",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "mixed",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "English",
+   "collection": "English — Grammar, Vocabulary and Reading",
+   "chapter": "Prepositions, Phrases and Idioms",
+   "topic": "Prepositions",
+   "question": "He is addicted ______ smoking.",
+   "options": [
+    "with",
+    "of",
+    "in",
+    "to"
+   ],
+   "correctAnswer": 3,
+   "explanation": "addicted to অর্থ আসক্ত।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "mixed",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "English",
+   "collection": "English — Grammar, Vocabulary and Reading",
+   "chapter": "Prepositions, Phrases and Idioms",
+   "topic": "Prepositions",
+   "question": "He died ______ malaria.",
+   "options": [
+    "of",
+    "by",
+    "for",
+    "with"
+   ],
+   "correctAnswer": 0,
+   "explanation": "রোগে মৃত্যু হলে die of।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "mixed",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "English",
+   "collection": "English — Grammar, Vocabulary and Reading",
+   "chapter": "Prepositions, Phrases and Idioms",
+   "topic": "Prepositions",
+   "question": "The old man is blind ______ one eye.",
+   "options": [
+    "of",
+    "with",
+    "to",
+    "in"
+   ],
+   "correctAnswer": 3,
+   "explanation": "blind in one eye = এক চোখে অন্ধ; blind to = কোনো দোষ দেখতে না পাওয়া।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "mixed",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "English",
+   "collection": "English — Grammar, Vocabulary and Reading",
+   "chapter": "Prepositions, Phrases and Idioms",
+   "topic": "Prepositions",
+   "question": "I congratulated him ______ his success.",
+   "options": [
+    "for",
+    "on",
+    "at",
+    "with"
+   ],
+   "correctAnswer": 1,
+   "explanation": "congratulate someone on something।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "mixed",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "English",
+   "collection": "English — Grammar, Vocabulary and Reading",
+   "chapter": "Prepositions, Phrases and Idioms",
+   "topic": "Prepositions",
+   "question": "Children should abstain ______ junk food.",
+   "options": [
+    "from",
+    "with",
+    "of",
+    "to"
+   ],
+   "correctAnswer": 0,
+   "explanation": "abstain from অর্থ বিরত থাকা।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "mixed",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "English",
+   "collection": "English — Grammar, Vocabulary and Reading",
+   "chapter": "Prepositions, Phrases and Idioms",
+   "topic": "Prepositions",
+   "question": "This place is famous ______ its tea gardens.",
+   "options": [
+    "by",
+    "with",
+    "for",
+    "of"
+   ],
+   "correctAnswer": 2,
+   "explanation": "famous for = কোনো কিছুর জন্য বিখ্যাত।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "mixed",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "English",
+   "collection": "English — Grammar, Vocabulary and Reading",
+   "chapter": "Prepositions, Phrases and Idioms",
+   "topic": "Prepositions",
+   "question": "He takes pride ______ his honesty.",
+   "options": [
+    "of",
+    "in",
+    "on",
+    "for"
+   ],
+   "correctAnswer": 1,
+   "explanation": "take pride in, কিন্তু be proud of।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "mixed",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "English",
+   "collection": "English — Grammar, Vocabulary and Reading",
+   "chapter": "Prepositions, Phrases and Idioms",
+   "topic": "Prepositions",
+   "question": "Divide the mangoes ______ the two sisters.",
+   "options": [
+    "within",
+    "into",
+    "among",
+    "between"
+   ],
+   "correctAnswer": 3,
+   "explanation": "সাধারণত দুজনের মধ্যে between, দুইয়ের বেশি হলে among।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "mixed",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "English",
+   "collection": "English — Grammar, Vocabulary and Reading",
+   "chapter": "Prepositions, Phrases and Idioms",
+   "topic": "Prepositions",
+   "question": "He is averse ______ hard work.",
+   "options": [
+    "for",
+    "from",
+    "to",
+    "with"
+   ],
+   "correctAnswer": 2,
+   "explanation": "averse to অর্থ বিমুখ।",
+   "difficulty": "hard",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "mixed",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "English",
+   "collection": "English — Grammar, Vocabulary and Reading",
+   "chapter": "Prepositions, Phrases and Idioms",
+   "topic": "Phrasal verbs",
+   "question": "‘Put off’ means ______ .",
+   "options": [
+    "postpone",
+    "remove",
+    "extinguish",
+    "wear"
+   ],
+   "correctAnswer": 0,
+   "explanation": "put on পরা, put out নেভানো।",
+   "difficulty": "easy",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "mixed",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "English",
+   "collection": "English — Grammar, Vocabulary and Reading",
+   "chapter": "Prepositions, Phrases and Idioms",
+   "topic": "Phrasal verbs",
+   "question": "We must not give ______ our efforts.",
+   "options": [
+    "in",
+    "away",
+    "up",
+    "off"
+   ],
+   "correctAnswer": 2,
+   "explanation": "give up ছেড়ে দেওয়া, give in হার মানা, give away বিলিয়ে দেওয়া।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "mixed",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "English",
+   "collection": "English — Grammar, Vocabulary and Reading",
+   "chapter": "Prepositions, Phrases and Idioms",
+   "topic": "Phrasal verbs",
+   "question": "I cannot put up ______ such rude behaviour.",
+   "options": [
+    "with",
+    "to",
+    "at",
+    "by"
+   ],
+   "correctAnswer": 0,
+   "explanation": "put up with অর্থ সহ্য করা।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "mixed",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "English",
+   "collection": "English — Grammar, Vocabulary and Reading",
+   "chapter": "Prepositions, Phrases and Idioms",
+   "topic": "Phrasal verbs",
+   "question": "The meeting was called ______ because of the storm.",
+   "options": [
+    "on",
+    "off",
+    "out",
+    "for"
+   ],
+   "correctAnswer": 1,
+   "explanation": "call off বাতিল করা।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "mixed",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "English",
+   "collection": "English — Grammar, Vocabulary and Reading",
+   "chapter": "Prepositions, Phrases and Idioms",
+   "topic": "Phrasal verbs",
+   "question": "She takes ______ her mother in looks.",
+   "options": [
+    "in",
+    "over",
+    "off",
+    "after"
+   ],
+   "correctAnswer": 3,
+   "explanation": "take after অর্থ সদৃশ হওয়া।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "mixed",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "English",
+   "collection": "English — Grammar, Vocabulary and Reading",
+   "chapter": "Prepositions, Phrases and Idioms",
+   "topic": "Phrasal verbs",
+   "question": "‘Look down on’ means ______ .",
+   "options": [
+    "despise",
+    "search",
+    "examine",
+    "respect"
+   ],
+   "correctAnswer": 0,
+   "explanation": "look down on ঘৃণা বা অবজ্ঞা করা; look up to শ্রদ্ধা করা।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "mixed",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "English",
+   "collection": "English — Grammar, Vocabulary and Reading",
+   "chapter": "Prepositions, Phrases and Idioms",
+   "topic": "Idioms",
+   "question": "‘Once in a blue moon’ means ______ .",
+   "options": [
+    "very quickly",
+    "at night",
+    "very rarely",
+    "every month"
+   ],
+   "correctAnswer": 2,
+   "explanation": "খুব কদাচিৎ অর্থে ব্যবহৃত হয়।",
+   "difficulty": "easy",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "mixed",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "English",
+   "collection": "English — Grammar, Vocabulary and Reading",
+   "chapter": "Prepositions, Phrases and Idioms",
+   "topic": "Idioms",
+   "question": "‘Bread and butter’ means ______ .",
+   "options": [
+    "breakfast",
+    "livelihood",
+    "luxury",
+    "friendship"
+   ],
+   "correctAnswer": 1,
+   "explanation": "জীবিকা অর্থে ব্যবহৃত হয়।",
+   "difficulty": "easy",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "mixed",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "English",
+   "collection": "English — Grammar, Vocabulary and Reading",
+   "chapter": "Prepositions, Phrases and Idioms",
+   "topic": "Idioms",
+   "question": "‘A white elephant’ means ______ .",
+   "options": [
+    "a rare animal",
+    "a powerful leader",
+    "a peaceful symbol",
+    "a costly but useless possession"
+   ],
+   "correctAnswer": 3,
+   "explanation": "রক্ষণাবেক্ষণে ব্যয়বহুল কিন্তু কাজে লাগে না এমন সম্পদ।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "mixed",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "English",
+   "collection": "English — Grammar, Vocabulary and Reading",
+   "chapter": "Prepositions, Phrases and Idioms",
+   "topic": "Idioms",
+   "question": "‘To kick the bucket’ means ______ .",
+   "options": [
+    "to die",
+    "to waste water",
+    "to play football",
+    "to get angry"
+   ],
+   "correctAnswer": 0,
+   "explanation": "মারা যাওয়া অর্থে অনানুষ্ঠানিক idiom।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "mixed",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "English",
+   "collection": "English — Grammar, Vocabulary and Reading",
+   "chapter": "Prepositions, Phrases and Idioms",
+   "topic": "Idioms",
+   "question": "‘Red tape’ refers to ______ .",
+   "options": [
+    "a costly gift",
+    "a ceremonial opening",
+    "excessive official formality",
+    "a danger signal"
+   ],
+   "correctAnswer": 2,
+   "explanation": "আমলাতান্ত্রিক জটিলতা বা দীর্ঘসূত্রতা।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "mixed",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "English",
+   "collection": "English — Grammar, Vocabulary and Reading",
+   "chapter": "Prepositions, Phrases and Idioms",
+   "topic": "Idioms",
+   "question": "‘To burn the midnight oil’ means ______ .",
+   "options": [
+    "to sleep early",
+    "to waste money",
+    "to set a fire",
+    "to study or work late into the night"
+   ],
+   "correctAnswer": 3,
+   "explanation": "গভীর রাত পর্যন্ত পড়া বা কাজ করা।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "mixed",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "English",
+   "collection": "English — Grammar, Vocabulary and Reading",
+   "chapter": "Prepositions, Phrases and Idioms",
+   "topic": "Idioms",
+   "question": "‘At a stone’s throw’ means ______ .",
+   "options": [
+    "in danger",
+    "very near",
+    "very far",
+    "by force"
+   ],
+   "correctAnswer": 1,
+   "explanation": "খুব কাছে বোঝাতে ব্যবহৃত।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "mixed",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "English",
+   "collection": "English — Grammar, Vocabulary and Reading",
+   "chapter": "Prepositions, Phrases and Idioms",
+   "topic": "Idioms",
+   "question": "‘To bury the hatchet’ means ______ .",
+   "options": [
+    "to work secretly",
+    "to make peace",
+    "to start a quarrel",
+    "to hide a weapon"
+   ],
+   "correctAnswer": 1,
+   "explanation": "বিবাদ মিটিয়ে ফেলা।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "mixed",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "English",
+   "collection": "English — Grammar, Vocabulary and Reading",
+   "chapter": "Prepositions, Phrases and Idioms",
+   "topic": "Proverbs",
+   "question": "Choose the correct English of ‘অতি সন্ন্যাসীতে গাজন নষ্ট’।",
+   "options": [
+    "A bad workman quarrels with his tools.",
+    "Many hands make light work.",
+    "Too many cooks spoil the broth.",
+    "All that glitters is not gold."
+   ],
+   "correctAnswer": 2,
+   "explanation": "বেশি লোক একই কাজে হাত দিলে কাজ নষ্ট হয়, এই অর্থ।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "mixed",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "English",
+   "collection": "English — Grammar, Vocabulary and Reading",
+   "chapter": "Prepositions, Phrases and Idioms",
+   "topic": "Foreign phrases",
+   "question": "‘Bona fide’ means ______ .",
+   "options": [
+    "temporary",
+    "in secret",
+    "for example",
+    "genuine"
+   ],
+   "correctAnswer": 3,
+   "explanation": "লাতিন শব্দবন্ধ; অর্থ প্রকৃত বা সরল বিশ্বাসে।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "mixed",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "English",
+   "collection": "English — Grammar, Vocabulary and Reading",
+   "chapter": "Prepositions, Phrases and Idioms",
+   "topic": "Foreign phrases",
+   "question": "‘Ad hoc’ means ______ .",
+   "options": [
+    "for a particular purpose",
+    "for ever",
+    "in addition",
+    "by heart"
+   ],
+   "correctAnswer": 0,
+   "explanation": "বিশেষ প্রয়োজনে বা সাময়িকভাবে গঠিত।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "mixed",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "English",
+   "collection": "English — Grammar, Vocabulary and Reading",
+   "chapter": "Vocabulary",
+   "topic": "Synonyms",
+   "question": "The synonym of ‘abandon’ is ______ .",
+   "options": [
+    "forsake",
+    "adopt",
+    "welcome",
+    "retain"
+   ],
+   "correctAnswer": 0,
+   "explanation": "abandon ও forsake দুটির অর্থ পরিত্যাগ করা।",
+   "difficulty": "easy",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "mixed",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "English",
+   "collection": "English — Grammar, Vocabulary and Reading",
+   "chapter": "Vocabulary",
+   "topic": "Synonyms",
+   "question": "The synonym of ‘candid’ is ______ .",
+   "options": [
+    "secretive",
+    "cunning",
+    "sweet",
+    "frank"
+   ],
+   "correctAnswer": 3,
+   "explanation": "candid অর্থ অকপট।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "mixed",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "English",
+   "collection": "English — Grammar, Vocabulary and Reading",
+   "chapter": "Vocabulary",
+   "topic": "Synonyms",
+   "question": "The synonym of ‘diligent’ is ______ .",
+   "options": [
+    "idle",
+    "delicate",
+    "industrious",
+    "intelligent"
+   ],
+   "correctAnswer": 2,
+   "explanation": "diligent অর্থ পরিশ্রমী।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "mixed",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "English",
+   "collection": "English — Grammar, Vocabulary and Reading",
+   "chapter": "Vocabulary",
+   "topic": "Synonyms",
+   "question": "The synonym of ‘mitigate’ is ______ .",
+   "options": [
+    "aggravate",
+    "alleviate",
+    "migrate",
+    "imitate"
+   ],
+   "correctAnswer": 1,
+   "explanation": "mitigate অর্থ তীব্রতা কমানো; aggravate বিপরীত।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "mixed",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "English",
+   "collection": "English — Grammar, Vocabulary and Reading",
+   "chapter": "Vocabulary",
+   "topic": "Synonyms",
+   "question": "The synonym of ‘ephemeral’ is ______ .",
+   "options": [
+    "everlasting",
+    "heavenly",
+    "short-lived",
+    "feminine"
+   ],
+   "correctAnswer": 2,
+   "explanation": "ephemeral অর্থ ক্ষণস্থায়ী।",
+   "difficulty": "hard",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "mixed",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "English",
+   "collection": "English — Grammar, Vocabulary and Reading",
+   "chapter": "Vocabulary",
+   "topic": "Synonyms",
+   "question": "The synonym of ‘obsolete’ is ______ .",
+   "options": [
+    "modern",
+    "outdated",
+    "absolute",
+    "obstinate"
+   ],
+   "correctAnswer": 1,
+   "explanation": "obsolete অর্থ অপ্রচলিত।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "mixed",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "English",
+   "collection": "English — Grammar, Vocabulary and Reading",
+   "chapter": "Vocabulary",
+   "topic": "Antonyms",
+   "question": "The antonym of ‘ancient’ is ______ .",
+   "options": [
+    "modern",
+    "old",
+    "antique",
+    "historic"
+   ],
+   "correctAnswer": 0,
+   "explanation": "ancient অর্থ প্রাচীন।",
+   "difficulty": "easy",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "mixed",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "English",
+   "collection": "English — Grammar, Vocabulary and Reading",
+   "chapter": "Vocabulary",
+   "topic": "Antonyms",
+   "question": "The antonym of ‘dearth’ is ______ .",
+   "options": [
+    "scarcity",
+    "lack",
+    "famine",
+    "abundance"
+   ],
+   "correctAnswer": 3,
+   "explanation": "dearth অর্থ অভাব।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "mixed",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "English",
+   "collection": "English — Grammar, Vocabulary and Reading",
+   "chapter": "Vocabulary",
+   "topic": "Antonyms",
+   "question": "The antonym of ‘optimistic’ is ______ .",
+   "options": [
+    "hopeful",
+    "pessimistic",
+    "realistic",
+    "cheerful"
+   ],
+   "correctAnswer": 1,
+   "explanation": "optimistic আশাবাদী, pessimistic হতাশাবাদী।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "mixed",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "English",
+   "collection": "English — Grammar, Vocabulary and Reading",
+   "chapter": "Vocabulary",
+   "topic": "Antonyms",
+   "question": "The antonym of ‘transparent’ is ______ .",
+   "options": [
+    "apparent",
+    "clear",
+    "visible",
+    "opaque"
+   ],
+   "correctAnswer": 3,
+   "explanation": "transparent স্বচ্ছ, opaque অস্বচ্ছ।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "mixed",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "English",
+   "collection": "English — Grammar, Vocabulary and Reading",
+   "chapter": "Vocabulary",
+   "topic": "Antonyms",
+   "question": "The antonym of ‘extravagant’ is ______ .",
+   "options": [
+    "lavish",
+    "wasteful",
+    "thrifty",
+    "generous"
+   ],
+   "correctAnswer": 2,
+   "explanation": "extravagant অমিতব্যয়ী, thrifty মিতব্যয়ী।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "mixed",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "English",
+   "collection": "English — Grammar, Vocabulary and Reading",
+   "chapter": "Vocabulary",
+   "topic": "Antonyms",
+   "question": "The antonym of ‘benevolent’ is ______ .",
+   "options": [
+    "malevolent",
+    "violent",
+    "charitable",
+    "beneficial"
+   ],
+   "correctAnswer": 0,
+   "explanation": "benevolent হিতৈষী, malevolent বিদ্বেষপরায়ণ।",
+   "difficulty": "hard",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "mixed",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "English",
+   "collection": "English — Grammar, Vocabulary and Reading",
+   "chapter": "Vocabulary",
+   "topic": "One-word substitution",
+   "question": "A person who writes about his own life writes ______ .",
+   "options": [
+    "a biography",
+    "an epic",
+    "an autobiography",
+    "a bibliography"
+   ],
+   "correctAnswer": 2,
+   "explanation": "biography অন্যের জীবনী, bibliography গ্রন্থপঞ্জি।",
+   "difficulty": "easy",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "mixed",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "English",
+   "collection": "English — Grammar, Vocabulary and Reading",
+   "chapter": "Vocabulary",
+   "topic": "One-word substitution",
+   "question": "A person who cannot read or write is ______ .",
+   "options": [
+    "illegible",
+    "illiterate",
+    "illegal",
+    "ineligible"
+   ],
+   "correctAnswer": 1,
+   "explanation": "illegible পড়া যায় না এমন লেখা, ineligible অযোগ্য।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "mixed",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "English",
+   "collection": "English — Grammar, Vocabulary and Reading",
+   "chapter": "Vocabulary",
+   "topic": "One-word substitution",
+   "question": "Government by a small group of people is called ______ .",
+   "options": [
+    "oligarchy",
+    "democracy",
+    "monarchy",
+    "anarchy"
+   ],
+   "correctAnswer": 0,
+   "explanation": "monarchy একজনের শাসন, anarchy শাসনহীনতা।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "mixed",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "English",
+   "collection": "English — Grammar, Vocabulary and Reading",
+   "chapter": "Vocabulary",
+   "topic": "One-word substitution",
+   "question": "One who believes that nothing can be known about God is ______ .",
+   "options": [
+    "a heretic",
+    "an atheist",
+    "a theist",
+    "an agnostic"
+   ],
+   "correctAnswer": 3,
+   "explanation": "atheist ঈশ্বরে অবিশ্বাসী; agnostic মনে করেন এটি জানা সম্ভব নয়।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "mixed",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "English",
+   "collection": "English — Grammar, Vocabulary and Reading",
+   "chapter": "Vocabulary",
+   "topic": "Spelling",
+   "question": "Choose the correctly spelt word.",
+   "options": [
+    "Accommodation",
+    "Accomodation",
+    "Accommodetion",
+    "Acommodation"
+   ],
+   "correctAnswer": 0,
+   "explanation": "দুটি c এবং দুটি m।",
+   "difficulty": "easy",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "mixed",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "English",
+   "collection": "English — Grammar, Vocabulary and Reading",
+   "chapter": "Vocabulary",
+   "topic": "Spelling",
+   "question": "Choose the correct spelling.",
+   "options": [
+    "Questionnair",
+    "Questionaire",
+    "Questionnaire",
+    "Questionnarie"
+   ],
+   "correctAnswer": 2,
+   "explanation": "দুটি n এবং শেষে -aire।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "mixed",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "English",
+   "collection": "English — Grammar, Vocabulary and Reading",
+   "chapter": "Vocabulary",
+   "topic": "Spelling",
+   "question": "Which word is spelt correctly?",
+   "options": [
+    "Lieutenent",
+    "Leiutenant",
+    "Leftenant",
+    "Lieutenant"
+   ],
+   "correctAnswer": 3,
+   "explanation": "বানান মনে রাখার উপায়: lieu + tenant।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "mixed",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "English",
+   "collection": "English — Grammar, Vocabulary and Reading",
+   "chapter": "Vocabulary",
+   "topic": "Spelling",
+   "question": "Identify the correctly spelt word.",
+   "options": [
+    "Burocracy",
+    "Bureaucracy",
+    "Bureaucrasy",
+    "Beurocracy"
+   ],
+   "correctAnswer": 1,
+   "explanation": "bureau + cracy।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "mixed",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "English",
+   "collection": "English — Grammar, Vocabulary and Reading",
+   "chapter": "Vocabulary",
+   "topic": "Confusing words",
+   "question": "Exercise has a good ______ on health.",
+   "options": [
+    "affection",
+    "effect",
+    "affect",
+    "effort"
+   ],
+   "correctAnswer": 1,
+   "explanation": "এখানে noun দরকার, তাই effect। affect সাধারণত verb।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "mixed",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "English",
+   "collection": "English — Grammar, Vocabulary and Reading",
+   "chapter": "Vocabulary",
+   "topic": "Confusing words",
+   "question": "The ______ of the college welcomed the guests.",
+   "options": [
+    "principal",
+    "principally",
+    "principle",
+    "princely"
+   ],
+   "correctAnswer": 0,
+   "explanation": "principal অধ্যক্ষ, principle নীতি।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "mixed",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "English",
+   "collection": "English — Grammar, Vocabulary and Reading",
+   "chapter": "Vocabulary",
+   "topic": "Plural forms",
+   "question": "The plural of ‘phenomenon’ is ______ .",
+   "options": [
+    "phenomenons",
+    "phenomenae",
+    "phenomenas",
+    "phenomena"
+   ],
+   "correctAnswer": 3,
+   "explanation": "গ্রিক উৎসের শব্দ: criterion-criteria, phenomenon-phenomena।",
+   "difficulty": "easy",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "mixed",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "English",
+   "collection": "English — Grammar, Vocabulary and Reading",
+   "chapter": "Vocabulary",
+   "topic": "Analogy",
+   "question": "Author : Book :: Sculptor : ______",
+   "options": [
+    "Stone",
+    "Museum",
+    "Statue",
+    "Chisel"
+   ],
+   "correctAnswer": 2,
+   "explanation": "স্রষ্টা ও সৃষ্টির সম্পর্ক। Chisel যন্ত্র, Stone উপাদান।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "mixed",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "English",
+   "collection": "English — Grammar, Vocabulary and Reading",
+   "chapter": "Literature",
+   "topic": "Literary terms",
+   "question": "A poem of fourteen lines is called ______ .",
+   "options": [
+    "a ballad",
+    "an elegy",
+    "a sonnet",
+    "an ode"
+   ],
+   "correctAnswer": 2,
+   "explanation": "elegy শোকগাথা, ballad কাহিনিমূলক গীতিকবিতা, ode সম্বোধনমূলক কবিতা।",
+   "difficulty": "easy",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "mixed",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "English",
+   "collection": "English — Grammar, Vocabulary and Reading",
+   "chapter": "Literature",
+   "topic": "Literary terms",
+   "question": "‘Life is but a walking shadow’ is an example of ______ .",
+   "options": [
+    "hyperbole",
+    "onomatopoeia",
+    "simile",
+    "metaphor"
+   ],
+   "correctAnswer": 3,
+   "explanation": "like বা as ছাড়া সরাসরি অভেদ তুলনা করা হয়েছে।",
+   "difficulty": "easy",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "mixed",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "English",
+   "collection": "English — Grammar, Vocabulary and Reading",
+   "chapter": "Literature",
+   "topic": "Literary terms",
+   "question": "‘The camel is the ship of the desert’ contains ______ .",
+   "options": [
+    "an oxymoron",
+    "a metaphor",
+    "a simile",
+    "a pun"
+   ],
+   "correctAnswer": 1,
+   "explanation": "উটকে সরাসরি জাহাজ বলা হয়েছে।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "mixed",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "English",
+   "collection": "English — Grammar, Vocabulary and Reading",
+   "chapter": "Literature",
+   "topic": "Literary terms",
+   "question": "An ‘elegy’ is a poem of ______ .",
+   "options": [
+    "mourning",
+    "war",
+    "humour",
+    "love"
+   ],
+   "correctAnswer": 0,
+   "explanation": "মৃত্যু বা শোক নিয়ে লেখা কবিতা।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "mixed",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "English",
+   "collection": "English — Grammar, Vocabulary and Reading",
+   "chapter": "Literature",
+   "topic": "Literary terms",
+   "question": "A long speech by a character alone on the stage is called ______ .",
+   "options": [
+    "a soliloquy",
+    "a prologue",
+    "an epilogue",
+    "a dialogue"
+   ],
+   "correctAnswer": 0,
+   "explanation": "চরিত্র একা নিজের ভাবনা উচ্চারণ করলে soliloquy।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "mixed",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "English",
+   "collection": "English — Grammar, Vocabulary and Reading",
+   "chapter": "Literature",
+   "topic": "Writers and works",
+   "question": "Who wrote ‘Hamlet’?",
+   "options": [
+    "John Milton",
+    "William Shakespeare",
+    "Ben Jonson",
+    "Christopher Marlowe"
+   ],
+   "correctAnswer": 1,
+   "explanation": "Shakespeare-এর বিখ্যাত ট্র্যাজেডি।",
+   "difficulty": "easy",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "mixed",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "English",
+   "collection": "English — Grammar, Vocabulary and Reading",
+   "chapter": "Literature",
+   "topic": "Writers and works",
+   "question": "Who is the author of ‘Paradise Lost’?",
+   "options": [
+    "John Dryden",
+    "John Keats",
+    "John Milton",
+    "John Donne"
+   ],
+   "correctAnswer": 2,
+   "explanation": "blank verse-এ লেখা ইংরেজি মহাকাব্য, প্রকাশ ১৬৬৭।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "mixed",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "English",
+   "collection": "English — Grammar, Vocabulary and Reading",
+   "chapter": "Literature",
+   "topic": "Writers and works",
+   "question": "‘Ode to a Nightingale’ was written by ______ .",
+   "options": [
+    "William Wordsworth",
+    "Lord Byron",
+    "P. B. Shelley",
+    "John Keats"
+   ],
+   "correctAnswer": 3,
+   "explanation": "Shelley লিখেছেন ‘To a Skylark’।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "mixed",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "English",
+   "collection": "English — Grammar, Vocabulary and Reading",
+   "chapter": "Literature",
+   "topic": "Writers and works",
+   "question": "Who is known as the poet of nature?",
+   "options": [
+    "William Wordsworth",
+    "T. S. Eliot",
+    "Alexander Pope",
+    "Robert Browning"
+   ],
+   "correctAnswer": 0,
+   "explanation": "Romantic যুগের কবি Wordsworth প্রকৃতিকে শিক্ষক ও সঙ্গী হিসেবে দেখেছেন।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "mixed",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "English",
+   "collection": "English — Grammar, Vocabulary and Reading",
+   "chapter": "Literature",
+   "topic": "Writers and works",
+   "question": "‘The Old Man and the Sea’ was written by ______ .",
+   "options": [
+    "Herman Melville",
+    "Mark Twain",
+    "John Steinbeck",
+    "Ernest Hemingway"
+   ],
+   "correctAnswer": 3,
+   "explanation": "১৯৫২ সালে প্রকাশিত। Melville লিখেছেন ‘Moby-Dick’।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "mixed",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "English",
+   "collection": "English — Grammar, Vocabulary and Reading",
+   "chapter": "Reading Comprehension",
+   "topic": "Passage 1",
+   "question": "Rivers shape life in Bangladesh. They carry silt that renews the soil, and they offer cheap transport to markets. Yet the same rivers erode their banks every year, and many families lose their homes within hours. Those who are displaced often move to towns, where they take up low-paid work.\n\nQuestion: According to the passage, how do rivers help farmers?",
+   "options": [
+    "By reducing the number of towns",
+    "By providing low-paid work",
+    "By carrying silt that renews the soil",
+    "By protecting river banks"
+   ],
+   "correctAnswer": 2,
+   "explanation": "দ্বিতীয় বাক্যে বলা আছে: ‘They carry silt that renews the soil’।",
+   "difficulty": "easy",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "mixed",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "English",
+   "collection": "English — Grammar, Vocabulary and Reading",
+   "chapter": "Reading Comprehension",
+   "topic": "Passage 1",
+   "question": "Rivers shape life in Bangladesh. They carry silt that renews the soil, and they offer cheap transport to markets. Yet the same rivers erode their banks every year, and many families lose their homes within hours. Those who are displaced often move to towns, where they take up low-paid work.\n\nQuestion: In the passage, the word ‘displaced’ refers to people who ______ .",
+   "options": [
+    "own large farms",
+    "have been forced to leave their homes",
+    "work on boats",
+    "sell goods in markets"
+   ],
+   "correctAnswer": 1,
+   "explanation": "নদীভাঙনে ঘর হারিয়ে যারা অন্যত্র যায়, তাদের বোঝানো হয়েছে।",
+   "difficulty": "easy",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "mixed",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "English",
+   "collection": "English — Grammar, Vocabulary and Reading",
+   "chapter": "Reading Comprehension",
+   "topic": "Passage 1",
+   "question": "Rivers shape life in Bangladesh. They carry silt that renews the soil, and they offer cheap transport to markets. Yet the same rivers erode their banks every year, and many families lose their homes within hours. Those who are displaced often move to towns, where they take up low-paid work.\n\nQuestion: What is the main idea of the passage?",
+   "options": [
+    "Rivers bring both benefits and suffering",
+    "Transport by road is cheaper than by river",
+    "Towns offer a better life to everyone",
+    "Rivers are only a source of danger"
+   ],
+   "correctAnswer": 0,
+   "explanation": "প্রথমে উপকার, এরপর Yet দিয়ে ক্ষতির কথা এসেছে; দুই দিক মিলেই মূল ভাব।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "mixed",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "English",
+   "collection": "English — Grammar, Vocabulary and Reading",
+   "chapter": "Reading Comprehension",
+   "topic": "Passage 2",
+   "question": "Reading for pleasure is not a waste of time. Students who read widely meet new words in natural settings, so they remember them longer than words learned from a list. They also learn to follow long arguments. A test may measure what we memorise, but wide reading builds the habit of thinking.\n\nQuestion: Why do wide readers remember new words longer?",
+   "options": [
+    "They take more tests",
+    "They meet the words in natural settings",
+    "They read very slowly",
+    "They learn the words from a list"
+   ],
+   "correctAnswer": 1,
+   "explanation": "দ্বিতীয় বাক্যে কারণটি সরাসরি দেওয়া আছে।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "mixed",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "English",
+   "collection": "English — Grammar, Vocabulary and Reading",
+   "chapter": "Reading Comprehension",
+   "topic": "Passage 2",
+   "question": "Reading for pleasure is not a waste of time. Students who read widely meet new words in natural settings, so they remember them longer than words learned from a list. They also learn to follow long arguments. A test may measure what we memorise, but wide reading builds the habit of thinking.\n\nQuestion: The writer’s attitude to reading for pleasure is ______ .",
+   "options": [
+    "doubtful",
+    "hostile",
+    "favourable",
+    "indifferent"
+   ],
+   "correctAnswer": 2,
+   "explanation": "লেখক পুরো অনুচ্ছেদে আনন্দের জন্য পড়ার উপকার তুলে ধরেছেন।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "mixed",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "English",
+   "collection": "English — Grammar, Vocabulary and Reading",
+   "chapter": "Reading Comprehension",
+   "topic": "Passage 2",
+   "question": "Reading for pleasure is not a waste of time. Students who read widely meet new words in natural settings, so they remember them longer than words learned from a list. They also learn to follow long arguments. A test may measure what we memorise, but wide reading builds the habit of thinking.\n\nQuestion: What contrast does the last sentence make?",
+   "options": [
+    "Long books against short books",
+    "Teachers against students",
+    "Pleasure against work",
+    "Memorising against thinking"
+   ],
+   "correctAnswer": 3,
+   "explanation": "but দিয়ে memorise এবং habit of thinking-এর পার্থক্য দেখানো হয়েছে।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "mixed",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  }
+ ]
+}

@@ -1,5 +1,19 @@
 # Browser verification
 
+> The sections below are the record of checks on versions before 28 December 2026. The question collections and the `tests/` and `tools/` scripts they mention are not in this repository.
+
+## Question bank replacement (28 December 2026)
+
+Checked in headless Chromium with a temporary script, using a separate browser profile. The script opened the previous version, saved some of its questions, then updated to this version. These checks passed:
+
+- The update activates, and earlier bundled questions leave the study screens. They stay in the database with their bookmark and answer history.
+- A question the student imported stays available.
+- All 12 collections (586 questions) load with the network off, and a repeat import adds none.
+- Practice, a 100-question model test, past-paper links, and a full backup and restore work.
+- No page is wider than the screen at 360 and 1280 pixels, with no JavaScript errors or external requests.
+
+A real phone has not been tested.
+
 ## NU/GST and the Bangla study packs
 
 `node tests/static-pages.cjs` checks the 12,825 distinct bundled records, offline import and duplicate handling for both new packs, random practice, timed exams, source links and explanations. It also checks that a legacy JU configuration and its question, bookmark, attempt and test result survive the change and a backup restore. Archived geography stays in backup/export. The test serves the built package under a GitHub Pages-style path.

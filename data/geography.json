@@ -1,0 +1,900 @@
+{
+ "questions": [
+  {
+   "subject": "ভূগোল",
+   "collection": "মানবিক — ভূগোল",
+   "chapter": "প্রাকৃতিক ভূগোল",
+   "topic": "পৃথিবীর গঠন",
+   "question": "পৃথিবীর কেন্দ্রমণ্ডল প্রধানত কোন দুটি উপাদানে গঠিত?",
+   "options": [
+    "নিকেল ও লোহা",
+    "সিলিকন ও অ্যালুমিনিয়াম",
+    "তামা ও লোহা",
+    "সিলিকন ও ম্যাগনেশিয়াম"
+   ],
+   "correctAnswer": 0,
+   "explanation": "নিকেল (Ni) ও লোহার (Fe) সংক্ষেপে স্তরটিকে নিফে বলা হয়।",
+   "difficulty": "easy",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "ভূগোল",
+   "collection": "মানবিক — ভূগোল",
+   "chapter": "প্রাকৃতিক ভূগোল",
+   "topic": "পৃথিবীর গঠন",
+   "question": "ভূত্বক ও গুরুমণ্ডলের মধ্যবর্তী বিচ্ছেদতল কোনটি?",
+   "options": [
+    "লেহম্যান",
+    "মোহো",
+    "গুটেনবার্গ",
+    "কনরাড"
+   ],
+   "correctAnswer": 1,
+   "explanation": "গুটেনবার্গ বিচ্ছেদতল গুরুমণ্ডল ও কেন্দ্রমণ্ডলের মধ্যে।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "ভূগোল",
+   "collection": "মানবিক — ভূগোল",
+   "chapter": "প্রাকৃতিক ভূগোল",
+   "topic": "শিলা",
+   "question": "মার্বেল কোন শিলার রূপান্তরিত রূপ?",
+   "options": [
+    "গ্রানাইট",
+    "কাদাপাথর",
+    "চুনাপাথর",
+    "বেলেপাথর"
+   ],
+   "correctAnswer": 2,
+   "explanation": "বেলেপাথর থেকে কোয়ার্টজাইট, কাদাপাথর থেকে স্লেট এবং গ্রানাইট থেকে নিস হয়।",
+   "difficulty": "easy",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "ভূগোল",
+   "collection": "মানবিক — ভূগোল",
+   "chapter": "প্রাকৃতিক ভূগোল",
+   "topic": "শিলা",
+   "question": "জীবাশ্ম পাওয়া যায় কোন শিলায়?",
+   "options": [
+    "রূপান্তরিত",
+    "ব্যাসল্ট",
+    "আগ্নেয়",
+    "পাললিক"
+   ],
+   "correctAnswer": 3,
+   "explanation": "পলি স্তরে স্তরে জমে তৈরি হয় বলে জীবদেহ চাপা পড়ে সংরক্ষিত থাকে।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "ভূগোল",
+   "collection": "মানবিক — ভূগোল",
+   "chapter": "প্রাকৃতিক ভূগোল",
+   "topic": "ভূমিকম্প",
+   "question": "ভূগর্ভে যেখানে ভূমিকম্পের উৎপত্তি হয়, তাকে কী বলে?",
+   "options": [
+    "উপকেন্দ্র",
+    "বিচ্ছেদতল",
+    "জ্বালামুখ",
+    "কেন্দ্র"
+   ],
+   "correctAnswer": 3,
+   "explanation": "কেন্দ্রের ঠিক ওপরে ভূপৃষ্ঠের বিন্দুটি উপকেন্দ্র।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "ভূগোল",
+   "collection": "মানবিক — ভূগোল",
+   "chapter": "প্রাকৃতিক ভূগোল",
+   "topic": "বায়ুমণ্ডল",
+   "question": "বায়ুমণ্ডলে কোন গ্যাসের পরিমাণ সবচেয়ে বেশি?",
+   "options": [
+    "নাইট্রোজেন",
+    "কার্বন ডাই-অক্সাইড",
+    "অক্সিজেন",
+    "আর্গন"
+   ],
+   "correctAnswer": 0,
+   "explanation": "নাইট্রোজেন প্রায় ৭৮ শতাংশ, অক্সিজেন প্রায় ২১ শতাংশ।",
+   "difficulty": "easy",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "ভূগোল",
+   "collection": "মানবিক — ভূগোল",
+   "chapter": "প্রাকৃতিক ভূগোল",
+   "topic": "বায়ুমণ্ডল",
+   "question": "ঝড়, বৃষ্টি ও মেঘ বায়ুমণ্ডলের কোন স্তরে সৃষ্টি হয়?",
+   "options": [
+    "তাপমণ্ডল",
+    "ট্রপোমণ্ডল",
+    "মেসোমণ্ডল",
+    "স্ট্রাটোমণ্ডল"
+   ],
+   "correctAnswer": 1,
+   "explanation": "এটি ভূপৃষ্ঠসংলগ্ন স্তর। ওজোনস্তর থাকে স্ট্রাটোমণ্ডলে।",
+   "difficulty": "easy",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "ভূগোল",
+   "collection": "মানবিক — ভূগোল",
+   "chapter": "প্রাকৃতিক ভূগোল",
+   "topic": "বায়ুমণ্ডল",
+   "question": "বায়ুর চাপ মাপার যন্ত্রের নাম কী?",
+   "options": [
+    "সিসমোগ্রাফ",
+    "অ্যানিমোমিটার",
+    "ব্যারোমিটার",
+    "হাইগ্রোমিটার"
+   ],
+   "correctAnswer": 2,
+   "explanation": "হাইগ্রোমিটার আর্দ্রতা, অ্যানিমোমিটার বায়ুর গতি ও সিসমোগ্রাফ ভূকম্পন মাপে।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "ভূগোল",
+   "collection": "মানবিক — ভূগোল",
+   "chapter": "প্রাকৃতিক ভূগোল",
+   "topic": "বারিমণ্ডল",
+   "question": "জোয়ার-ভাটার প্রধান কারণ কোনটি?",
+   "options": [
+    "চাঁদের আকর্ষণ",
+    "বায়ুপ্রবাহ",
+    "ভূমিকম্প",
+    "সমুদ্রস্রোত"
+   ],
+   "correctAnswer": 0,
+   "explanation": "সূর্যের আকর্ষণও ভূমিকা রাখে, তবে কাছে থাকায় চাঁদের প্রভাব বেশি।",
+   "difficulty": "easy",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "ভূগোল",
+   "collection": "মানবিক — ভূগোল",
+   "chapter": "প্রাকৃতিক ভূগোল",
+   "topic": "বারিমণ্ডল",
+   "question": "তেজকটাল হয় কোন তিথিতে?",
+   "options": [
+    "একাদশীতে",
+    "কেবল প্রতিপদে",
+    "সপ্তমী ও অষ্টমীতে",
+    "অমাবস্যা ও পূর্ণিমায়"
+   ],
+   "correctAnswer": 3,
+   "explanation": "তখন সূর্য, চাঁদ ও পৃথিবী প্রায় একই সরলরেখায় থাকে। অষ্টমীতে মরাকটাল হয়।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "ভূগোল",
+   "collection": "মানবিক — ভূগোল",
+   "chapter": "প্রাকৃতিক ভূগোল",
+   "topic": "বারিমণ্ডল",
+   "question": "পৃথিবীর গভীরতম সমুদ্রখাত কোনটি?",
+   "options": [
+    "টোঙ্গা খাত",
+    "পুয়ের্তো রিকো খাত",
+    "মারিয়ানা খাত",
+    "সুন্দা খাত"
+   ],
+   "correctAnswer": 2,
+   "explanation": "পশ্চিম প্রশান্ত মহাসাগরে অবস্থিত, গভীরতা প্রায় ১১ কিলোমিটার।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "ভূগোল",
+   "collection": "মানবিক — ভূগোল",
+   "chapter": "প্রাকৃতিক ভূগোল",
+   "topic": "অক্ষ ও দ্রাঘিমা",
+   "question": "১ ডিগ্রি দ্রাঘিমার পার্থক্যে সময়ের পার্থক্য কত?",
+   "options": [
+    "১ ঘণ্টা",
+    "৪ মিনিট",
+    "১৫ মিনিট",
+    "১ মিনিট"
+   ],
+   "correctAnswer": 1,
+   "explanation": "২৪ ঘণ্টায় ৩৬০° ঘোরে, তাই ১° ঘুরতে লাগে ৪ মিনিট।",
+   "difficulty": "easy",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "ভূগোল",
+   "collection": "মানবিক — ভূগোল",
+   "chapter": "প্রাকৃতিক ভূগোল",
+   "topic": "অক্ষ ও দ্রাঘিমা",
+   "question": "গ্রিনিচে দুপুর ১২টা হলে ৯০° পূর্ব দ্রাঘিমায় সময় কত?",
+   "options": [
+    "সন্ধ্যা ৬টা",
+    "রাত ৯টা",
+    "বিকেল ৩টা",
+    "সকাল ৬টা"
+   ],
+   "correctAnswer": 0,
+   "explanation": "৯০ × ৪ = ৩৬০ মিনিট বা ৬ ঘণ্টা; পূর্বে সময় এগিয়ে থাকে।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "ভূগোল",
+   "collection": "মানবিক — ভূগোল",
+   "chapter": "প্রাকৃতিক ভূগোল",
+   "topic": "অক্ষ ও দ্রাঘিমা",
+   "question": "আন্তর্জাতিক তারিখ রেখা মোটামুটি কোন দ্রাঘিমা অনুসরণ করে?",
+   "options": [
+    "২৩.৫°",
+    "১৮০°",
+    "০°",
+    "৯০°"
+   ],
+   "correctAnswer": 1,
+   "explanation": "প্রশান্ত মহাসাগরের ওপর দিয়ে কল্পিত রেখা, স্থলভাগ এড়াতে কোথাও কোথাও বাঁকা।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "ভূগোল",
+   "collection": "মানবিক — ভূগোল",
+   "chapter": "প্রাকৃতিক ভূগোল",
+   "topic": "দিন-রাত্রি",
+   "question": "উত্তর গোলার্ধে সবচেয়ে বড় দিন কোনটি?",
+   "options": [
+    "২৩ সেপ্টেম্বর",
+    "২২ ডিসেম্বর",
+    "২১ মার্চ",
+    "২১ জুন"
+   ],
+   "correctAnswer": 3,
+   "explanation": "এদিন সূর্য কর্কটক্রান্তি রেখার ওপর লম্বভাবে কিরণ দেয়।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "ভূগোল",
+   "collection": "মানবিক — ভূগোল",
+   "chapter": "বাংলাদেশ ও মানব ভূগোল",
+   "topic": "অবস্থান",
+   "question": "বাংলাদেশের ওপর দিয়ে কোন কল্পিত রেখা অতিক্রম করেছে?",
+   "options": [
+    "বিষুব রেখা",
+    "মকরক্রান্তি রেখা",
+    "কর্কটক্রান্তি রেখা",
+    "মূল মধ্যরেখা"
+   ],
+   "correctAnswer": 2,
+   "explanation": "২৩.৫° উত্তর অক্ষরেখা দেশের প্রায় মাঝ দিয়ে গেছে। ৯০° পূর্ব দ্রাঘিমাও দেশের ওপর দিয়ে গেছে।",
+   "difficulty": "easy",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "ভূগোল",
+   "collection": "মানবিক — ভূগোল",
+   "chapter": "বাংলাদেশ ও মানব ভূগোল",
+   "topic": "অবস্থান",
+   "question": "বাংলাদেশের সঙ্গে স্থলসীমান্ত আছে কোন দুই দেশের?",
+   "options": [
+    "মিয়ানমার ও চীন",
+    "ভারত ও মিয়ানমার",
+    "ভারত ও ভুটান",
+    "ভারত ও নেপাল"
+   ],
+   "correctAnswer": 1,
+   "explanation": "তিন দিকে ভারত, দক্ষিণ-পূর্বে মিয়ানমার এবং দক্ষিণে বঙ্গোপসাগর।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "ভূগোল",
+   "collection": "মানবিক — ভূগোল",
+   "chapter": "বাংলাদেশ ও মানব ভূগোল",
+   "topic": "নদী",
+   "question": "পদ্মা ও মেঘনা কোথায় মিলিত হয়েছে?",
+   "options": [
+    "ভৈরব বাজারে",
+    "মাওয়ায়",
+    "গোয়ালন্দে",
+    "চাঁদপুরে"
+   ],
+   "correctAnswer": 3,
+   "explanation": "পদ্মা ও যমুনা মিলেছে গোয়ালন্দে। চাঁদপুরের পর মিলিত ধারা মেঘনা নামে সাগরে পড়ে।",
+   "difficulty": "easy",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "ভূগোল",
+   "collection": "মানবিক — ভূগোল",
+   "chapter": "বাংলাদেশ ও মানব ভূগোল",
+   "topic": "নদী",
+   "question": "যমুনা নদীর প্রধান উপনদী কোনটি?",
+   "options": [
+    "ধলেশ্বরী",
+    "আড়িয়াল খাঁ",
+    "তিস্তা",
+    "মধুমতি"
+   ],
+   "correctAnswer": 2,
+   "explanation": "তিস্তা, ধরলা ও করতোয়া-আত্রাই যমুনার উপনদী; ধলেশ্বরী যমুনার শাখানদী।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "ভূগোল",
+   "collection": "মানবিক — ভূগোল",
+   "chapter": "বাংলাদেশ ও মানব ভূগোল",
+   "topic": "নদী",
+   "question": "বাংলাদেশে প্রবেশের পর গঙ্গা নদী কোন নামে পরিচিত?",
+   "options": [
+    "পদ্মা",
+    "মেঘনা",
+    "যমুনা",
+    "ব্রহ্মপুত্র"
+   ],
+   "correctAnswer": 0,
+   "explanation": "চাঁপাইনবাবগঞ্জ দিয়ে প্রবেশ করে পদ্মা নামে প্রবাহিত হয়।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "ভূগোল",
+   "collection": "মানবিক — ভূগোল",
+   "chapter": "বাংলাদেশ ও মানব ভূগোল",
+   "topic": "নদী",
+   "question": "বাংলাদেশের প্রাকৃতিক মৎস্য প্রজননক্ষেত্র হিসেবে কোন নদী বিখ্যাত?",
+   "options": [
+    "গোমতী",
+    "সাঙ্গু",
+    "নাফ",
+    "হালদা"
+   ],
+   "correctAnswer": 3,
+   "explanation": "চট্টগ্রামের হালদা থেকে রুই জাতীয় মাছের নিষিক্ত ডিম সংগ্রহ করা হয়।",
+   "difficulty": "easy",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "ভূগোল",
+   "collection": "মানবিক — ভূগোল",
+   "chapter": "বাংলাদেশ ও মানব ভূগোল",
+   "topic": "ভূপ্রকৃতি",
+   "question": "বাংলাদেশের টারশিয়ারি যুগের পাহাড় কোন অঞ্চলে?",
+   "options": [
+    "দক্ষিণ-পশ্চিমাঞ্চলে",
+    "দক্ষিণ-পূর্ব ও উত্তর-পূর্বাঞ্চলে",
+    "মধ্যাঞ্চলে",
+    "উত্তর-পশ্চিমাঞ্চলে"
+   ],
+   "correctAnswer": 1,
+   "explanation": "রাঙামাটি, বান্দরবান, খাগড়াছড়ি, চট্টগ্রাম এবং সিলেট অঞ্চলের পাহাড়।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "ভূগোল",
+   "collection": "মানবিক — ভূগোল",
+   "chapter": "বাংলাদেশ ও মানব ভূগোল",
+   "topic": "ভূপ্রকৃতি",
+   "question": "বরেন্দ্রভূমি কোন যুগে গঠিত?",
+   "options": [
+    "টারশিয়ারি",
+    "জুরাসিক",
+    "প্লাইস্টোসিন",
+    "হলোসিন"
+   ],
+   "correctAnswer": 2,
+   "explanation": "মধুপুর গড়, ভাওয়াল গড় ও লালমাই পাহাড়ও প্লাইস্টোসিনকালের সোপান।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "ভূগোল",
+   "collection": "মানবিক — ভূগোল",
+   "chapter": "বাংলাদেশ ও মানব ভূগোল",
+   "topic": "বন",
+   "question": "সুন্দরবন কোন ধরনের বন?",
+   "options": [
+    "ম্যানগ্রোভ",
+    "চিরহরিৎ পাহাড়ি",
+    "সরলবর্গীয়",
+    "পাতাঝরা"
+   ],
+   "correctAnswer": 0,
+   "explanation": "লোনা পানির স্রোতজ বন; ১৯৯৭ সালে ইউনেস্কোর বিশ্ব ঐতিহ্যভুক্ত।",
+   "difficulty": "easy",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "ভূগোল",
+   "collection": "মানবিক — ভূগোল",
+   "chapter": "বাংলাদেশ ও মানব ভূগোল",
+   "topic": "কৃষি",
+   "question": "বাংলাদেশে সবচেয়ে বেশি চা উৎপাদিত হয় কোন জেলায়?",
+   "options": [
+    "সিলেট",
+    "চট্টগ্রাম",
+    "মৌলভীবাজার",
+    "পঞ্চগড়"
+   ],
+   "correctAnswer": 2,
+   "explanation": "দেশের বেশির ভাগ চা-বাগান মৌলভীবাজারে, শ্রীমঙ্গলকে চায়ের রাজধানী বলা হয়।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "ভূগোল",
+   "collection": "মানবিক — ভূগোল",
+   "chapter": "বাংলাদেশ ও মানব ভূগোল",
+   "topic": "খনিজ",
+   "question": "বাংলাদেশের বড়পুকুরিয়া কোন খনিজের জন্য পরিচিত?",
+   "options": [
+    "চুনাপাথর",
+    "প্রাকৃতিক গ্যাস",
+    "কঠিন শিলা",
+    "কয়লা"
+   ],
+   "correctAnswer": 3,
+   "explanation": "দিনাজপুরে অবস্থিত। একই জেলার মধ্যপাড়া কঠিন শিলার খনি।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "ভূগোল",
+   "collection": "মানবিক — ভূগোল",
+   "chapter": "বাংলাদেশ ও মানব ভূগোল",
+   "topic": "জনসংখ্যা ভূগোল",
+   "question": "জনসংখ্যার ঘনত্ব বের করা হয় কীভাবে?",
+   "options": [
+    "মোট জনসংখ্যা ÷ মোট আয়তন",
+    "নগর জনসংখ্যা ÷ মোট জনসংখ্যা",
+    "মোট আয়তন ÷ মোট জনসংখ্যা",
+    "জন্মহার − মৃত্যুহার"
+   ],
+   "correctAnswer": 0,
+   "explanation": "প্রতি বর্গকিলোমিটারে গড়ে কতজন বাস করে তা জানা যায়।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "ভূগোল",
+   "collection": "মানবিক — ভূগোল",
+   "chapter": "বাংলাদেশ ও মানব ভূগোল",
+   "topic": "অভিবাসন",
+   "question": "নদীভাঙনের কারণে মানুষ গ্রাম ছেড়ে শহরে গেলে নদীভাঙন কোন ধরনের কারণ?",
+   "options": [
+    "ঐচ্ছিক",
+    "বিকর্ষণমূলক",
+    "আকর্ষণমূলক",
+    "সাংস্কৃতিক"
+   ],
+   "correctAnswer": 1,
+   "explanation": "যা মানুষকে নিজ এলাকা ছাড়তে বাধ্য করে তা বিকর্ষণমূলক; শহরের কাজের সুযোগ আকর্ষণমূলক।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  }
+ ]
+}

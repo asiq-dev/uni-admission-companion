@@ -1,0 +1,708 @@
+{
+ "questions": [
+  {
+   "subject": "সমাজবিজ্ঞান",
+   "collection": "মানবিক — সমাজবিজ্ঞান",
+   "chapter": "সমাজবিজ্ঞানের উৎপত্তি ও তত্ত্ব",
+   "topic": "উৎপত্তি",
+   "question": "‘Sociology’ শব্দটি প্রথম ব্যবহার করে সমাজবিজ্ঞানের জনক হিসেবে পরিচিত কে?",
+   "options": [
+    "ম্যাক্স ওয়েবার",
+    "এমিল ডুর্খেইম",
+    "অগাস্ট কোঁৎ",
+    "হার্বার্ট স্পেন্সার"
+   ],
+   "correctAnswer": 2,
+   "explanation": "ফরাসি দার্শনিক কোঁৎ ১৮৩৯ সালে শব্দটি চালু করেন।",
+   "difficulty": "easy",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "সমাজবিজ্ঞান",
+   "collection": "মানবিক — সমাজবিজ্ঞান",
+   "chapter": "সমাজবিজ্ঞানের উৎপত্তি ও তত্ত্ব",
+   "topic": "উৎপত্তি",
+   "question": "‘আল-মুকাদ্দিমা’ গ্রন্থের রচয়িতা কে?",
+   "options": [
+    "ইমাম গাজালি",
+    "ইবনে খালদুন",
+    "আল ফারাবি",
+    "ইবনে সিনা"
+   ],
+   "correctAnswer": 1,
+   "explanation": "এতে সামাজিক সংহতি বা ‘আসাবিয়া’ তত্ত্ব আলোচিত হয়েছে।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "সমাজবিজ্ঞান",
+   "collection": "মানবিক — সমাজবিজ্ঞান",
+   "chapter": "সমাজবিজ্ঞানের উৎপত্তি ও তত্ত্ব",
+   "topic": "উৎপত্তি",
+   "question": "বাংলাদেশে সমাজবিজ্ঞান বিষয়ের প্রতিষ্ঠার সঙ্গে সবচেয়ে বেশি যুক্ত কে?",
+   "options": [
+    "মুহম্মদ শহীদুল্লাহ",
+    "আবদুর রাজ্জাক",
+    "রংগলাল সেন",
+    "এ কে নাজমুল করিম"
+   ],
+   "correctAnswer": 3,
+   "explanation": "১৯৫৭ সালে ঢাকা বিশ্ববিদ্যালয়ে সমাজবিজ্ঞান বিভাগ প্রতিষ্ঠায় তিনি প্রধান ভূমিকা রাখেন।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "সমাজবিজ্ঞান",
+   "collection": "মানবিক — সমাজবিজ্ঞান",
+   "chapter": "সমাজবিজ্ঞানের উৎপত্তি ও তত্ত্ব",
+   "topic": "তত্ত্ব",
+   "question": "‘Suicide’ (১৮৯৭) গ্রন্থে আত্মহত্যাকে সামাজিক ঘটনা হিসেবে ব্যাখ্যা করেন কে?",
+   "options": [
+    "এমিল ডুর্খেইম",
+    "ম্যাক্স ওয়েবার",
+    "কার্ল মার্কস",
+    "অগাস্ট কোঁৎ"
+   ],
+   "correctAnswer": 0,
+   "explanation": "সামাজিক সংহতি ও নিয়ন্ত্রণের মাত্রার সঙ্গে তিনি আত্মহত্যার হারের সম্পর্ক দেখান।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "সমাজবিজ্ঞান",
+   "collection": "মানবিক — সমাজবিজ্ঞান",
+   "chapter": "সমাজবিজ্ঞানের উৎপত্তি ও তত্ত্ব",
+   "topic": "তত্ত্ব",
+   "question": "সমাজবিবর্তনের ‘ত্রিস্তর সূত্র’ কে দেন?",
+   "options": [
+    "অগাস্ট কোঁৎ",
+    "হার্বার্ট স্পেন্সার",
+    "কার্ল মার্কস",
+    "লুইস হেনরি মর্গান"
+   ],
+   "correctAnswer": 0,
+   "explanation": "স্তর তিনটি: ধর্মতাত্ত্বিক, অধিবিদ্যাগত ও দৃষ্টবাদী।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "সমাজবিজ্ঞান",
+   "collection": "মানবিক — সমাজবিজ্ঞান",
+   "chapter": "সমাজবিজ্ঞানের উৎপত্তি ও তত্ত্ব",
+   "topic": "তত্ত্ব",
+   "question": "‘উদ্বৃত্ত মূল্য’ ও ‘শ্রেণিসংগ্রাম’ তত্ত্ব কার?",
+   "options": [
+    "এমিল ডুর্খেইম",
+    "কার্ল মার্কস",
+    "ট্যালকট পারসন্স",
+    "ম্যাক্স ওয়েবার"
+   ],
+   "correctAnswer": 1,
+   "explanation": "তাঁর মতে শ্রমিকের সৃষ্ট অতিরিক্ত মূল্য পুঁজিপতি আত্মসাৎ করে।",
+   "difficulty": "easy",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "সমাজবিজ্ঞান",
+   "collection": "মানবিক — সমাজবিজ্ঞান",
+   "chapter": "সমাজবিজ্ঞানের উৎপত্তি ও তত্ত্ব",
+   "topic": "তত্ত্ব",
+   "question": "আদর্শ আমলাতন্ত্রের তত্ত্ব কে দেন?",
+   "options": [
+    "হার্বার্ট স্পেন্সার",
+    "রবার্ট মার্টন",
+    "ম্যাক্স ওয়েবার",
+    "কার্ল মার্কস"
+   ],
+   "correctAnswer": 2,
+   "explanation": "পদসোপান, লিখিত নিয়ম ও নৈর্ব্যক্তিকতা এর বৈশিষ্ট্য।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "সমাজবিজ্ঞান",
+   "collection": "মানবিক — সমাজবিজ্ঞান",
+   "chapter": "সমাজবিজ্ঞানের উৎপত্তি ও তত্ত্ব",
+   "topic": "তত্ত্ব",
+   "question": "‘The Protestant Ethic and the Spirit of Capitalism’ কার লেখা?",
+   "options": [
+    "এমিল ডুর্খেইম",
+    "অ্যাডাম স্মিথ",
+    "কার্ল মার্কস",
+    "ম্যাক্স ওয়েবার"
+   ],
+   "correctAnswer": 3,
+   "explanation": "ধর্মীয় মূল্যবোধ ও পুঁজিবাদের বিকাশের সম্পর্ক আলোচনা করা হয়েছে।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "সমাজবিজ্ঞান",
+   "collection": "মানবিক — সমাজবিজ্ঞান",
+   "chapter": "সমাজবিজ্ঞানের উৎপত্তি ও তত্ত্ব",
+   "topic": "সাংস্কৃতিক ব্যবধান",
+   "question": "‘সাংস্কৃতিক ব্যবধান’ (Cultural Lag) তত্ত্বের প্রবক্তা কে?",
+   "options": [
+    "সি এইচ কুলি",
+    "উইলিয়াম এফ অগবার্ন",
+    "ই বি টেইলর",
+    "আর এম ম্যাকাইভার"
+   ],
+   "correctAnswer": 1,
+   "explanation": "বস্তুগত সংস্কৃতি দ্রুত বদলায়, অবস্তুগত সংস্কৃতি পিছিয়ে পড়ে।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "সমাজবিজ্ঞান",
+   "collection": "মানবিক — সমাজবিজ্ঞান",
+   "chapter": "সমাজকাঠামো ও প্রতিষ্ঠান",
+   "topic": "মৌলিক প্রত্যয়",
+   "question": "সংস্কৃতিকে ‘জ্ঞান, বিশ্বাস, শিল্পকলা, নৈতিকতা, আইন, প্রথার জটিল সমগ্র’ বলেছেন কে?",
+   "options": [
+    "জিসবার্ট",
+    "ম্যাকাইভার",
+    "ই বি টেইলর",
+    "ম্যালিনস্কি"
+   ],
+   "correctAnswer": 2,
+   "explanation": "১৮৭১ সালের ‘Primitive Culture’ গ্রন্থে সংজ্ঞাটি দেন।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "সমাজবিজ্ঞান",
+   "collection": "মানবিক — সমাজবিজ্ঞান",
+   "chapter": "সমাজকাঠামো ও প্রতিষ্ঠান",
+   "topic": "মৌলিক প্রত্যয়",
+   "question": "‘প্রাথমিক গোষ্ঠী’ ধারণাটি কে দেন?",
+   "options": [
+    "চার্লস হর্টন কুলি",
+    "এমিল ডুর্খেইম",
+    "রবার্ট মার্টন",
+    "উইলিয়াম সামনার"
+   ],
+   "correctAnswer": 0,
+   "explanation": "পরিবার ও খেলার সাথিদের দল এর উদাহরণ, যেখানে মুখোমুখি ঘনিষ্ঠ সম্পর্ক থাকে।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "সমাজবিজ্ঞান",
+   "collection": "মানবিক — সমাজবিজ্ঞান",
+   "chapter": "সমাজকাঠামো ও প্রতিষ্ঠান",
+   "topic": "মৌলিক প্রত্যয়",
+   "question": "অবস্তুগত সংস্কৃতির উদাহরণ কোনটি?",
+   "options": [
+    "বাড়িঘর",
+    "পোশাক",
+    "যন্ত্রপাতি",
+    "মূল্যবোধ"
+   ],
+   "correctAnswer": 3,
+   "explanation": "বিশ্বাস, ভাষা, মূল্যবোধ, আচার ধরা-ছোঁয়া যায় না।",
+   "difficulty": "easy",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "সমাজবিজ্ঞান",
+   "collection": "মানবিক — সমাজবিজ্ঞান",
+   "chapter": "সমাজকাঠামো ও প্রতিষ্ঠান",
+   "topic": "পরিবার",
+   "question": "বাবা, মা ও অবিবাহিত সন্তান নিয়ে গঠিত পরিবারকে কী বলে?",
+   "options": [
+    "একক পরিবার",
+    "যৌথ পরিবার",
+    "বর্ধিত পরিবার",
+    "মাতৃসূত্রীয় পরিবার"
+   ],
+   "correctAnswer": 0,
+   "explanation": "শিল্পায়ন ও নগরায়ণের সঙ্গে একক পরিবারের সংখ্যা বাড়ে।",
+   "difficulty": "easy",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "সমাজবিজ্ঞান",
+   "collection": "মানবিক — সমাজবিজ্ঞান",
+   "chapter": "সমাজকাঠামো ও প্রতিষ্ঠান",
+   "topic": "পরিবার",
+   "question": "বাংলাদেশের কোন নৃগোষ্ঠীতে মাতৃসূত্রীয় পরিবার দেখা যায়?",
+   "options": [
+    "চাকমা",
+    "গারো",
+    "সাঁওতাল",
+    "মারমা"
+   ],
+   "correctAnswer": 1,
+   "explanation": "গারোদের মতো খাসিয়াদেরও বংশ ও সম্পত্তি মায়ের দিক থেকে নির্ধারিত হয়।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "সমাজবিজ্ঞান",
+   "collection": "মানবিক — সমাজবিজ্ঞান",
+   "chapter": "সমাজকাঠামো ও প্রতিষ্ঠান",
+   "topic": "বিবাহ",
+   "question": "নিজ গোষ্ঠীর বাইরে বিয়ে করার নিয়মকে কী বলে?",
+   "options": [
+    "একবিবাহ",
+    "অন্তর্বিবাহ",
+    "বহির্বিবাহ",
+    "লেভিরেট"
+   ],
+   "correctAnswer": 2,
+   "explanation": "নিজ গোষ্ঠীর ভেতরে বিয়ে করাকে অন্তর্বিবাহ বলে।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "সমাজবিজ্ঞান",
+   "collection": "মানবিক — সমাজবিজ্ঞান",
+   "chapter": "সমাজকাঠামো ও প্রতিষ্ঠান",
+   "topic": "বিবাহ",
+   "question": "মৃত ভাইয়ের স্ত্রীকে বিয়ে করার প্রথার নাম কী?",
+   "options": [
+    "প্যারালাল কাজিন বিবাহ",
+    "অনুলোম",
+    "সরোরেট",
+    "লেভিরেট"
+   ],
+   "correctAnswer": 3,
+   "explanation": "মৃত স্ত্রীর বোনকে বিয়ে করার প্রথা সরোরেট।",
+   "difficulty": "hard",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "সমাজবিজ্ঞান",
+   "collection": "মানবিক — সমাজবিজ্ঞান",
+   "chapter": "সমাজকাঠামো ও প্রতিষ্ঠান",
+   "topic": "সামাজিকীকরণ",
+   "question": "শিশুর সামাজিকীকরণের প্রথম ও প্রধান মাধ্যম কোনটি?",
+   "options": [
+    "বিদ্যালয়",
+    "গণমাধ্যম",
+    "খেলার সাথি",
+    "পরিবার"
+   ],
+   "correctAnswer": 3,
+   "explanation": "ভাষা, আচরণ ও মূল্যবোধের প্রথম শিক্ষা পরিবারেই হয়।",
+   "difficulty": "easy",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "সমাজবিজ্ঞান",
+   "collection": "মানবিক — সমাজবিজ্ঞান",
+   "chapter": "সমাজকাঠামো ও প্রতিষ্ঠান",
+   "topic": "সামাজিক স্তরবিন্যাস",
+   "question": "সামাজিক স্তরবিন্যাসের কোন রূপটি জন্মভিত্তিক ও বদ্ধ?",
+   "options": [
+    "মর্যাদা গোষ্ঠী",
+    "পেশা",
+    "জাতিবর্ণ প্রথা",
+    "শ্রেণি"
+   ],
+   "correctAnswer": 2,
+   "explanation": "জাতিবর্ণে জন্মসূত্রে অবস্থান স্থির হয়; শ্রেণিতে গতিশীলতা সম্ভব।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "সমাজবিজ্ঞান",
+   "collection": "মানবিক — সমাজবিজ্ঞান",
+   "chapter": "সমাজকাঠামো ও প্রতিষ্ঠান",
+   "topic": "সামাজিক স্তরবিন্যাস",
+   "question": "একজন কৃষকের সন্তান চিকিৎসক হলে তা কোন ধরনের গতিশীলতা?",
+   "options": [
+    "ভৌগোলিক",
+    "ঊর্ধ্বমুখী উল্লম্ব",
+    "অনুভূমিক",
+    "নিম্নমুখী উল্লম্ব"
+   ],
+   "correctAnswer": 1,
+   "explanation": "সামাজিক মর্যাদার নিচ থেকে ওপরে যাওয়া ঊর্ধ্বমুখী উল্লম্ব গতিশীলতা।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "সমাজবিজ্ঞান",
+   "collection": "মানবিক — সমাজবিজ্ঞান",
+   "chapter": "সমাজকাঠামো ও প্রতিষ্ঠান",
+   "topic": "সামাজিক পরিবর্তন",
+   "question": "সমাজ বিকাশের স্তরকে ‘বন্যদশা, বর্বরদশা ও সভ্যতা’ ভাগ করেন কে?",
+   "options": [
+    "লুইস হেনরি মর্গান",
+    "অগাস্ট কোঁৎ",
+    "অগবার্ন",
+    "কার্ল মার্কস"
+   ],
+   "correctAnswer": 0,
+   "explanation": "‘Ancient Society’ (১৮৭৭) গ্রন্থে তিনি এ বিভাজন দেন।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "সমাজবিজ্ঞান",
+   "collection": "মানবিক — সমাজবিজ্ঞান",
+   "chapter": "সমাজকাঠামো ও প্রতিষ্ঠান",
+   "topic": "গবেষণা পদ্ধতি",
+   "question": "গবেষণার সম্ভাব্য উত্তর হিসেবে যাচাইযোগ্য অনুমানকে কী বলে?",
+   "options": [
+    "চলক",
+    "উপাত্ত",
+    "অনুকল্প",
+    "নমুনা"
+   ],
+   "correctAnswer": 2,
+   "explanation": "অনুকল্প (Hypothesis) তথ্য দিয়ে গ্রহণ বা বর্জন করা হয়।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "সমাজবিজ্ঞান",
+   "collection": "মানবিক — সমাজবিজ্ঞান",
+   "chapter": "সমাজকাঠামো ও প্রতিষ্ঠান",
+   "topic": "গবেষণা পদ্ধতি",
+   "question": "গবেষক নিজে গোষ্ঠীর জীবনে অংশ নিয়ে তথ্য সংগ্রহ করলে তাকে কী বলে?",
+   "options": [
+    "জরিপ",
+    "অংশগ্রহণমূলক পর্যবেক্ষণ",
+    "আধেয় বিশ্লেষণ",
+    "পরীক্ষণ"
+   ],
+   "correctAnswer": 1,
+   "explanation": "ট্রব্রিয়ান্ড দ্বীপে ম্যালিনস্কির কাজ এ পদ্ধতির বিখ্যাত উদাহরণ।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  }
+ ]
+}

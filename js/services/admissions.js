@@ -12,7 +12,22 @@ const retiredCollections = new Set([
   'Countries — supplementary world geography',
   'OpenStax — published U.S. History practice',
   'OpenStax — published American Government 3e practice',
+  'HSC ICT — বাংলা অনুশীলন',
+  'বাংলাদেশ — সাধারণ জ্ঞান অনুশীলন',
+  'SOMAJGYAAN — reviewed Bangladesh studies and GK',
+  'Belebele — English comprehension',
+  'BLUCK — published Bangla questions (key only)',
+  'BLUCK — published Bangladesh affairs questions (key only)',
+  'Bangla-MCQ — licensed supplementary reading',
+  'WordNet — supplementary English vocabulary',
+  'Satt Academy — selected Humanities excerpts',
+  'SciQ — published science practice',
+  'GSM8K — published arithmetic foundations',
+  'OpenStax — published Introduction to Sociology 3e practice',
+  'OpenStax — published ICT practice',
 ]);
+// Two early bundled packs had no collection label, so their source text identifies them.
+const retiredSources = ['Satt Academy third-party listing;', 'Original app testing example;'];
 const normalizedName = name => (name || '').trim().normalize('NFC').toLowerCase();
 const isRetiredName = name => retiredNames.some(retired => normalizedName(retired) === normalizedName(name));
 
@@ -20,6 +35,7 @@ export const isRetiredTarget = id => id === 'ju';
 
 export function isStudyQuestion(question) {
   if (retiredCollections.has(question.collection)) return false;
+  if (!question.collection && retiredSources.some(source => question.source?.startsWith(source))) return false;
   const links = [...(question.admissionTargets || []), ...(question.previousYears || [])];
   if (question.common || links.some(link => !isRetiredTarget(link.targetId)) || legacyTarget(question, DEFAULT_ADMISSIONS)) return true;
   return !isRetiredName(question.university) && !links.some(link => isRetiredTarget(link.targetId));
