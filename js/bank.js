@@ -109,8 +109,7 @@ export function mountBank(container, initialQuestions, admissions = DEFAULT_ADMI
         <input class="form-control" type="file" accept=".json,application/json" id="question-file" required>
         <div class="button-row mt-3">
           <button class="btn btn-primary" type="submit">Validate & import</button>
-          <button class="btn btn-outline-primary" type="button" id="load-sample" data-load-collection>Load testing sample (16 questions)</button>
-          <a href="data/sample-questions.json" download class="text-link">Download sample JSON</a>
+          <a href="data/sample-questions.json" download class="text-link">Download format example</a>
         </div>
         <p class="import-status small mt-3 mb-0" id="file-import-status" aria-hidden="true"></p>
       </form>
@@ -230,7 +229,7 @@ export function mountBank(container, initialQuestions, admissions = DEFAULT_ADMI
       return JSON.parse((await file.text()).replace(/^\uFEFF/, ''));
     }, event.submitter || event.currentTarget.querySelector('[type="submit"]'));
   });
-  for (const {id, file} of [...COLLECTIONS, {id:'load-sample', file:'sample-questions'}]) {
+  for (const {id, file} of COLLECTIONS) {
     const button = container.querySelector('#' + id);
     button.addEventListener('click', () => runImport(async () => {
       const response = await fetch(`data/${file}.json`);

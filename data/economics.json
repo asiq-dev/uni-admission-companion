@@ -1,0 +1,932 @@
+{
+ "questions": [
+  {
+   "subject": "অর্থনীতি",
+   "collection": "মানবিক — অর্থনীতি",
+   "chapter": "ব্যষ্টিক অর্থনীতি",
+   "topic": "মৌলিক ধারণা",
+   "question": "আধুনিক অর্থনীতির জনক কাকে বলা হয়?",
+   "options": [
+    "অ্যাডাম স্মিথ",
+    "ডেভিড রিকার্ডো",
+    "আলফ্রেড মার্শাল",
+    "জন মেইনার্ড কেইনস"
+   ],
+   "correctAnswer": 0,
+   "explanation": "১৭৭৬ সালে তাঁর ‘The Wealth of Nations’ প্রকাশিত হয়।",
+   "difficulty": "easy",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "অর্থনীতি",
+   "collection": "মানবিক — অর্থনীতি",
+   "chapter": "ব্যষ্টিক অর্থনীতি",
+   "topic": "মৌলিক ধারণা",
+   "question": "অসীম অভাব ও স্বল্প সম্পদের ভিত্তিতে অর্থনীতির সংজ্ঞা দেন কে?",
+   "options": [
+    "অ্যাডাম স্মিথ",
+    "পল স্যামুয়েলসন",
+    "এল রবিন্স",
+    "আলফ্রেড মার্শাল"
+   ],
+   "correctAnswer": 2,
+   "explanation": "স্মিথের সংজ্ঞা সম্পদভিত্তিক, মার্শালের সংজ্ঞা কল্যাণভিত্তিক।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "অর্থনীতি",
+   "collection": "মানবিক — অর্থনীতি",
+   "chapter": "ব্যষ্টিক অর্থনীতি",
+   "topic": "মৌলিক ধারণা",
+   "question": "একটি পাওয়ার জন্য অন্য যে সুযোগটি ছাড়তে হয়, তাকে কী বলে?",
+   "options": [
+    "পরিবর্তনশীল ব্যয়",
+    "সুযোগ ব্যয়",
+    "স্থির ব্যয়",
+    "প্রান্তিক ব্যয়"
+   ],
+   "correctAnswer": 1,
+   "explanation": "সম্পদ সীমিত বলে নির্বাচন করতে হয় এবং তাতে সুযোগ ব্যয় তৈরি হয়।",
+   "difficulty": "easy",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "অর্থনীতি",
+   "collection": "মানবিক — অর্থনীতি",
+   "chapter": "ব্যষ্টিক অর্থনীতি",
+   "topic": "মৌলিক ধারণা",
+   "question": "উৎপাদন সম্ভাবনা রেখার ভেতরের কোনো বিন্দু কী নির্দেশ করে?",
+   "options": [
+    "সম্পদের পূর্ণ ব্যবহার",
+    "প্রযুক্তির উন্নতি",
+    "অর্জন অসম্ভব উৎপাদন",
+    "সম্পদের অপূর্ণ ব্যবহার"
+   ],
+   "correctAnswer": 3,
+   "explanation": "রেখার ওপরের বিন্দুতে পূর্ণ ব্যবহার, বাইরের বিন্দু বর্তমান সম্পদে অর্জন করা যায় না।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "অর্থনীতি",
+   "collection": "মানবিক — অর্থনীতি",
+   "chapter": "ব্যষ্টিক অর্থনীতি",
+   "topic": "অর্থব্যবস্থা",
+   "question": "কোন অর্থব্যবস্থায় সরকারি ও বেসরকারি খাত পাশাপাশি কাজ করে?",
+   "options": [
+    "মিশ্র",
+    "সামন্ততান্ত্রিক",
+    "সমাজতান্ত্রিক",
+    "ধনতান্ত্রিক"
+   ],
+   "correctAnswer": 0,
+   "explanation": "বাংলাদেশের অর্থনীতি মিশ্র প্রকৃতির।",
+   "difficulty": "easy",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "অর্থনীতি",
+   "collection": "মানবিক — অর্থনীতি",
+   "chapter": "ব্যষ্টিক অর্থনীতি",
+   "topic": "চাহিদা",
+   "question": "অন্যান্য অবস্থা অপরিবর্তিত থাকলে দাম বাড়লে চাহিদার পরিমাণ কী হয়?",
+   "options": [
+    "একই থাকে",
+    "বাড়ে",
+    "দ্বিগুণ হয়",
+    "কমে"
+   ],
+   "correctAnswer": 3,
+   "explanation": "দাম ও চাহিদার সম্পর্ক বিপরীত, তাই চাহিদা রেখা ডান দিকে নিম্নগামী।",
+   "difficulty": "easy",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "অর্থনীতি",
+   "collection": "মানবিক — অর্থনীতি",
+   "chapter": "ব্যষ্টিক অর্থনীতি",
+   "topic": "চাহিদা",
+   "question": "কোন পণ্যের দাম বাড়লেও চাহিদা বাড়তে পারে?",
+   "options": [
+    "মূলধনি পণ্য",
+    "গিফেন পণ্য",
+    "স্বাভাবিক পণ্য",
+    "পরিপূরক পণ্য"
+   ],
+   "correctAnswer": 1,
+   "explanation": "নিম্নমানের অত্যাবশ্যক পণ্যে দাম বাড়লে গরিব ভোক্তা দামি বিকল্প ছেড়ে সেটিই বেশি কেনে।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "অর্থনীতি",
+   "collection": "মানবিক — অর্থনীতি",
+   "chapter": "ব্যষ্টিক অর্থনীতি",
+   "topic": "চাহিদা",
+   "question": "চা ও কফি কোন ধরনের পণ্যের উদাহরণ?",
+   "options": [
+    "নিকৃষ্ট",
+    "পরিপূরক",
+    "পরিবর্তক",
+    "গিফেন"
+   ],
+   "correctAnswer": 2,
+   "explanation": "একটির দাম বাড়লে অন্যটির চাহিদা বাড়ে। গাড়ি ও পেট্রোল পরিপূরক।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "অর্থনীতি",
+   "collection": "মানবিক — অর্থনীতি",
+   "chapter": "ব্যষ্টিক অর্থনীতি",
+   "topic": "উপযোগ",
+   "question": "কোনো দ্রব্যের অতিরিক্ত এক একক ভোগ থেকে পাওয়া অতিরিক্ত উপযোগকে কী বলে?",
+   "options": [
+    "ভোক্তার উদ্বৃত্ত",
+    "গড় উপযোগ",
+    "প্রান্তিক উপযোগ",
+    "মোট উপযোগ"
+   ],
+   "correctAnswer": 2,
+   "explanation": "ভোগ বাড়তে থাকলে প্রান্তিক উপযোগ ক্রমশ কমে।",
+   "difficulty": "easy",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "অর্থনীতি",
+   "collection": "মানবিক — অর্থনীতি",
+   "chapter": "ব্যষ্টিক অর্থনীতি",
+   "topic": "উপযোগ",
+   "question": "প্রান্তিক উপযোগ শূন্য হলে মোট উপযোগ কী হয়?",
+   "options": [
+    "সর্বোচ্চ",
+    "সর্বনিম্ন",
+    "ঋণাত্মক",
+    "শূন্য"
+   ],
+   "correctAnswer": 0,
+   "explanation": "প্রান্তিক উপযোগ ঋণাত্মক হলে মোট উপযোগ কমতে শুরু করে।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "অর্থনীতি",
+   "collection": "মানবিক — অর্থনীতি",
+   "chapter": "ব্যষ্টিক অর্থনীতি",
+   "topic": "স্থিতিস্থাপকতা",
+   "question": "দাম ১০% বাড়ায় চাহিদা ২০% কমলে চাহিদার দাম স্থিতিস্থাপকতার পরম মান কত?",
+   "options": [
+    "১",
+    "১০",
+    "০.৫",
+    "২"
+   ],
+   "correctAnswer": 3,
+   "explanation": "২০% ÷ ১০% = ২, অর্থাৎ চাহিদা স্থিতিস্থাপক।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "অর্থনীতি",
+   "collection": "মানবিক — অর্থনীতি",
+   "chapter": "ব্যষ্টিক অর্থনীতি",
+   "topic": "উৎপাদন",
+   "question": "উৎপাদনের উপকরণ কয়টি?",
+   "options": [
+    "২টি",
+    "৪টি",
+    "৩টি",
+    "৫টি"
+   ],
+   "correctAnswer": 1,
+   "explanation": "ভূমি, শ্রম, মূলধন ও সংগঠন; এদের পারিতোষিক যথাক্রমে খাজনা, মজুরি, সুদ ও মুনাফা।",
+   "difficulty": "easy",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "অর্থনীতি",
+   "collection": "মানবিক — অর্থনীতি",
+   "chapter": "ব্যষ্টিক অর্থনীতি",
+   "topic": "উৎপাদন",
+   "question": "সংগঠকের পারিতোষিককে কী বলে?",
+   "options": [
+    "সুদ",
+    "খাজনা",
+    "মজুরি",
+    "মুনাফা"
+   ],
+   "correctAnswer": 3,
+   "explanation": "ঝুঁকি বহন ও ব্যবস্থাপনার বিনিময়ে সংগঠক মুনাফা পান।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "অর্থনীতি",
+   "collection": "মানবিক — অর্থনীতি",
+   "chapter": "ব্যষ্টিক অর্থনীতি",
+   "topic": "বাজার",
+   "question": "যে বাজারে একজন মাত্র বিক্রেতা থাকে, তাকে কী বলে?",
+   "options": [
+    "পূর্ণ প্রতিযোগিতামূলক বাজার",
+    "ডুয়োপলি",
+    "একচেটিয়া বাজার",
+    "অলিগোপলি"
+   ],
+   "correctAnswer": 2,
+   "explanation": "ডুয়োপলিতে বিক্রেতা দুজন, অলিগোপলিতে কয়েকজন।",
+   "difficulty": "easy",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "অর্থনীতি",
+   "collection": "মানবিক — অর্থনীতি",
+   "chapter": "ব্যষ্টিক অর্থনীতি",
+   "topic": "বাজার",
+   "question": "পূর্ণ প্রতিযোগিতামূলক বাজারে ফার্ম হলো ____।",
+   "options": [
+    "দামগ্রহীতা",
+    "দামনির্ধারক",
+    "একমাত্র বিক্রেতা",
+    "একমাত্র ক্রেতা"
+   ],
+   "correctAnswer": 0,
+   "explanation": "অসংখ্য বিক্রেতা ও সমজাতীয় পণ্য থাকায় একক ফার্ম দাম প্রভাবিত করতে পারে না।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "অর্থনীতি",
+   "collection": "মানবিক — অর্থনীতি",
+   "chapter": "সামষ্টিক অর্থনীতি ও বাংলাদেশ",
+   "topic": "জাতীয় আয়",
+   "question": "নির্দিষ্ট সময়ে দেশের ভৌগোলিক সীমানায় উৎপাদিত চূড়ান্ত দ্রব্য ও সেবার আর্থিক মূল্যকে কী বলে?",
+   "options": [
+    "NNP",
+    "GDP",
+    "CPI",
+    "GNP"
+   ],
+   "correctAnswer": 1,
+   "explanation": "GNP-তে বিদেশে থাকা নাগরিকদের আয় যোগ হয় এবং দেশে থাকা বিদেশিদের আয় বাদ যায়।",
+   "difficulty": "easy",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "অর্থনীতি",
+   "collection": "মানবিক — অর্থনীতি",
+   "chapter": "সামষ্টিক অর্থনীতি ও বাংলাদেশ",
+   "topic": "জাতীয় আয়",
+   "question": "GNP থেকে মূলধনের অবচয়জনিত ব্যয় বাদ দিলে কী পাওয়া যায়?",
+   "options": [
+    "GDP",
+    "মাথাপিছু আয়",
+    "ব্যয়যোগ্য আয়",
+    "NNP"
+   ],
+   "correctAnswer": 3,
+   "explanation": "NNP = GNP − অবচয়।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "অর্থনীতি",
+   "collection": "মানবিক — অর্থনীতি",
+   "chapter": "সামষ্টিক অর্থনীতি ও বাংলাদেশ",
+   "topic": "জাতীয় আয়",
+   "question": "মাথাপিছু আয় নির্ণয়ের সূত্র কোনটি?",
+   "options": [
+    "মোট জনসংখ্যা ÷ মোট জাতীয় আয়",
+    "মোট জাতীয় আয় ÷ মোট জনসংখ্যা",
+    "মোট আয় − মোট ব্যয়",
+    "মোট সঞ্চয় ÷ জনসংখ্যা"
+   ],
+   "correctAnswer": 1,
+   "explanation": "গড় হিসাব বলে এতে আয়বৈষম্য ধরা পড়ে না।",
+   "difficulty": "easy",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "অর্থনীতি",
+   "collection": "মানবিক — অর্থনীতি",
+   "chapter": "সামষ্টিক অর্থনীতি ও বাংলাদেশ",
+   "topic": "মুদ্রাস্ফীতি",
+   "question": "মুদ্রাস্ফীতির সময় অর্থের মূল্য কী হয়?",
+   "options": [
+    "কমে",
+    "বাড়ে",
+    "শূন্য হয়",
+    "স্থির থাকে"
+   ],
+   "correctAnswer": 0,
+   "explanation": "সাধারণ দামস্তর বাড়লে একই অর্থে কম জিনিস কেনা যায়।",
+   "difficulty": "easy",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "অর্থনীতি",
+   "collection": "মানবিক — অর্থনীতি",
+   "chapter": "সামষ্টিক অর্থনীতি ও বাংলাদেশ",
+   "topic": "মুদ্রাস্ফীতি",
+   "question": "মুদ্রাস্ফীতিতে তুলনামূলক লাভবান হয় কে?",
+   "options": [
+    "ঋণদাতা",
+    "স্থির বেতনভোগী",
+    "ঋণগ্রহীতা",
+    "পেনশনভোগী"
+   ],
+   "correctAnswer": 2,
+   "explanation": "ঋণ শোধ করা হয় কমে যাওয়া ক্রয়ক্ষমতার টাকায়, তাই প্রকৃত দায় কমে।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "অর্থনীতি",
+   "collection": "মানবিক — অর্থনীতি",
+   "chapter": "সামষ্টিক অর্থনীতি ও বাংলাদেশ",
+   "topic": "ব্যাংক",
+   "question": "কেন্দ্রীয় ব্যাংক বাজারে অর্থের পরিমাণ কমাতে চাইলে সাধারণত কী করে?",
+   "options": [
+    "খোলাবাজারে ঋণপত্র কেনে",
+    "ব্যাংক হার বাড়ায়",
+    "নগদ জমার হার কমায়",
+    "ব্যাংক হার কমায়"
+   ],
+   "correctAnswer": 1,
+   "explanation": "ব্যাংক হার বাড়লে ঋণ ব্যয়বহুল হয় ও ঋণের পরিমাণ কমে। বাকি তিনটি অর্থের জোগান বাড়ায়।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "অর্থনীতি",
+   "collection": "মানবিক — অর্থনীতি",
+   "chapter": "সামষ্টিক অর্থনীতি ও বাংলাদেশ",
+   "topic": "সরকারি অর্থব্যবস্থা",
+   "question": "সরকারের আয়ের চেয়ে ব্যয় বেশি হলে তাকে কেমন বাজেট বলে?",
+   "options": [
+    "উদ্বৃত্ত বাজেট",
+    "সুষম বাজেট",
+    "ঘাটতি বাজেট",
+    "শূন্যভিত্তিক বাজেট"
+   ],
+   "correctAnswer": 2,
+   "explanation": "ঘাটতি মেটাতে সরকার দেশি ও বিদেশি ঋণ নেয়।",
+   "difficulty": "easy",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "অর্থনীতি",
+   "collection": "মানবিক — অর্থনীতি",
+   "chapter": "সামষ্টিক অর্থনীতি ও বাংলাদেশ",
+   "topic": "সরকারি অর্থব্যবস্থা",
+   "question": "কোনটি প্রত্যক্ষ কর?",
+   "options": [
+    "মূল্য সংযোজন কর",
+    "আমদানি শুল্ক",
+    "আবগারি শুল্ক",
+    "আয়কর"
+   ],
+   "correctAnswer": 3,
+   "explanation": "প্রত্যক্ষ করের বোঝা অন্যের ওপর চাপানো যায় না।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "অর্থনীতি",
+   "collection": "মানবিক — অর্থনীতি",
+   "chapter": "সামষ্টিক অর্থনীতি ও বাংলাদেশ",
+   "topic": "সরকারি অর্থব্যবস্থা",
+   "question": "বাংলাদেশে মূল্য সংযোজন কর (VAT) চালু হয় কত সালে?",
+   "options": [
+    "১৯৯১",
+    "১৯৯৬",
+    "২০১২",
+    "১৯৮৪"
+   ],
+   "correctAnswer": 0,
+   "explanation": "১ জুলাই ১৯৯১ কার্যকর হয়। নতুন ভ্যাট আইন পাস হয় ২০১২ সালে, কার্যকর ২০১৯ সালে।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "অর্থনীতি",
+   "collection": "মানবিক — অর্থনীতি",
+   "chapter": "সামষ্টিক অর্থনীতি ও বাংলাদেশ",
+   "topic": "উন্নয়ন",
+   "question": "বাংলাদেশের অর্থবছর কোন সময় পর্যন্ত?",
+   "options": [
+    "১ জুলাই থেকে ৩০ জুন",
+    "১ জানুয়ারি থেকে ৩১ ডিসেম্বর",
+    "১ এপ্রিল থেকে ৩১ মার্চ",
+    "১ অক্টোবর থেকে ৩০ সেপ্টেম্বর"
+   ],
+   "correctAnswer": 0,
+   "explanation": "ভারতের অর্থবছর এপ্রিল থেকে মার্চ, যুক্তরাষ্ট্রের ফেডারেল অর্থবছর অক্টোবর থেকে সেপ্টেম্বর।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "অর্থনীতি",
+   "collection": "মানবিক — অর্থনীতি",
+   "chapter": "সামষ্টিক অর্থনীতি ও বাংলাদেশ",
+   "topic": "উন্নয়ন",
+   "question": "মানব উন্নয়ন সূচক (HDI) প্রকাশ করে কোন সংস্থা?",
+   "options": [
+    "বিশ্বব্যাংক",
+    "ইউনেস্কো",
+    "আইএমএফ",
+    "ইউএনডিপি"
+   ],
+   "correctAnswer": 3,
+   "explanation": "সূচকের তিন মাত্রা: স্বাস্থ্য, শিক্ষা ও জীবনযাত্রার মান।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "অর্থনীতি",
+   "collection": "মানবিক — অর্থনীতি",
+   "chapter": "সামষ্টিক অর্থনীতি ও বাংলাদেশ",
+   "topic": "উন্নয়ন",
+   "question": "টেকসই উন্নয়ন অভীষ্ট (SDG) কয়টি?",
+   "options": [
+    "৮টি",
+    "১৭টি",
+    "১৫টি",
+    "১৬৯টি"
+   ],
+   "correctAnswer": 1,
+   "explanation": "১৭টি অভীষ্টের অধীনে ১৬৯টি লক্ষ্যমাত্রা, মেয়াদ ২০১৬ থেকে ২০৩০।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "অর্থনীতি",
+   "collection": "মানবিক — অর্থনীতি",
+   "chapter": "সামষ্টিক অর্থনীতি ও বাংলাদেশ",
+   "topic": "দারিদ্র্য",
+   "question": "‘দারিদ্র্যের দুষ্টচক্র’ ধারণাটির সঙ্গে কোন অর্থনীতিবিদের নাম যুক্ত?",
+   "options": [
+    "অমর্ত্য সেন",
+    "টমাস ম্যালথাস",
+    "র‍্যাগনার নার্কস",
+    "জন মেইনার্ড কেইনস"
+   ],
+   "correctAnswer": 2,
+   "explanation": "তাঁর মতে কম আয়, কম সঞ্চয়, কম বিনিয়োগ ও কম উৎপাদন চক্রাকারে চলে।",
+   "difficulty": "hard",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "অর্থনীতি",
+   "collection": "মানবিক — অর্থনীতি",
+   "chapter": "সামষ্টিক অর্থনীতি ও বাংলাদেশ",
+   "topic": "জনসংখ্যা",
+   "question": "ম্যালথাসের মতে জনসংখ্যা বাড়ে কোন হারে?",
+   "options": [
+    "সমান",
+    "গাণিতিক",
+    "ক্রমহ্রাসমান",
+    "জ্যামিতিক"
+   ],
+   "correctAnswer": 3,
+   "explanation": "তাঁর মতে খাদ্য উৎপাদন বাড়ে গাণিতিক হারে, তাই ভারসাম্য নষ্ট হয়।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  }
+ ]
+}

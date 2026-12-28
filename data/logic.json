@@ -1,0 +1,804 @@
+{
+ "questions": [
+  {
+   "subject": "যুক্তিবিদ্যা",
+   "collection": "মানবিক — যুক্তিবিদ্যা",
+   "chapter": "যুক্তিবিদ্যার ধারণা",
+   "topic": "পরিচয়",
+   "question": "যুক্তিবিদ্যার জনক কে?",
+   "options": [
+    "প্লেটো",
+    "এরিস্টটল",
+    "জন স্টুয়ার্ট মিল",
+    "সক্রেটিস"
+   ],
+   "correctAnswer": 1,
+   "explanation": "তাঁর যুক্তিবিদ্যাবিষয়ক রচনার সংকলনের নাম ‘অর্গানন’।",
+   "difficulty": "easy",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "যুক্তিবিদ্যা",
+   "collection": "মানবিক — যুক্তিবিদ্যা",
+   "chapter": "যুক্তিবিদ্যার ধারণা",
+   "topic": "পরিচয়",
+   "question": "‘Logic’ শব্দটি কোন গ্রিক শব্দ থেকে এসেছে?",
+   "options": [
+    "Legere",
+    "Lexis",
+    "Logistikos",
+    "Logike"
+   ],
+   "correctAnswer": 3,
+   "explanation": "Logos শব্দের বিশেষণ Logike; Logos অর্থ চিন্তা বা ভাষা।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "যুক্তিবিদ্যা",
+   "collection": "মানবিক — যুক্তিবিদ্যা",
+   "chapter": "যুক্তিবিদ্যার ধারণা",
+   "topic": "পরিচয়",
+   "question": "যুক্তিবিদ্যা কোন ধরনের বিজ্ঞান?",
+   "options": [
+    "বর্ণনামূলক",
+    "প্রাকৃতিক",
+    "আদর্শনিষ্ঠ",
+    "ভৌত"
+   ],
+   "correctAnswer": 2,
+   "explanation": "সত্য অর্জনের আদর্শ সামনে রেখে কীভাবে চিন্তা করা উচিত তা আলোচনা করে।",
+   "difficulty": "easy",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "যুক্তিবিদ্যা",
+   "collection": "মানবিক — যুক্তিবিদ্যা",
+   "chapter": "যুক্তিবিদ্যার ধারণা",
+   "topic": "যুক্তি",
+   "question": "অবরোহ যুক্তিতে চিন্তা কোন দিকে এগোয়?",
+   "options": [
+    "সার্বিক থেকে বিশেষের দিকে",
+    "বিশেষ থেকে বিশেষের দিকে",
+    "বিশেষ থেকে সার্বিকের দিকে",
+    "সিদ্ধান্ত থেকে আশ্রয়বাক্যে"
+   ],
+   "correctAnswer": 0,
+   "explanation": "আরোহে বিশেষ দৃষ্টান্ত থেকে সার্বিক সিদ্ধান্তে যাওয়া হয়।",
+   "difficulty": "easy",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "যুক্তিবিদ্যা",
+   "collection": "মানবিক — যুক্তিবিদ্যা",
+   "chapter": "যুক্তিবিদ্যার ধারণা",
+   "topic": "যুক্তি",
+   "question": "‘সব মানুষ মরণশীল; রহিম মানুষ; অতএব রহিম মরণশীল।’ এ যুক্তিতে মধ্যপদ কোনটি?",
+   "options": [
+    "মানুষ",
+    "সব",
+    "মরণশীল",
+    "রহিম"
+   ],
+   "correctAnswer": 0,
+   "explanation": "মধ্যপদ দুই আশ্রয়বাক্যেই থাকে কিন্তু সিদ্ধান্তে থাকে না।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "যুক্তিবিদ্যা",
+   "collection": "মানবিক — যুক্তিবিদ্যা",
+   "chapter": "যুক্তিবিদ্যার ধারণা",
+   "topic": "যুক্তি",
+   "question": "‘সব মানুষ মরণশীল; রহিম মানুষ; অতএব রহিম মরণশীল।’ এ যুক্তিতে প্রধান পদ কোনটি?",
+   "options": [
+    "মানুষ",
+    "মরণশীল",
+    "সব মানুষ",
+    "রহিম"
+   ],
+   "correctAnswer": 1,
+   "explanation": "সিদ্ধান্তের বিধেয় প্রধান পদ এবং উদ্দেশ্য (রহিম) অপ্রধান পদ।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "যুক্তিবিদ্যা",
+   "collection": "মানবিক — যুক্তিবিদ্যা",
+   "chapter": "পদ, বাক্য ও অনুমান",
+   "topic": "পদ",
+   "question": "পদের ব্যক্ত্যর্থ বাড়লে জাত্যর্থ কী হয়?",
+   "options": [
+    "বাড়ে",
+    "অপরিবর্তিত থাকে",
+    "কমে",
+    "দ্বিগুণ হয়"
+   ],
+   "correctAnswer": 2,
+   "explanation": "এদের সম্পর্ক বিপরীত: ‘মানুষ’ থেকে ‘জীব’-এ গেলে সংখ্যা বাড়ে, গুণ কমে।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "যুক্তিবিদ্যা",
+   "collection": "মানবিক — যুক্তিবিদ্যা",
+   "chapter": "পদ, বাক্য ও অনুমান",
+   "topic": "পদ",
+   "question": "কোনটি বিরুদ্ধ (contradictory) পদযুগল?",
+   "options": [
+    "লাল ও নীল",
+    "সাদা ও কালো",
+    "ধনী ও মধ্যবিত্ত",
+    "সাদা ও অ-সাদা"
+   ],
+   "correctAnswer": 3,
+   "explanation": "বিরুদ্ধ পদ দুটি মিলে সমগ্র পরিসর পূর্ণ করে। সাদা ও কালো বিপরীত পদ, কারণ মাঝে অন্য রং আছে।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "যুক্তিবিদ্যা",
+   "collection": "মানবিক — যুক্তিবিদ্যা",
+   "chapter": "পদ, বাক্য ও অনুমান",
+   "topic": "যুক্তিবাক্য",
+   "question": "‘সব ফুল সুন্দর’ কোন ধরনের যুক্তিবাক্য?",
+   "options": [
+    "A",
+    "I",
+    "O",
+    "E"
+   ],
+   "correctAnswer": 0,
+   "explanation": "সার্বিক সদর্থক বাক্যের সংকেত A।",
+   "difficulty": "easy",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "যুক্তিবিদ্যা",
+   "collection": "মানবিক — যুক্তিবিদ্যা",
+   "chapter": "পদ, বাক্য ও অনুমান",
+   "topic": "যুক্তিবাক্য",
+   "question": "‘কোনো মানুষ অমর নয়’ কোন ধরনের যুক্তিবাক্য?",
+   "options": [
+    "I",
+    "A",
+    "E",
+    "O"
+   ],
+   "correctAnswer": 2,
+   "explanation": "সার্বিক নঞর্থক বাক্যের সংকেত E।",
+   "difficulty": "easy",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "যুক্তিবিদ্যা",
+   "collection": "মানবিক — যুক্তিবিদ্যা",
+   "chapter": "পদ, বাক্য ও অনুমান",
+   "topic": "যুক্তিবাক্য",
+   "question": "‘কিছু ছাত্র পরিশ্রমী নয়’ বাক্যের সংকেত কোনটি?",
+   "options": [
+    "A",
+    "O",
+    "E",
+    "I"
+   ],
+   "correctAnswer": 1,
+   "explanation": "বিশেষ নঞর্থক বাক্য O এবং বিশেষ সদর্থক বাক্য I।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "যুক্তিবিদ্যা",
+   "collection": "মানবিক — যুক্তিবিদ্যা",
+   "chapter": "পদ, বাক্য ও অনুমান",
+   "topic": "পদের ব্যাপ্যতা",
+   "question": "A বাক্যে কোন পদ ব্যাপ্য?",
+   "options": [
+    "শুধু বিধেয়",
+    "উভয় পদ",
+    "কোনোটিই নয়",
+    "শুধু উদ্দেশ্য"
+   ],
+   "correctAnswer": 3,
+   "explanation": "সূত্র: A উদ্দেশ্য, E উভয়, I কোনোটিই নয়, O বিধেয়।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "যুক্তিবিদ্যা",
+   "collection": "মানবিক — যুক্তিবিদ্যা",
+   "chapter": "পদ, বাক্য ও অনুমান",
+   "topic": "পদের ব্যাপ্যতা",
+   "question": "কোন যুক্তিবাক্যে উদ্দেশ্য ও বিধেয় দুটিই ব্যাপ্য?",
+   "options": [
+    "O",
+    "E",
+    "I",
+    "A"
+   ],
+   "correctAnswer": 1,
+   "explanation": "কোনো S নয় P বললে দুই শ্রেণিই সম্পূর্ণভাবে পরস্পর থেকে বাদ যায়।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "যুক্তিবিদ্যা",
+   "collection": "মানবিক — যুক্তিবিদ্যা",
+   "chapter": "পদ, বাক্য ও অনুমান",
+   "topic": "অনুমান",
+   "question": "E বাক্যের আবর্তন করলে কোন বাক্য পাওয়া যায়?",
+   "options": [
+    "O",
+    "I",
+    "A",
+    "E"
+   ],
+   "correctAnswer": 3,
+   "explanation": "‘কোনো S নয় P’ থেকে ‘কোনো P নয় S’, এটি সরল আবর্তন।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "যুক্তিবিদ্যা",
+   "collection": "মানবিক — যুক্তিবিদ্যা",
+   "chapter": "পদ, বাক্য ও অনুমান",
+   "topic": "অনুমান",
+   "question": "A বাক্যের বৈধ আবর্তন সাধারণত কোন বাক্য?",
+   "options": [
+    "A",
+    "O",
+    "I",
+    "E"
+   ],
+   "correctAnswer": 2,
+   "explanation": "‘সব মানুষ জীব’ থেকে ‘কিছু জীব মানুষ’। আশ্রয়ে ব্যাপ্য নয় এমন পদ সিদ্ধান্তে ব্যাপ্য হতে পারে না।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "যুক্তিবিদ্যা",
+   "collection": "মানবিক — যুক্তিবিদ্যা",
+   "chapter": "পদ, বাক্য ও অনুমান",
+   "topic": "অনুমান",
+   "question": "কোন যুক্তিবাক্যের আবর্তন সম্ভব নয়?",
+   "options": [
+    "O",
+    "I",
+    "A",
+    "E"
+   ],
+   "correctAnswer": 0,
+   "explanation": "O-এর উদ্দেশ্য অব্যাপ্য, আবর্তনে তা নঞর্থক বাক্যের বিধেয় হয়ে ব্যাপ্য হয়ে যায়, যা নিয়মবিরুদ্ধ।",
+   "difficulty": "hard",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "যুক্তিবিদ্যা",
+   "collection": "মানবিক — যুক্তিবিদ্যা",
+   "chapter": "পদ, বাক্য ও অনুমান",
+   "topic": "সহানুমান",
+   "question": "একটি সহানুমানে কয়টি পদ থাকে?",
+   "options": [
+    "৫টি",
+    "৩টি",
+    "২টি",
+    "৪টি"
+   ],
+   "correctAnswer": 1,
+   "explanation": "প্রধান, অপ্রধান ও মধ্যপদ। চারটি পদ হলে চতুষ্পদী অনুপপত্তি ঘটে।",
+   "difficulty": "easy",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "যুক্তিবিদ্যা",
+   "collection": "মানবিক — যুক্তিবিদ্যা",
+   "chapter": "পদ, বাক্য ও অনুমান",
+   "topic": "সহানুমান",
+   "question": "সহানুমানে মধ্যপদ একবারও ব্যাপ্য না হলে কোন অনুপপত্তি ঘটে?",
+   "options": [
+    "চক্রক",
+    "অবৈধ প্রধান পদ",
+    "চতুষ্পদী",
+    "অব্যাপ্য মধ্যপদ"
+   ],
+   "correctAnswer": 3,
+   "explanation": "মধ্যপদ অন্তত একবার ব্যাপ্য না হলে অন্য দুই পদের সম্পর্ক প্রতিষ্ঠিত হয় না।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "যুক্তিবিদ্যা",
+   "collection": "মানবিক — যুক্তিবিদ্যা",
+   "chapter": "পদ, বাক্য ও অনুমান",
+   "topic": "সহানুমান",
+   "question": "দুটি নঞর্থক আশ্রয়বাক্য থেকে কী সিদ্ধান্ত পাওয়া যায়?",
+   "options": [
+    "সদর্থক সিদ্ধান্ত",
+    "বিশেষ সিদ্ধান্ত",
+    "কোনো বৈধ সিদ্ধান্ত নয়",
+    "সার্বিক সিদ্ধান্ত"
+   ],
+   "correctAnswer": 2,
+   "explanation": "মধ্যপদ কোনো পদের সঙ্গেই যুক্ত হয় না, তাই সম্পর্ক স্থাপন সম্ভব নয়।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "যুক্তিবিদ্যা",
+   "collection": "মানবিক — যুক্তিবিদ্যা",
+   "chapter": "আরোহ, সংজ্ঞা ও প্রতীকী যুক্তিবিদ্যা",
+   "topic": "আরোহ",
+   "question": "বৈজ্ঞানিক আরোহের আকারগত ভিত্তি কোন দুটি?",
+   "options": [
+    "প্রকৃতির নিয়মানুবর্তিতা নীতি ও কার্যকারণ নিয়ম",
+    "সাদৃশ্য ও প্রকল্প",
+    "নিরীক্ষণ ও পরীক্ষণ",
+    "সংজ্ঞা ও বিভাজন"
+   ],
+   "correctAnswer": 0,
+   "explanation": "নিরীক্ষণ ও পরীক্ষণ আরোহের বস্তুগত ভিত্তি।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "যুক্তিবিদ্যা",
+   "collection": "মানবিক — যুক্তিবিদ্যা",
+   "chapter": "আরোহ, সংজ্ঞা ও প্রতীকী যুক্তিবিদ্যা",
+   "topic": "আরোহ",
+   "question": "পরীক্ষণমূলক পদ্ধতিগুলোর প্রবক্তা হিসেবে কে পরিচিত?",
+   "options": [
+    "জন স্টুয়ার্ট মিল",
+    "জর্জ বুল",
+    "বার্ট্রান্ড রাসেল",
+    "এরিস্টটল"
+   ],
+   "correctAnswer": 0,
+   "explanation": "অন্বয়ী, ব্যতিরেকী, যৌথ অন্বয়ী-ব্যতিরেকী, সহপরিবর্তন ও পরিশেষ, এই পাঁচ পদ্ধতি।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "যুক্তিবিদ্যা",
+   "collection": "মানবিক — যুক্তিবিদ্যা",
+   "chapter": "আরোহ, সংজ্ঞা ও প্রতীকী যুক্তিবিদ্যা",
+   "topic": "আরোহ",
+   "question": "কাক ডাকার পর অতিথি এলে কাকের ডাককে অতিথি আসার কারণ মনে করা কোন অনুপপত্তি?",
+   "options": [
+    "মন্দ উপমা",
+    "চক্রক",
+    "অব্যাপ্য মধ্যপদ",
+    "কাকতালীয়"
+   ],
+   "correctAnswer": 3,
+   "explanation": "শুধু আগে ঘটেছে বলে কোনো ঘটনাকে কারণ ধরা হয়েছে।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "যুক্তিবিদ্যা",
+   "collection": "মানবিক — যুক্তিবিদ্যা",
+   "chapter": "আরোহ, সংজ্ঞা ও প্রতীকী যুক্তিবিদ্যা",
+   "topic": "সংজ্ঞা",
+   "question": "‘মানুষ হয় বুদ্ধিবৃত্তিসম্পন্ন জীব’ সংজ্ঞায় ‘জীব’ কী?",
+   "options": [
+    "উপলক্ষণ",
+    "বিভেদক লক্ষণ",
+    "আসন্নতম জাতি",
+    "অবান্তর লক্ষণ"
+   ],
+   "correctAnswer": 2,
+   "explanation": "যৌক্তিক সংজ্ঞা = আসন্নতম জাতি + বিভেদক লক্ষণ; এখানে বিভেদক লক্ষণ বুদ্ধিবৃত্তি।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "যুক্তিবিদ্যা",
+   "collection": "মানবিক — যুক্তিবিদ্যা",
+   "chapter": "আরোহ, সংজ্ঞা ও প্রতীকী যুক্তিবিদ্যা",
+   "topic": "প্রতীকী যুক্তিবিদ্যা",
+   "question": "p সত্য ও q মিথ্যা হলে ‘p এবং q’ (p • q)-এর সত্যমান কী?",
+   "options": [
+    "অনির্ণেয়",
+    "মিথ্যা",
+    "কখনো সত্য",
+    "সত্য"
+   ],
+   "correctAnswer": 1,
+   "explanation": "সংযৌগিক বাক্য কেবল দুটি অঙ্গবাক্যই সত্য হলে সত্য হয়।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "যুক্তিবিদ্যা",
+   "collection": "মানবিক — যুক্তিবিদ্যা",
+   "chapter": "আরোহ, সংজ্ঞা ও প্রতীকী যুক্তিবিদ্যা",
+   "topic": "প্রতীকী যুক্তিবিদ্যা",
+   "question": "‘যদি p তবে q’ কখন মিথ্যা হয়?",
+   "options": [
+    "p ও q দুটিই মিথ্যা হলে",
+    "p মিথ্যা ও q সত্য হলে",
+    "p ও q দুটিই সত্য হলে",
+    "p সত্য ও q মিথ্যা হলে"
+   ],
+   "correctAnswer": 3,
+   "explanation": "প্রাকল্পিক বাক্য কেবল পূর্বগ সত্য এবং অনুগ মিথ্যা হলে মিথ্যা।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  }
+ ]
+}

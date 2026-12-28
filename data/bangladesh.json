@@ -1,0 +1,2276 @@
+{
+ "questions": [
+  {
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "collection": "সাধারণ জ্ঞান — বাংলাদেশ",
+   "chapter": "প্রাচীন ও মধ্যযুগের বাংলা",
+   "topic": "প্রাচীন জনপদ",
+   "question": "বাংলার প্রাচীনতম জনপদ কোনটি?",
+   "options": [
+    "বঙ্গ",
+    "সমতট",
+    "পুণ্ড্র",
+    "হরিকেল"
+   ],
+   "correctAnswer": 2,
+   "explanation": "পুণ্ড্রের রাজধানী পুণ্ড্রনগর, যা বর্তমান বগুড়ার মহাস্থানগড়।",
+   "difficulty": "easy",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "collection": "সাধারণ জ্ঞান — বাংলাদেশ",
+   "chapter": "প্রাচীন ও মধ্যযুগের বাংলা",
+   "topic": "প্রাচীন জনপদ",
+   "question": "বর্তমান কুমিল্লা অঞ্চল প্রাচীন কোন জনপদের অন্তর্ভুক্ত ছিল?",
+   "options": [
+    "গৌড়",
+    "তাম্রলিপ্ত",
+    "বরেন্দ্র",
+    "সমতট"
+   ],
+   "correctAnswer": 3,
+   "explanation": "কুমিল্লার ময়নামতি অঞ্চল সমতটের কেন্দ্র ছিল।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "collection": "সাধারণ জ্ঞান — বাংলাদেশ",
+   "chapter": "প্রাচীন ও মধ্যযুগের বাংলা",
+   "topic": "প্রাচীন রাজবংশ",
+   "question": "বাংলার প্রথম স্বাধীন ও সার্বভৌম রাজা হিসেবে কে পরিচিত?",
+   "options": [
+    "বিজয় সেন",
+    "শশাঙ্ক",
+    "ধর্মপাল",
+    "গোপাল"
+   ],
+   "correctAnswer": 1,
+   "explanation": "সাত শতকে গৌড়ের রাজা শশাঙ্কের রাজধানী ছিল কর্ণসুবর্ণ।",
+   "difficulty": "easy",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "collection": "সাধারণ জ্ঞান — বাংলাদেশ",
+   "chapter": "প্রাচীন ও মধ্যযুগের বাংলা",
+   "topic": "প্রাচীন রাজবংশ",
+   "question": "নওগাঁর সোমপুর মহাবিহার কে প্রতিষ্ঠা করেন?",
+   "options": [
+    "ধর্মপাল",
+    "গোপাল",
+    "দেবপাল",
+    "মহীপাল"
+   ],
+   "correctAnswer": 0,
+   "explanation": "পাহাড়পুরের এই বৌদ্ধবিহার ১৯৮৫ সালে ইউনেস্কোর বিশ্ব ঐতিহ্য হয়।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "collection": "সাধারণ জ্ঞান — বাংলাদেশ",
+   "chapter": "প্রাচীন ও মধ্যযুগের বাংলা",
+   "topic": "প্রাচীন রাজবংশ",
+   "question": "বাংলার শেষ হিন্দু রাজা, যাঁর সময় বখতিয়ার খলজি নদিয়া জয় করেন, তিনি কে?",
+   "options": [
+    "হেমন্ত সেন",
+    "লক্ষ্মণ সেন",
+    "বিজয় সেন",
+    "বল্লাল সেন"
+   ],
+   "correctAnswer": 1,
+   "explanation": "তেরো শতকের শুরুতে নদিয়া বিজয়ের মধ্য দিয়ে বাংলায় মুসলিম শাসনের সূচনা হয়।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "collection": "সাধারণ জ্ঞান — বাংলাদেশ",
+   "chapter": "প্রাচীন ও মধ্যযুগের বাংলা",
+   "topic": "সুলতানি আমল",
+   "question": "‘শাহ-ই-বাঙ্গালাহ’ উপাধি কার?",
+   "options": [
+    "শামসুদ্দিন ইলিয়াস শাহ",
+    "ফখরুদ্দিন মুবারক শাহ",
+    "গিয়াসউদ্দিন আজম শাহ",
+    "আলাউদ্দিন হোসেন শাহ"
+   ],
+   "correctAnswer": 0,
+   "explanation": "তিনি লখনৌতি, সাতগাঁও ও সোনারগাঁওকে একত্র করে বৃহত্তর বাংলার সুলতান হন।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "collection": "সাধারণ জ্ঞান — বাংলাদেশ",
+   "chapter": "প্রাচীন ও মধ্যযুগের বাংলা",
+   "topic": "সুলতানি আমল",
+   "question": "ইবনে বতুতা যখন বাংলায় আসেন, তখন সোনারগাঁওয়ের শাসক কে ছিলেন?",
+   "options": [
+    "রাজা গণেশ",
+    "নসরত শাহ",
+    "ফখরুদ্দিন মুবারক শাহ",
+    "সিকান্দার শাহ"
+   ],
+   "correctAnswer": 2,
+   "explanation": "মরক্কোর পর্যটক ইবনে বতুতা ১৩৪৬ সালে বাংলায় আসেন।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "collection": "সাধারণ জ্ঞান — বাংলাদেশ",
+   "chapter": "প্রাচীন ও মধ্যযুগের বাংলা",
+   "topic": "সুলতানি আমল",
+   "question": "বাগেরহাটের ষাটগম্বুজ মসজিদ কে নির্মাণ করেন?",
+   "options": [
+    "শাহ জালাল",
+    "শায়েস্তা খান",
+    "ঈসা খাঁ",
+    "খান জাহান আলী"
+   ],
+   "correctAnswer": 3,
+   "explanation": "পনেরো শতকের এই মসজিদ বিশ্ব ঐতিহ্যভুক্ত বাগেরহাট নগরীর অংশ।",
+   "difficulty": "easy",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "collection": "সাধারণ জ্ঞান — বাংলাদেশ",
+   "chapter": "প্রাচীন ও মধ্যযুগের বাংলা",
+   "topic": "মোগল আমল",
+   "question": "ঢাকাকে সুবা বাংলার রাজধানী করেন কে?",
+   "options": [
+    "মীর জুমলা",
+    "মুর্শিদকুলি খান",
+    "শায়েস্তা খান",
+    "ইসলাম খান"
+   ],
+   "correctAnswer": 3,
+   "explanation": "১৬১০ সালে সুবাদার ইসলাম খান রাজধানী ঢাকায় আনেন এবং নাম দেন জাহাঙ্গীরনগর।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "collection": "সাধারণ জ্ঞান — বাংলাদেশ",
+   "chapter": "প্রাচীন ও মধ্যযুগের বাংলা",
+   "topic": "মোগল আমল",
+   "question": "বারোভূঁইয়াদের নেতা কে ছিলেন?",
+   "options": [
+    "কেদার রায়",
+    "ঈসা খাঁ",
+    "চাঁদ রায়",
+    "প্রতাপাদিত্য"
+   ],
+   "correctAnswer": 1,
+   "explanation": "ঈসা খাঁর রাজধানী ছিল সোনারগাঁও। তাঁর পর নেতৃত্ব দেন ছেলে মুসা খাঁ।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "collection": "সাধারণ জ্ঞান — বাংলাদেশ",
+   "chapter": "প্রাচীন ও মধ্যযুগের বাংলা",
+   "topic": "মোগল আমল",
+   "question": "চট্টগ্রাম জয় করে সেখান থেকে মগ ও পর্তুগিজ জলদস্যুদের বিতাড়িত করেন কোন সুবাদার?",
+   "options": [
+    "শায়েস্তা খান",
+    "ইসলাম খান",
+    "শাহ সুজা",
+    "মীর জুমলা"
+   ],
+   "correctAnswer": 0,
+   "explanation": "১৬৬৬ সালে তিনি চট্টগ্রাম জয় করেন এবং নাম রাখেন ইসলামাবাদ।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "collection": "সাধারণ জ্ঞান — বাংলাদেশ",
+   "chapter": "ব্রিটিশ ও পাকিস্তান আমল",
+   "topic": "ব্রিটিশ আমল",
+   "question": "পলাশীর যুদ্ধ কত সালে হয়?",
+   "options": [
+    "১৭৬৫",
+    "১৭৬৪",
+    "১৭৫৭",
+    "১৭৯৩"
+   ],
+   "correctAnswer": 2,
+   "explanation": "২৩ জুন ১৭৫৭ নবাব সিরাজউদ্দৌলা রবার্ট ক্লাইভের বাহিনীর কাছে পরাজিত হন।",
+   "difficulty": "easy",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "collection": "সাধারণ জ্ঞান — বাংলাদেশ",
+   "chapter": "ব্রিটিশ ও পাকিস্তান আমল",
+   "topic": "ব্রিটিশ আমল",
+   "question": "ইস্ট ইন্ডিয়া কোম্পানি বাংলা, বিহার ও উড়িষ্যার দেওয়ানি লাভ করে কত সালে?",
+   "options": [
+    "১৭৬৫",
+    "১৭৭২",
+    "১৭৫৭",
+    "১৭৯৩"
+   ],
+   "correctAnswer": 0,
+   "explanation": "বক্সারের যুদ্ধে জয়ের পর মোগল সম্রাট দ্বিতীয় শাহ আলমের কাছ থেকে দেওয়ানি পায়।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "collection": "সাধারণ জ্ঞান — বাংলাদেশ",
+   "chapter": "ব্রিটিশ ও পাকিস্তান আমল",
+   "topic": "ব্রিটিশ আমল",
+   "question": "চিরস্থায়ী বন্দোবস্ত কে প্রবর্তন করেন?",
+   "options": [
+    "লর্ড ডালহৌসি",
+    "লর্ড কার্জন",
+    "ওয়ারেন হেস্টিংস",
+    "লর্ড কর্নওয়ালিস"
+   ],
+   "correctAnswer": 3,
+   "explanation": "১৭৯৩ সালে চালু হয়ে এটি জমিদারদের জমির স্থায়ী মালিক করে।",
+   "difficulty": "easy",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "collection": "সাধারণ জ্ঞান — বাংলাদেশ",
+   "chapter": "ব্রিটিশ ও পাকিস্তান আমল",
+   "topic": "ব্রিটিশ আমল",
+   "question": "বাংলায় ছিয়াত্তরের মন্বন্তর ইংরেজি কোন সালে হয়?",
+   "options": [
+    "১৯৪৩",
+    "১৭৭০",
+    "১৮৭৬",
+    "১৭৭৬"
+   ],
+   "correctAnswer": 1,
+   "explanation": "‘ছিয়াত্তর’ এসেছে বাংলা ১১৭৬ সন থেকে, যা ইংরেজি ১৭৭০ সাল।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "collection": "সাধারণ জ্ঞান — বাংলাদেশ",
+   "chapter": "ব্রিটিশ ও পাকিস্তান আমল",
+   "topic": "ব্রিটিশ আমল",
+   "question": "ফরায়েজি আন্দোলনের প্রবর্তক কে?",
+   "options": [
+    "মজনু শাহ",
+    "দুদু মিয়া",
+    "হাজী শরীয়তউল্লাহ",
+    "তিতুমীর"
+   ],
+   "correctAnswer": 2,
+   "explanation": "তাঁর মৃত্যুর পর ছেলে দুদু মিয়া নেতৃত্ব দেন। মজনু শাহ ফকির আন্দোলনের নেতা।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "collection": "সাধারণ জ্ঞান — বাংলাদেশ",
+   "chapter": "ব্রিটিশ ও পাকিস্তান আমল",
+   "topic": "ব্রিটিশ আমল",
+   "question": "তিতুমীর কোথায় বাঁশের কেল্লা নির্মাণ করেন?",
+   "options": [
+    "নারিকেলবাড়িয়া",
+    "মহাস্থানগড়",
+    "লালবাগ",
+    "সোনারগাঁও"
+   ],
+   "correctAnswer": 0,
+   "explanation": "১৮৩১ সালে ইংরেজ বাহিনীর আক্রমণে কেল্লা ধ্বংস হয় ও তিতুমীর শহিদ হন।",
+   "difficulty": "easy",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "collection": "সাধারণ জ্ঞান — বাংলাদেশ",
+   "chapter": "ব্রিটিশ ও পাকিস্তান আমল",
+   "topic": "ব্রিটিশ আমল",
+   "question": "বঙ্গভঙ্গ কার্যকর হয় কত সালে?",
+   "options": [
+    "১৯১১",
+    "১৯৪৭",
+    "১৯০৫",
+    "১৯০৬"
+   ],
+   "correctAnswer": 2,
+   "explanation": "লর্ড কার্জনের সময় ১৬ অক্টোবর ১৯০৫ কার্যকর হয় এবং ১৯১১ সালে রদ হয়।",
+   "difficulty": "easy",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "collection": "সাধারণ জ্ঞান — বাংলাদেশ",
+   "chapter": "ব্রিটিশ ও পাকিস্তান আমল",
+   "topic": "ব্রিটিশ আমল",
+   "question": "মুসলিম লীগ কোথায় প্রতিষ্ঠিত হয়?",
+   "options": [
+    "করাচি",
+    "লাহোর",
+    "আলিগড়",
+    "ঢাকা"
+   ],
+   "correctAnswer": 3,
+   "explanation": "১৯০৬ সালে নবাব সলিমুল্লাহর উদ্যোগে ঢাকায় প্রতিষ্ঠিত হয়।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "collection": "সাধারণ জ্ঞান — বাংলাদেশ",
+   "chapter": "ব্রিটিশ ও পাকিস্তান আমল",
+   "topic": "ব্রিটিশ আমল",
+   "question": "লাহোর প্রস্তাব কে উত্থাপন করেন?",
+   "options": [
+    "মুহাম্মদ আলী জিন্নাহ",
+    "এ কে ফজলুল হক",
+    "খাজা নাজিমুদ্দিন",
+    "হোসেন শহীদ সোহরাওয়ার্দী"
+   ],
+   "correctAnswer": 1,
+   "explanation": "২৩ মার্চ ১৯৪০ মুসলিম লীগের লাহোর অধিবেশনে প্রস্তাবটি তোলা হয়।",
+   "difficulty": "easy",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "collection": "সাধারণ জ্ঞান — বাংলাদেশ",
+   "chapter": "ব্রিটিশ ও পাকিস্তান আমল",
+   "topic": "ব্রিটিশ আমল",
+   "question": "অবিভক্ত বাংলার প্রথম মুখ্যমন্ত্রী কে ছিলেন?",
+   "options": [
+    "হোসেন শহীদ সোহরাওয়ার্দী",
+    "আবুল হাশিম",
+    "এ কে ফজলুল হক",
+    "খাজা নাজিমুদ্দিন"
+   ],
+   "correctAnswer": 2,
+   "explanation": "১৯৩৭ সালের নির্বাচনের পর তিনি দায়িত্ব নেন। শেষ মুখ্যমন্ত্রী ছিলেন সোহরাওয়ার্দী।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "collection": "সাধারণ জ্ঞান — বাংলাদেশ",
+   "chapter": "ব্রিটিশ ও পাকিস্তান আমল",
+   "topic": "ভাষা আন্দোলন",
+   "question": "ভাষা আন্দোলনের প্রথম সংগঠন তমদ্দুন মজলিস কার নেতৃত্বে গঠিত হয়?",
+   "options": [
+    "কাজী গোলাম মাহবুব",
+    "আবুল কাশেম",
+    "ধীরেন্দ্রনাথ দত্ত",
+    "শামসুল হক"
+   ],
+   "correctAnswer": 1,
+   "explanation": "১৯৪৭ সালের সেপ্টেম্বরে ঢাকা বিশ্ববিদ্যালয়ের অধ্যাপক আবুল কাশেম এটি গঠন করেন।",
+   "difficulty": "easy",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "collection": "সাধারণ জ্ঞান — বাংলাদেশ",
+   "chapter": "ব্রিটিশ ও পাকিস্তান আমল",
+   "topic": "ভাষা আন্দোলন",
+   "question": "পাকিস্তান গণপরিষদে বাংলাকে পরিষদের অন্যতম ভাষা করার দাবি প্রথম কে তোলেন?",
+   "options": [
+    "মওলানা ভাসানী",
+    "আবদুল মতিন",
+    "এ কে ফজলুল হক",
+    "ধীরেন্দ্রনাথ দত্ত"
+   ],
+   "correctAnswer": 3,
+   "explanation": "২৫ ফেব্রুয়ারি ১৯৪৮ তিনি প্রস্তাবটি উত্থাপন করেন।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "collection": "সাধারণ জ্ঞান — বাংলাদেশ",
+   "chapter": "ব্রিটিশ ও পাকিস্তান আমল",
+   "topic": "ভাষা আন্দোলন",
+   "question": "ইউনেস্কো ২১ ফেব্রুয়ারিকে আন্তর্জাতিক মাতৃভাষা দিবস ঘোষণা করে কত সালে?",
+   "options": [
+    "১৯৯৯",
+    "২০০১",
+    "২০০০",
+    "১৯৯৮"
+   ],
+   "correctAnswer": 0,
+   "explanation": "১৭ নভেম্বর ১৯৯৯ ঘোষণা আসে, ২০০০ সাল থেকে দিবসটি বিশ্বজুড়ে পালিত হয়।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "collection": "সাধারণ জ্ঞান — বাংলাদেশ",
+   "chapter": "ব্রিটিশ ও পাকিস্তান আমল",
+   "topic": "পাকিস্তান আমল",
+   "question": "১৯৫৪ সালের নির্বাচনে যুক্তফ্রন্টের কর্মসূচি কত দফা ছিল?",
+   "options": [
+    "১১ দফা",
+    "১৪ দফা",
+    "২১ দফা",
+    "৬ দফা"
+   ],
+   "correctAnswer": 2,
+   "explanation": "যুক্তফ্রন্টের প্রতীক ছিল নৌকা এবং কর্মসূচির প্রথম দফা ছিল বাংলাকে রাষ্ট্রভাষা করা।",
+   "difficulty": "easy",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "collection": "সাধারণ জ্ঞান — বাংলাদেশ",
+   "chapter": "ব্রিটিশ ও পাকিস্তান আমল",
+   "topic": "পাকিস্তান আমল",
+   "question": "ছয় দফা কর্মসূচি কোথায় উত্থাপন করা হয়?",
+   "options": [
+    "রাওয়ালপিন্ডি",
+    "লাহোর",
+    "ঢাকা",
+    "করাচি"
+   ],
+   "correctAnswer": 1,
+   "explanation": "১৯৬৬ সালের ফেব্রুয়ারিতে লাহোরে বিরোধী দলগুলোর সম্মেলনে শেখ মুজিবুর রহমান তা তুলে ধরেন।",
+   "difficulty": "easy",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "collection": "সাধারণ জ্ঞান — বাংলাদেশ",
+   "chapter": "ব্রিটিশ ও পাকিস্তান আমল",
+   "topic": "পাকিস্তান আমল",
+   "question": "উনসত্তরের গণ-অভ্যুত্থানে ২০ জানুয়ারি শহিদ হন কে?",
+   "options": [
+    "আসাদ",
+    "মতিউর",
+    "ড. শামসুজ্জোহা",
+    "সার্জেন্ট জহুরুল হক"
+   ],
+   "correctAnswer": 0,
+   "explanation": "মতিউর ২৪ জানুয়ারি, জহুরুল হক ১৫ ফেব্রুয়ারি এবং শামসুজ্জোহা ১৮ ফেব্রুয়ারি শহিদ হন।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "collection": "সাধারণ জ্ঞান — বাংলাদেশ",
+   "chapter": "ব্রিটিশ ও পাকিস্তান আমল",
+   "topic": "পাকিস্তান আমল",
+   "question": "১৯৭০ সালের নির্বাচনে আওয়ামী লীগ জাতীয় পরিষদে মোট কতটি আসন পায়?",
+   "options": [
+    "১৬৯",
+    "২৯৮",
+    "১৬২",
+    "১৬৭"
+   ],
+   "correctAnswer": 3,
+   "explanation": "নারী আসনসহ পূর্ব পাকিস্তানের ১৬৯টির মধ্যে ১৬৭টি। প্রাদেশিক পরিষদে পায় ২৯৮টি।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "collection": "সাধারণ জ্ঞান — বাংলাদেশ",
+   "chapter": "মুক্তিযুদ্ধ",
+   "topic": "মুজিবনগর সরকার",
+   "question": "মুজিবনগর সরকার শপথ গ্রহণ করে কবে?",
+   "options": [
+    "১৭ এপ্রিল ১৯৭১",
+    "২৬ মার্চ ১৯৭১",
+    "১০ এপ্রিল ১৯৭১",
+    "২৫ মার্চ ১৯৭১"
+   ],
+   "correctAnswer": 0,
+   "explanation": "সরকার গঠিত হয় ১০ এপ্রিল, শপথ হয় ১৭ এপ্রিল মেহেরপুরের বৈদ্যনাথতলায়।",
+   "difficulty": "easy",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "collection": "সাধারণ জ্ঞান — বাংলাদেশ",
+   "chapter": "মুক্তিযুদ্ধ",
+   "topic": "মুজিবনগর সরকার",
+   "question": "মুজিবনগর সরকারের প্রধানমন্ত্রী কে ছিলেন?",
+   "options": [
+    "সৈয়দ নজরুল ইসলাম",
+    "এ এইচ এম কামারুজ্জামান",
+    "এম মনসুর আলী",
+    "তাজউদ্দীন আহমদ"
+   ],
+   "correctAnswer": 3,
+   "explanation": "নজরুল ইসলাম উপরাষ্ট্রপতি ও অস্থায়ী রাষ্ট্রপতি, মনসুর আলী অর্থমন্ত্রী, কামারুজ্জামান স্বরাষ্ট্রমন্ত্রী ছিলেন।",
+   "difficulty": "easy",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "collection": "সাধারণ জ্ঞান — বাংলাদেশ",
+   "chapter": "মুক্তিযুদ্ধ",
+   "topic": "মুজিবনগর সরকার",
+   "question": "মুজিবনগর সরকারে স্বাধীনতার ঘোষণাপত্র পাঠ করেন কে?",
+   "options": [
+    "আবদুল মান্নান",
+    "অধ্যাপক ইউসুফ আলী",
+    "তাজউদ্দীন আহমদ",
+    "এম এ জি ওসমানী"
+   ],
+   "correctAnswer": 1,
+   "explanation": "১৭ এপ্রিল শপথ অনুষ্ঠানে তিনি ঘোষণাপত্র পাঠ করেন।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "collection": "সাধারণ জ্ঞান — বাংলাদেশ",
+   "chapter": "মুক্তিযুদ্ধ",
+   "topic": "রণাঙ্গন",
+   "question": "মুক্তিযুদ্ধে বাংলাদেশকে কয়টি সেক্টরে ভাগ করা হয়েছিল?",
+   "options": [
+    "৬৪টি",
+    "৯টি",
+    "১১টি",
+    "১০টি"
+   ],
+   "correctAnswer": 2,
+   "explanation": "১১টি সেক্টরে ৬৪টি সাব-সেক্টর ছিল।",
+   "difficulty": "easy",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "collection": "সাধারণ জ্ঞান — বাংলাদেশ",
+   "chapter": "মুক্তিযুদ্ধ",
+   "topic": "রণাঙ্গন",
+   "question": "মুক্তিযুদ্ধের কোন সেক্টরে নিয়মিত সেক্টর কমান্ডার ছিল না?",
+   "options": [
+    "৭ নম্বর",
+    "১০ নম্বর",
+    "১১ নম্বর",
+    "১ নম্বর"
+   ],
+   "correctAnswer": 1,
+   "explanation": "১০ নম্বর ছিল নৌ-সেক্টর; নৌ-কমান্ডোরা যে এলাকায় অভিযান চালাতেন সেই সেক্টরের অধীনে কাজ করতেন।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "collection": "সাধারণ জ্ঞান — বাংলাদেশ",
+   "chapter": "মুক্তিযুদ্ধ",
+   "topic": "রণাঙ্গন",
+   "question": "মুক্তিযুদ্ধে নৌ-কমান্ডোদের ১৫ আগস্ট ১৯৭১-এর অভিযানের নাম কী?",
+   "options": [
+    "অপারেশন ক্লোজডোর",
+    "অপারেশন সার্চলাইট",
+    "অপারেশন বিগ বার্ড",
+    "অপারেশন জ্যাকপট"
+   ],
+   "correctAnswer": 3,
+   "explanation": "চট্টগ্রাম ও মোংলা সমুদ্রবন্দর এবং চাঁদপুর ও নারায়ণগঞ্জ নদীবন্দরে একযোগে অভিযান চলে।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "collection": "সাধারণ জ্ঞান — বাংলাদেশ",
+   "chapter": "মুক্তিযুদ্ধ",
+   "topic": "খেতাব",
+   "question": "মুক্তিযুদ্ধে বীরশ্রেষ্ঠ খেতাব পান কতজন?",
+   "options": [
+    "৭ জন",
+    "৯ জন",
+    "১১ জন",
+    "৬৮ জন"
+   ],
+   "correctAnswer": 0,
+   "explanation": "সাতজনই শহিদ। খেতাবের ক্রম: বীরশ্রেষ্ঠ, বীর উত্তম, বীর বিক্রম, বীর প্রতীক।",
+   "difficulty": "easy",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "collection": "সাধারণ জ্ঞান — বাংলাদেশ",
+   "chapter": "মুক্তিযুদ্ধ",
+   "topic": "খেতাব",
+   "question": "১১ নম্বর সেক্টরে যুদ্ধ করে বীর প্রতীক খেতাব পান কোন নারী মুক্তিযোদ্ধা?",
+   "options": [
+    "জাহানারা ইমাম",
+    "সুফিয়া কামাল",
+    "তারামন বিবি",
+    "সিতারা বেগম"
+   ],
+   "correctAnswer": 2,
+   "explanation": "তারামন বিবি কুড়িগ্রাম অঞ্চলে যুদ্ধ করেন। ক্যাপ্টেন সিতারা বেগমও বীর প্রতীক, তিনি ২ নম্বর সেক্টরের হাসপাতালে চিকিৎসক ছিলেন।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "collection": "সাধারণ জ্ঞান — বাংলাদেশ",
+   "chapter": "মুক্তিযুদ্ধ",
+   "topic": "স্বীকৃতি",
+   "question": "বাংলাদেশকে স্বীকৃতি দেওয়া প্রথম দেশ হিসেবে সাধারণত কোন দেশকে গণ্য করা হয়?",
+   "options": [
+    "ভুটান",
+    "নেপাল",
+    "পোল্যান্ড",
+    "সোভিয়েত ইউনিয়ন"
+   ],
+   "correctAnswer": 0,
+   "explanation": "৬ ডিসেম্বর ১৯৭১ ভুটান ও ভারত স্বীকৃতি দেয়; ভুটানের বার্তা আগে আসে।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "collection": "সাধারণ জ্ঞান — বাংলাদেশ",
+   "chapter": "মুক্তিযুদ্ধ",
+   "topic": "স্বীকৃতি",
+   "question": "আরব দেশগুলোর মধ্যে প্রথম কোন দেশ বাংলাদেশকে স্বীকৃতি দেয়?",
+   "options": [
+    "মিশর",
+    "সৌদি আরব",
+    "ইরাক",
+    "কুয়েত"
+   ],
+   "correctAnswer": 2,
+   "explanation": "১৯৭২ সালের জুলাইয়ে ইরাক স্বীকৃতি দেয়। সৌদি আরব দেয় ১৯৭৫ সালে।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "collection": "সাধারণ জ্ঞান — বাংলাদেশ",
+   "chapter": "মুক্তিযুদ্ধ",
+   "topic": "আত্মসমর্পণ",
+   "question": "১৬ ডিসেম্বর ১৯৭১ পাকিস্তানি বাহিনীর পক্ষে আত্মসমর্পণ দলিলে স্বাক্ষর করেন কে?",
+   "options": [
+    "টিক্কা খান",
+    "ইয়াহিয়া খান",
+    "রাও ফরমান আলী",
+    "এ এ কে নিয়াজী"
+   ],
+   "correctAnswer": 3,
+   "explanation": "যৌথ বাহিনীর পক্ষে স্বাক্ষর করেন জগজিৎ সিং অরোরা। স্থান ছিল রেসকোর্স ময়দান।",
+   "difficulty": "easy",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "collection": "সাধারণ জ্ঞান — বাংলাদেশ",
+   "chapter": "মুক্তিযুদ্ধ",
+   "topic": "আত্মসমর্পণ",
+   "question": "পাকিস্তানি বাহিনীর আত্মসমর্পণ অনুষ্ঠানে মুক্তিবাহিনীর প্রতিনিধিত্ব করেন কে?",
+   "options": [
+    "কাদের সিদ্দিকী",
+    "এ কে খন্দকার",
+    "এম এ রব",
+    "এম এ জি ওসমানী"
+   ],
+   "correctAnswer": 1,
+   "explanation": "গ্রুপ ক্যাপ্টেন এ কে খন্দকার ছিলেন মুক্তিবাহিনীর উপপ্রধান।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "collection": "সাধারণ জ্ঞান — বাংলাদেশ",
+   "chapter": "মুক্তিযুদ্ধ",
+   "topic": "আন্তর্জাতিক সমর্থন",
+   "question": "‘কনসার্ট ফর বাংলাদেশ’ কোথায় অনুষ্ঠিত হয়?",
+   "options": [
+    "কলকাতা",
+    "লন্ডন",
+    "প্যারিস",
+    "নিউইয়র্ক"
+   ],
+   "correctAnswer": 3,
+   "explanation": "১ আগস্ট ১৯৭১ ম্যাডিসন স্কয়ার গার্ডেনে রবিশঙ্কর ও জর্জ হ্যারিসনের উদ্যোগে হয়।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "collection": "সাধারণ জ্ঞান — বাংলাদেশ",
+   "chapter": "সংস্কৃতি, শিক্ষা ও প্রতিষ্ঠান",
+   "topic": "জাতীয় প্রতীক",
+   "question": "বাংলাদেশের জাতীয় পতাকার দৈর্ঘ্য ও প্রস্থের অনুপাত কত?",
+   "options": [
+    "১০ : ৮",
+    "৮ : ৫",
+    "১০ : ৬",
+    "৪ : ৩"
+   ],
+   "correctAnswer": 2,
+   "explanation": "লাল বৃত্তের ব্যাসার্ধ দৈর্ঘ্যের পাঁচ ভাগের এক ভাগ।",
+   "difficulty": "easy",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "collection": "সাধারণ জ্ঞান — বাংলাদেশ",
+   "chapter": "সংস্কৃতি, শিক্ষা ও প্রতিষ্ঠান",
+   "topic": "জাতীয় প্রতীক",
+   "question": "‘আমার সোনার বাংলা’ গানটি কোন আন্দোলনের প্রেক্ষাপটে রচিত?",
+   "options": [
+    "বঙ্গভঙ্গবিরোধী আন্দোলন",
+    "সিপাহি বিদ্রোহ",
+    "ভাষা আন্দোলন",
+    "অসহযোগ আন্দোলন"
+   ],
+   "correctAnswer": 0,
+   "explanation": "রবীন্দ্রনাথ ১৯০৫ সালে গানটি লেখেন। প্রথম দশ চরণ জাতীয় সংগীত।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "collection": "সাধারণ জ্ঞান — বাংলাদেশ",
+   "chapter": "সংস্কৃতি, শিক্ষা ও প্রতিষ্ঠান",
+   "topic": "স্থাপত্য",
+   "question": "জাতীয় স্মৃতিসৌধের স্থপতি কে?",
+   "options": [
+    "মৃণাল হক",
+    "সৈয়দ মাইনুল হোসেন",
+    "হামিদুর রহমান",
+    "লুই আই কান"
+   ],
+   "correctAnswer": 1,
+   "explanation": "সাভারের স্মৃতিসৌধের সাতটি ফলক স্বাধীনতা সংগ্রামের সাতটি পর্যায়ের প্রতীক।",
+   "difficulty": "easy",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "collection": "সাধারণ জ্ঞান — বাংলাদেশ",
+   "chapter": "সংস্কৃতি, শিক্ষা ও প্রতিষ্ঠান",
+   "topic": "স্থাপত্য",
+   "question": "জাতীয় সংসদ ভবনের স্থপতি কে?",
+   "options": [
+    "সৈয়দ মাইনুল হোসেন",
+    "লুই আই কান",
+    "ফজলুর রহমান খান",
+    "মাজহারুল ইসলাম"
+   ],
+   "correctAnswer": 1,
+   "explanation": "মার্কিন স্থপতি লুই আই কান। ফজলুর রহমান খান শিকাগোর সিয়ার্স টাওয়ারের প্রকৌশলী।",
+   "difficulty": "easy",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "collection": "সাধারণ জ্ঞান — বাংলাদেশ",
+   "chapter": "সংস্কৃতি, শিক্ষা ও প্রতিষ্ঠান",
+   "topic": "স্থাপত্য",
+   "question": "ঢাকা বিশ্ববিদ্যালয়ের ‘অপরাজেয় বাংলা’ ভাস্কর্যের ভাস্কর কে?",
+   "options": [
+    "নিতুন কুন্ডু",
+    "শামীম শিকদার",
+    "হামিদুজ্জামান খান",
+    "সৈয়দ আবদুল্লাহ খালিদ"
+   ],
+   "correctAnswer": 3,
+   "explanation": "নিতুন কুন্ডুর কাজ রাজশাহী বিশ্ববিদ্যালয়ের ‘সাবাশ বাংলাদেশ’।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "collection": "সাধারণ জ্ঞান — বাংলাদেশ",
+   "chapter": "সংস্কৃতি, শিক্ষা ও প্রতিষ্ঠান",
+   "topic": "শিল্প",
+   "question": "১৯৪৩ সালের দুর্ভিক্ষের চিত্রমালা এঁকে খ্যাতি পান কে?",
+   "options": [
+    "জয়নুল আবেদিন",
+    "কাইয়ুম চৌধুরী",
+    "কামরুল হাসান",
+    "এস এম সুলতান"
+   ],
+   "correctAnswer": 0,
+   "explanation": "শিল্পাচার্য জয়নুল আবেদিন ঢাকায় চারুকলা শিক্ষাপ্রতিষ্ঠানেরও প্রতিষ্ঠাতা।",
+   "difficulty": "easy",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "collection": "সাধারণ জ্ঞান — বাংলাদেশ",
+   "chapter": "সংস্কৃতি, শিক্ষা ও প্রতিষ্ঠান",
+   "topic": "ঐতিহ্য",
+   "question": "বাংলাদেশের কোন ঐতিহ্য প্রথম ইউনেস্কোর অপরিমেয় ঐতিহ্যের স্বীকৃতি পায়?",
+   "options": [
+    "মঙ্গল শোভাযাত্রা",
+    "জামদানি বয়ন",
+    "বাউল গান",
+    "শীতলপাটি"
+   ],
+   "correctAnswer": 2,
+   "explanation": "বাউল গান ২০০৫ সালে ঘোষিত ও ২০০৮ সালে তালিকাভুক্ত; জামদানি ২০১৩, মঙ্গল শোভাযাত্রা ২০১৬, শীতলপাটি ২০১৭।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "collection": "সাধারণ জ্ঞান — বাংলাদেশ",
+   "chapter": "সংস্কৃতি, শিক্ষা ও প্রতিষ্ঠান",
+   "topic": "ঐতিহ্য",
+   "question": "বাংলাদেশের প্রথম ভৌগোলিক নির্দেশক (GI) পণ্য কোনটি?",
+   "options": [
+    "ইলিশ",
+    "ক্ষীরশাপাতি আম",
+    "মসলিন",
+    "জামদানি"
+   ],
+   "correctAnswer": 3,
+   "explanation": "২০১৬ সালে জামদানি নিবন্ধিত হয়, এরপর ২০১৭ সালে ইলিশ।",
+   "difficulty": "easy",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "collection": "সাধারণ জ্ঞান — বাংলাদেশ",
+   "chapter": "সংস্কৃতি, শিক্ষা ও প্রতিষ্ঠান",
+   "topic": "শিক্ষা",
+   "question": "ঢাকা বিশ্ববিদ্যালয় কত সালে প্রতিষ্ঠিত হয়?",
+   "options": [
+    "১৯৪৭",
+    "১৯০৫",
+    "১৯২১",
+    "১৯১১"
+   ],
+   "correctAnswer": 2,
+   "explanation": "১ জুলাই ১৯২১ শিক্ষা কার্যক্রম শুরু। প্রথম উপাচার্য ফিলিপ জোসেফ হার্টগ।",
+   "difficulty": "easy",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "collection": "সাধারণ জ্ঞান — বাংলাদেশ",
+   "chapter": "সংস্কৃতি, শিক্ষা ও প্রতিষ্ঠান",
+   "topic": "শিক্ষা",
+   "question": "জাতীয় বিশ্ববিদ্যালয় কত সালে প্রতিষ্ঠিত হয়?",
+   "options": [
+    "১৯৯২",
+    "২০০১",
+    "১৯৭৩",
+    "১৯৯০"
+   ],
+   "correctAnswer": 0,
+   "explanation": "জাতীয় বিশ্ববিদ্যালয় আইন, ১৯৯২ অনুযায়ী প্রতিষ্ঠিত; মূল ক্যাম্পাস গাজীপুরে।",
+   "difficulty": "easy",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "collection": "সাধারণ জ্ঞান — বাংলাদেশ",
+   "chapter": "সংস্কৃতি, শিক্ষা ও প্রতিষ্ঠান",
+   "topic": "শিক্ষা",
+   "question": "বাংলা একাডেমি কত সালে প্রতিষ্ঠিত হয়?",
+   "options": [
+    "১৯৫২",
+    "১৯৫৫",
+    "১৯৬১",
+    "১৯৭২"
+   ],
+   "correctAnswer": 1,
+   "explanation": "৩ ডিসেম্বর ১৯৫৫ ঢাকার বর্ধমান হাউসে যাত্রা শুরু।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "collection": "সাধারণ জ্ঞান — বাংলাদেশ",
+   "chapter": "সংস্কৃতি, শিক্ষা ও প্রতিষ্ঠান",
+   "topic": "শিক্ষা",
+   "question": "স্বাধীন বাংলাদেশের প্রথম শিক্ষা কমিশনের প্রধান কে ছিলেন?",
+   "options": [
+    "ড. কুদরাত-এ-খুদা",
+    "মজিদ খান",
+    "কবীর চৌধুরী",
+    "শামসুল হক"
+   ],
+   "correctAnswer": 0,
+   "explanation": "১৯৭২ সালে গঠিত কমিশন ১৯৭৪ সালে প্রতিবেদন দেয়।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "collection": "সাধারণ জ্ঞান — বাংলাদেশ",
+   "chapter": "সংস্কৃতি, শিক্ষা ও প্রতিষ্ঠান",
+   "topic": "নোবেল",
+   "question": "মুহাম্মদ ইউনূস ও গ্রামীণ ব্যাংক কোন বিষয়ে নোবেল পুরস্কার পায়?",
+   "options": [
+    "অর্থনীতি",
+    "শান্তি",
+    "সাহিত্য",
+    "চিকিৎসা"
+   ],
+   "correctAnswer": 1,
+   "explanation": "২০০৬ সালে ক্ষুদ্রঋণের মাধ্যমে দারিদ্র্য কমানোর উদ্যোগের জন্য।",
+   "difficulty": "easy",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "collection": "সাধারণ জ্ঞান — বাংলাদেশ",
+   "chapter": "সংস্কৃতি, শিক্ষা ও প্রতিষ্ঠান",
+   "topic": "নৃগোষ্ঠী",
+   "question": "বাংলাদেশের বৃহত্তম ক্ষুদ্র নৃগোষ্ঠী কোনটি?",
+   "options": [
+    "গারো",
+    "মণিপুরি",
+    "সাঁওতাল",
+    "চাকমা"
+   ],
+   "correctAnswer": 3,
+   "explanation": "২০২২ সালের জনশুমারিতেও চাকমা জনসংখ্যা সবচেয়ে বেশি।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "collection": "সাধারণ জ্ঞান — বাংলাদেশ",
+   "chapter": "সংস্কৃতি, শিক্ষা ও প্রতিষ্ঠান",
+   "topic": "নৃগোষ্ঠী",
+   "question": "‘ওয়ানগালা’ কাদের উৎসব?",
+   "options": [
+    "মারমা",
+    "চাকমা",
+    "গারো",
+    "সাঁওতাল"
+   ],
+   "correctAnswer": 2,
+   "explanation": "গারোদের নবান্ন উৎসব। মারমাদের সাংগ্রাই ও চাকমাদের বিঝু বর্ষবরণের উৎসব।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "collection": "সাধারণ জ্ঞান — বাংলাদেশ",
+   "chapter": "অর্থনীতি, অবকাঠামো ও জনসংখ্যা",
+   "topic": "অবকাঠামো",
+   "question": "পদ্মা সেতু কোন দুই প্রান্তকে যুক্ত করেছে?",
+   "options": [
+    "ভৈরব ও আশুগঞ্জ",
+    "পাটুরিয়া ও দৌলতদিয়া",
+    "আরিচা ও নগরবাড়ি",
+    "মাওয়া ও জাজিরা"
+   ],
+   "correctAnswer": 3,
+   "explanation": "মূল সেতু ৬.১৫ কিলোমিটার, উদ্বোধন হয় ২৫ জুন ২০২২।",
+   "difficulty": "easy",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "collection": "সাধারণ জ্ঞান — বাংলাদেশ",
+   "chapter": "অর্থনীতি, অবকাঠামো ও জনসংখ্যা",
+   "topic": "অবকাঠামো",
+   "question": "রূপপুর পারমাণবিক বিদ্যুৎকেন্দ্র কোন জেলায়?",
+   "options": [
+    "রাজশাহী",
+    "পাবনা",
+    "নাটোর",
+    "কুষ্টিয়া"
+   ],
+   "correctAnswer": 1,
+   "explanation": "রাশিয়ার সহায়তায় ঈশ্বরদীতে নির্মিত, পরিকল্পিত ক্ষমতা ২,৪০০ মেগাওয়াট। ১৭ নভেম্বর ২০২৬ প্রথম ইউনিট জাতীয় গ্রিডে বিদ্যুৎ দেওয়া শুরু করে।\n\nতথ্যসূত্র: https://www.ans.org/news/2026-11-19/article-8591/bangladeshs-rooppur-begins-supplying-nuclear-electricity-to-grid/",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "collection": "সাধারণ জ্ঞান — বাংলাদেশ",
+   "chapter": "অর্থনীতি, অবকাঠামো ও জনসংখ্যা",
+   "topic": "অবকাঠামো",
+   "question": "কর্ণফুলী নদীর তলদেশের টানেল কোন জেলায়?",
+   "options": [
+    "চট্টগ্রাম",
+    "রাঙামাটি",
+    "ফেনী",
+    "কক্সবাজার"
+   ],
+   "correctAnswer": 0,
+   "explanation": "পতেঙ্গা ও আনোয়ারাকে যুক্ত করা টানেলটি ২০২৩ সালের অক্টোবরে চালু হয়।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "collection": "সাধারণ জ্ঞান — বাংলাদেশ",
+   "chapter": "অর্থনীতি, অবকাঠামো ও জনসংখ্যা",
+   "topic": "অবকাঠামো",
+   "question": "মাতারবাড়ী গভীর সমুদ্রবন্দর কোন উপজেলায়?",
+   "options": [
+    "কলাপাড়া",
+    "টেকনাফ",
+    "মহেশখালী",
+    "কুতুবদিয়া"
+   ],
+   "correctAnswer": 2,
+   "explanation": "মহেশখালী কক্সবাজার জেলায়। কলাপাড়ায় পায়রা বন্দর।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "collection": "সাধারণ জ্ঞান — বাংলাদেশ",
+   "chapter": "অর্থনীতি, অবকাঠামো ও জনসংখ্যা",
+   "topic": "অর্থনীতি",
+   "question": "বাংলাদেশের রপ্তানি আয়ের প্রধান খাত কোনটি?",
+   "options": [
+    "হিমায়িত মাছ",
+    "তৈরি পোশাক",
+    "পাটজাত পণ্য",
+    "চামড়া"
+   ],
+   "correctAnswer": 1,
+   "explanation": "মোট রপ্তানি আয়ের চার-পঞ্চমাংশের বেশি আসে পোশাক খাত থেকে।",
+   "difficulty": "easy",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "collection": "সাধারণ জ্ঞান — বাংলাদেশ",
+   "chapter": "অর্থনীতি, অবকাঠামো ও জনসংখ্যা",
+   "topic": "অর্থনীতি",
+   "question": "বাংলাদেশের কেন্দ্রীয় ব্যাংক কোনটি?",
+   "options": [
+    "গ্রামীণ ব্যাংক",
+    "সোনালী ব্যাংক",
+    "বাংলাদেশ ব্যাংক",
+    "জনতা ব্যাংক"
+   ],
+   "correctAnswer": 2,
+   "explanation": "মুদ্রানীতি প্রণয়ন, নোট ইস্যু ও ব্যাংক তদারকি এর কাজ।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "collection": "সাধারণ জ্ঞান — বাংলাদেশ",
+   "chapter": "অর্থনীতি, অবকাঠামো ও জনসংখ্যা",
+   "topic": "জনসংখ্যা",
+   "question": "২০২২ সালের জনশুমারি বাংলাদেশের কততম জনশুমারি?",
+   "options": [
+    "সপ্তম",
+    "চতুর্থ",
+    "পঞ্চম",
+    "ষষ্ঠ"
+   ],
+   "correctAnswer": 3,
+   "explanation": "স্বাধীনতার পর ১৯৭৪, ১৯৮১, ১৯৯১, ২০০১, ২০১১ ও ২০২২ সালে শুমারি হয়েছে। এটি প্রথম ডিজিটাল শুমারি।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "collection": "সাধারণ জ্ঞান — বাংলাদেশ",
+   "chapter": "অর্থনীতি, অবকাঠামো ও জনসংখ্যা",
+   "topic": "পরিকল্পনা",
+   "question": "বাংলাদেশ ব-দ্বীপ পরিকল্পনা কোন সাল পর্যন্ত বিস্তৃত?",
+   "options": [
+    "২১০০",
+    "২০৫০",
+    "২০৪১",
+    "২০৭১"
+   ],
+   "correctAnswer": 0,
+   "explanation": "পানি, জলবায়ু ও ভূমি ব্যবস্থাপনার এই শতবর্ষী পরিকল্পনা ২০১৮ সালে অনুমোদিত হয়।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "collection": "সাধারণ জ্ঞান — বাংলাদেশ",
+   "chapter": "সাম্প্রতিক বাংলাদেশ (২৮ ডিসেম্বর ২০২৬ পর্যন্ত)",
+   "topic": "জুলাই গণ-অভ্যুত্থান",
+   "question": "২০২৪ সালের জুলাই গণ-অভ্যুত্থানে শেখ হাসিনা সরকারের পতন হয় কবে?",
+   "options": [
+    "১৬ জুলাই",
+    "৩ আগস্ট",
+    "৮ আগস্ট",
+    "৫ আগস্ট"
+   ],
+   "correctAnswer": 3,
+   "explanation": "৫ আগস্ট তিনি দেশ ছাড়েন। ৮ আগস্ট মুহাম্মদ ইউনূসের নেতৃত্বে অন্তর্বর্তী সরকার শপথ নেয়।",
+   "difficulty": "easy",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "collection": "সাধারণ জ্ঞান — বাংলাদেশ",
+   "chapter": "সাম্প্রতিক বাংলাদেশ (২৮ ডিসেম্বর ২০২৬ পর্যন্ত)",
+   "topic": "জুলাই গণ-অভ্যুত্থান",
+   "question": "১৬ জুলাই ২০২৪ পুলিশের গুলিতে নিহত আবু সাঈদ কোন বিশ্ববিদ্যালয়ের শিক্ষার্থী ছিলেন?",
+   "options": [
+    "রাজশাহী বিশ্ববিদ্যালয়",
+    "ঢাকা বিশ্ববিদ্যালয়",
+    "বেগম রোকেয়া বিশ্ববিদ্যালয়",
+    "জগন্নাথ বিশ্ববিদ্যালয়"
+   ],
+   "correctAnswer": 2,
+   "explanation": "রংপুরের এই বিশ্ববিদ্যালয়ের ইংরেজি বিভাগের শিক্ষার্থী ছিলেন তিনি।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "collection": "সাধারণ জ্ঞান — বাংলাদেশ",
+   "chapter": "সাম্প্রতিক বাংলাদেশ (২৮ ডিসেম্বর ২০২৬ পর্যন্ত)",
+   "topic": "নির্বাচন ও গণভোট",
+   "question": "২০২৬ সালের জাতীয় সংসদ নির্বাচন অনুষ্ঠিত হয় কবে?",
+   "options": [
+    "১২ ফেব্রুয়ারি",
+    "২৬ মার্চ",
+    "১৭ ফেব্রুয়ারি",
+    "৭ জানুয়ারি"
+   ],
+   "correctAnswer": 0,
+   "explanation": "একই দিনে জুলাই সনদ নিয়ে গণভোটও হয়।\n\nতথ্যসূত্র: https://en.wikipedia.org/wiki/2026_Bangladeshi_general_election",
+   "difficulty": "easy",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "collection": "সাধারণ জ্ঞান — বাংলাদেশ",
+   "chapter": "সাম্প্রতিক বাংলাদেশ (২৮ ডিসেম্বর ২০২৬ পর্যন্ত)",
+   "topic": "নির্বাচন ও গণভোট",
+   "question": "১২ ফেব্রুয়ারি ২০২৬-এর গণভোটের বিষয় কী ছিল?",
+   "options": [
+    "প্রদেশ গঠন",
+    "জুলাই সনদ বাস্তবায়ন",
+    "সংসদের মেয়াদ বৃদ্ধি",
+    "রাষ্ট্রপতির প্রতি আস্থা"
+   ],
+   "correctAnswer": 1,
+   "explanation": "সংবিধান সংস্কারসংক্রান্ত প্রস্তাবে ‘হ্যাঁ’ পক্ষ জয়ী হয়।\n\nতথ্যসূত্র: https://en.wikipedia.org/wiki/2026_Bangladeshi_constitutional_referendum",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "collection": "সাধারণ জ্ঞান — বাংলাদেশ",
+   "chapter": "সাম্প্রতিক বাংলাদেশ (২৮ ডিসেম্বর ২০২৬ পর্যন্ত)",
+   "topic": "রাষ্ট্র ও সরকার",
+   "question": "২০২৬ সালের ফেব্রুয়ারিতে বাংলাদেশের প্রধানমন্ত্রী হিসেবে দায়িত্ব নেন কে?",
+   "options": [
+    "তারেক রহমান",
+    "শফিকুর রহমান",
+    "মির্জা ফখরুল ইসলাম আলমগীর",
+    "মুহাম্মদ ইউনূস"
+   ],
+   "correctAnswer": 0,
+   "explanation": "বিএনপি সংখ্যাগরিষ্ঠতা পাওয়ার পর ১৭ ফেব্রুয়ারি তিনি দায়িত্ব নেন।\n\nতথ্যসূত্র: https://en.wikipedia.org/wiki/2026_in_Bangladesh",
+   "difficulty": "easy",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "collection": "সাধারণ জ্ঞান — বাংলাদেশ",
+   "chapter": "সাম্প্রতিক বাংলাদেশ (২৮ ডিসেম্বর ২০২৬ পর্যন্ত)",
+   "topic": "রাষ্ট্র ও সরকার",
+   "question": "২০২৬ সালের আগস্টে শপথ নেওয়া বাংলাদেশের ২৩তম রাষ্ট্রপতি কে?",
+   "options": [
+    "অলি আহমদ",
+    "হাফিজ উদ্দিন আহমদ",
+    "মোহাম্মদ সাহাবুদ্দিন",
+    "মির্জা ফখরুল ইসলাম আলমগীর"
+   ],
+   "correctAnswer": 3,
+   "explanation": "মোহাম্মদ সাহাবুদ্দিনের পদত্যাগের পর সংসদ সদস্যদের ভোটে তিনি নির্বাচিত হন।\n\nতথ্যসূত্র: https://en.prothomalo.com/bangladesh/government/whhn66sqaq",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "বাংলাদেশ বিষয়াবলি",
+   "collection": "সাধারণ জ্ঞান — বাংলাদেশ",
+   "chapter": "সাম্প্রতিক বাংলাদেশ (২৮ ডিসেম্বর ২০২৬ পর্যন্ত)",
+   "topic": "অর্থনীতি",
+   "question": "জাতিসংঘের সর্বশেষ সিদ্ধান্ত অনুযায়ী বাংলাদেশ কত সালে স্বল্পোন্নত দেশের তালিকা থেকে উত্তীর্ণ হবে?",
+   "options": [
+    "২০২৭",
+    "২০২৬",
+    "২০২৯",
+    "২০৩১"
+   ],
+   "correctAnswer": 2,
+   "explanation": "আগের নির্ধারিত তারিখ ছিল ২৪ নভেম্বর ২০২৬। তিন বছর পিছিয়ে তা ২৪ নভেম্বর ২০২৯ করা হয়েছে।\n\nতথ্যসূত্র: https://www.tbsnews.net/bangladesh/bangladesh-gets-3-more-years-ldc-graduation-1587421",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  }
+ ]
+}

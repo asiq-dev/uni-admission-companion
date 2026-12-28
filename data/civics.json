@@ -1,0 +1,964 @@
+{
+ "questions": [
+  {
+   "subject": "পৌরনীতি ও সুশাসন",
+   "collection": "মানবিক — পৌরনীতি ও সুশাসন",
+   "chapter": "রাষ্ট্র, সরকার ও সুশাসন",
+   "topic": "পৌরনীতি",
+   "question": "‘Civics’ শব্দটি কোন ভাষা থেকে এসেছে?",
+   "options": [
+    "ফরাসি",
+    "গ্রিক",
+    "আরবি",
+    "লাতিন"
+   ],
+   "correctAnswer": 3,
+   "explanation": "লাতিন Civis (নাগরিক) ও Civitas (নগররাষ্ট্র) থেকে এসেছে।",
+   "difficulty": "easy",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "পৌরনীতি ও সুশাসন",
+   "collection": "মানবিক — পৌরনীতি ও সুশাসন",
+   "chapter": "রাষ্ট্র, সরকার ও সুশাসন",
+   "topic": "রাষ্ট্রের উপাদান",
+   "question": "রাষ্ট্রের উপাদান কয়টি?",
+   "options": [
+    "৩টি",
+    "৪টি",
+    "৫টি",
+    "৬টি"
+   ],
+   "correctAnswer": 1,
+   "explanation": "জনসমষ্টি, নির্দিষ্ট ভূখণ্ড, সরকার ও সার্বভৌমত্ব।",
+   "difficulty": "easy",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "পৌরনীতি ও সুশাসন",
+   "collection": "মানবিক — পৌরনীতি ও সুশাসন",
+   "chapter": "রাষ্ট্র, সরকার ও সুশাসন",
+   "topic": "রাষ্ট্রের উপাদান",
+   "question": "রাষ্ট্রের সবচেয়ে গুরুত্বপূর্ণ উপাদান কোনটি?",
+   "options": [
+    "জনসমষ্টি",
+    "সরকার",
+    "সার্বভৌমত্ব",
+    "ভূখণ্ড"
+   ],
+   "correctAnswer": 2,
+   "explanation": "সার্বভৌমত্ব রাষ্ট্রকে অন্য সব সংগঠন থেকে আলাদা করে।",
+   "difficulty": "easy",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "পৌরনীতি ও সুশাসন",
+   "collection": "মানবিক — পৌরনীতি ও সুশাসন",
+   "chapter": "রাষ্ট্র, সরকার ও সুশাসন",
+   "topic": "রাষ্ট্রের উৎপত্তি",
+   "question": "‘সামাজিক চুক্তি’ মতবাদের প্রবক্তা কারা?",
+   "options": [
+    "হবস, লক ও রুশো",
+    "প্লেটো, এরিস্টটল ও সক্রেটিস",
+    "মার্কস, এঙ্গেলস ও লেনিন",
+    "মন্টেস্কু, বেন্থাম ও মিল"
+   ],
+   "correctAnswer": 0,
+   "explanation": "এ মতে জনগণের চুক্তির ফলে রাষ্ট্রের সৃষ্টি।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "পৌরনীতি ও সুশাসন",
+   "collection": "মানবিক — পৌরনীতি ও সুশাসন",
+   "chapter": "রাষ্ট্র, সরকার ও সুশাসন",
+   "topic": "রাষ্ট্রচিন্তা",
+   "question": "‘The Republic’ গ্রন্থের রচয়িতা কে?",
+   "options": [
+    "এরিস্টটল",
+    "সক্রেটিস",
+    "প্লেটো",
+    "সিসেরো"
+   ],
+   "correctAnswer": 2,
+   "explanation": "এরিস্টটলের বিখ্যাত গ্রন্থ ‘The Politics’।",
+   "difficulty": "easy",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "পৌরনীতি ও সুশাসন",
+   "collection": "মানবিক — পৌরনীতি ও সুশাসন",
+   "chapter": "রাষ্ট্র, সরকার ও সুশাসন",
+   "topic": "রাষ্ট্রচিন্তা",
+   "question": "‘মানুষ স্বভাবতই সামাজিক ও রাজনৈতিক জীব’ উক্তিটি কার?",
+   "options": [
+    "প্লেটো",
+    "এরিস্টটল",
+    "ম্যাকাইভার",
+    "রুশো"
+   ],
+   "correctAnswer": 1,
+   "explanation": "তিনি আরও বলেন, যে সমাজে বাস করে না সে হয় দেবতা, না হয় পশু।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "পৌরনীতি ও সুশাসন",
+   "collection": "মানবিক — পৌরনীতি ও সুশাসন",
+   "chapter": "রাষ্ট্র, সরকার ও সুশাসন",
+   "topic": "রাষ্ট্রচিন্তা",
+   "question": "ক্ষমতা স্বতন্ত্রীকরণ নীতির প্রধান প্রবক্তা কে?",
+   "options": [
+    "মন্টেস্কু",
+    "রুশো",
+    "হ্যারল্ড লাস্কি",
+    "জন লক"
+   ],
+   "correctAnswer": 0,
+   "explanation": "১৭৪৮ সালের ‘The Spirit of Laws’ গ্রন্থে তিনি তত্ত্বটি ব্যাখ্যা করেন।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "পৌরনীতি ও সুশাসন",
+   "collection": "মানবিক — পৌরনীতি ও সুশাসন",
+   "chapter": "রাষ্ট্র, সরকার ও সুশাসন",
+   "topic": "আইন",
+   "question": "আইনের সবচেয়ে প্রাচীন উৎস কোনটি?",
+   "options": [
+    "আইনসভা",
+    "ধর্ম",
+    "বিচারকের রায়",
+    "প্রথা"
+   ],
+   "correctAnswer": 3,
+   "explanation": "রাষ্ট্র সৃষ্টির আগে থেকেই প্রচলিত আচার মানুষ মেনে চলত। আধুনিক যুগে প্রধান উৎস আইনসভা।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "পৌরনীতি ও সুশাসন",
+   "collection": "মানবিক — পৌরনীতি ও সুশাসন",
+   "chapter": "রাষ্ট্র, সরকার ও সুশাসন",
+   "topic": "আইন",
+   "question": "আইনের শাসন ধারণাটির বিখ্যাত ব্যাখ্যাকার কে?",
+   "options": [
+    "এ ভি ডাইসি",
+    "জন অস্টিন",
+    "জন স্টুয়ার্ট মিল",
+    "জেরেমি বেন্থাম"
+   ],
+   "correctAnswer": 0,
+   "explanation": "তাঁর মতে আইনের চোখে সবাই সমান এবং আইন ছাড়া কাউকে শাস্তি দেওয়া যায় না।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "পৌরনীতি ও সুশাসন",
+   "collection": "মানবিক — পৌরনীতি ও সুশাসন",
+   "chapter": "রাষ্ট্র, সরকার ও সুশাসন",
+   "topic": "সুশাসন",
+   "question": "‘Good Governance’-এর বাংলা প্রতিশব্দ কোনটি?",
+   "options": [
+    "আইনের শাসন",
+    "সুশাসন",
+    "ই-শাসন",
+    "স্বশাসন"
+   ],
+   "correctAnswer": 1,
+   "explanation": "স্বচ্ছতা, জবাবদিহি, অংশগ্রহণ ও আইনের শাসন সুশাসনের বৈশিষ্ট্য।",
+   "difficulty": "easy",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "পৌরনীতি ও সুশাসন",
+   "collection": "মানবিক — পৌরনীতি ও সুশাসন",
+   "chapter": "রাষ্ট্র, সরকার ও সুশাসন",
+   "topic": "সুশাসন",
+   "question": "সুশাসন ধারণাটি ১৯৮৯ সালে প্রথম ব্যাপকভাবে সামনে আনে কোন সংস্থা?",
+   "options": [
+    "সার্ক",
+    "ইউনেস্কো",
+    "বিশ্বব্যাংক",
+    "আইএলও"
+   ],
+   "correctAnswer": 2,
+   "explanation": "আফ্রিকার উন্নয়নসংকট নিয়ে ১৯৮৯ সালের সমীক্ষায় বিশ্বব্যাংক শাসনসংকটের কথা বলে।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "পৌরনীতি ও সুশাসন",
+   "collection": "মানবিক — পৌরনীতি ও সুশাসন",
+   "chapter": "রাষ্ট্র, সরকার ও সুশাসন",
+   "topic": "সুশাসন",
+   "question": "ই-গভর্নেন্সের মূল সুবিধা কোনটি?",
+   "options": [
+    "কর দিতে হয় না",
+    "নির্বাচন বাতিল হয়",
+    "আইনসভা অপ্রয়োজনীয় হয়",
+    "সেবা দ্রুত ও স্বচ্ছ হয়"
+   ],
+   "correctAnswer": 3,
+   "explanation": "তথ্যপ্রযুক্তির মাধ্যমে সেবা দিলে সময়, খরচ ও দুর্নীতির সুযোগ কমে।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "পৌরনীতি ও সুশাসন",
+   "collection": "মানবিক — পৌরনীতি ও সুশাসন",
+   "chapter": "রাষ্ট্র, সরকার ও সুশাসন",
+   "topic": "সরকারের শ্রেণি",
+   "question": "সংসদীয় সরকারে মন্ত্রিপরিষদ কার কাছে যৌথভাবে দায়ী?",
+   "options": [
+    "রাষ্ট্রপতির কাছে",
+    "আইনসভার কাছে",
+    "বিচার বিভাগের কাছে",
+    "আমলাদের কাছে"
+   ],
+   "correctAnswer": 1,
+   "explanation": "আইনসভার আস্থা হারালে মন্ত্রিপরিষদকে পদত্যাগ করতে হয়।",
+   "difficulty": "easy",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "পৌরনীতি ও সুশাসন",
+   "collection": "মানবিক — পৌরনীতি ও সুশাসন",
+   "chapter": "রাষ্ট্র, সরকার ও সুশাসন",
+   "topic": "সরকারের শ্রেণি",
+   "question": "যুক্তরাষ্ট্রীয় সরকারের অপরিহার্য বৈশিষ্ট্য কোনটি?",
+   "options": [
+    "কেন্দ্র ও অঙ্গরাজ্যের মধ্যে ক্ষমতা বণ্টন",
+    "বংশানুক্রমিক রাষ্ট্রপ্রধান",
+    "একদলীয় ব্যবস্থা",
+    "অলিখিত সংবিধান"
+   ],
+   "correctAnswer": 0,
+   "explanation": "সংবিধানের মাধ্যমে দুই স্তরের সরকারের ক্ষমতা ভাগ করা থাকে।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "পৌরনীতি ও সুশাসন",
+   "collection": "মানবিক — পৌরনীতি ও সুশাসন",
+   "chapter": "রাষ্ট্র, সরকার ও সুশাসন",
+   "topic": "সংবিধান",
+   "question": "অলিখিত সংবিধানের উদাহরণ কোন দেশের?",
+   "options": [
+    "বাংলাদেশ",
+    "যুক্তরাষ্ট্র",
+    "ভারত",
+    "যুক্তরাজ্য"
+   ],
+   "correctAnswer": 3,
+   "explanation": "ব্রিটিশ সংবিধান প্রথা, আদালতের রায় ও বিভিন্ন আইনের সমষ্টি; একক দলিলে লেখা নেই।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "পৌরনীতি ও সুশাসন",
+   "collection": "মানবিক — পৌরনীতি ও সুশাসন",
+   "chapter": "রাষ্ট্র, সরকার ও সুশাসন",
+   "topic": "গণতন্ত্র",
+   "question": "‘জনগণের জন্য, জনগণের দ্বারা, জনগণের সরকার’ কার উক্তি?",
+   "options": [
+    "উইনস্টন চার্চিল",
+    "জর্জ ওয়াশিংটন",
+    "আব্রাহাম লিংকন",
+    "জন লক"
+   ],
+   "correctAnswer": 2,
+   "explanation": "১৮৬৩ সালের গেটিসবার্গ ভাষণে তিনি এ কথা বলেন।",
+   "difficulty": "easy",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "পৌরনীতি ও সুশাসন",
+   "collection": "মানবিক — পৌরনীতি ও সুশাসন",
+   "chapter": "রাষ্ট্র, সরকার ও সুশাসন",
+   "topic": "নাগরিকতা",
+   "question": "জন্মস্থান নীতিতে নাগরিকতা নির্ধারিত হয় কীসের ভিত্তিতে?",
+   "options": [
+    "যে দেশে জন্ম, সেই দেশের ভিত্তিতে",
+    "ভাষার ভিত্তিতে",
+    "সম্পত্তির ভিত্তিতে",
+    "মা-বাবার নাগরিকতার ভিত্তিতে"
+   ],
+   "correctAnswer": 0,
+   "explanation": "মা-বাবার নাগরিকতা অনুযায়ী হলে তাকে জন্মনীতি বা রক্তের সম্পর্ক নীতি বলে।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "পৌরনীতি ও সুশাসন",
+   "collection": "মানবিক — পৌরনীতি ও সুশাসন",
+   "chapter": "রাষ্ট্র, সরকার ও সুশাসন",
+   "topic": "অধিকার",
+   "question": "তথ্য অধিকার আইন বাংলাদেশে কত সালে প্রণীত হয়?",
+   "options": [
+    "১৯৯৬",
+    "২০১১",
+    "২০০৬",
+    "২০০৯"
+   ],
+   "correctAnswer": 3,
+   "explanation": "নাগরিককে সরকারি কর্তৃপক্ষের কাছ থেকে তথ্য পাওয়ার অধিকার দেয়।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "পৌরনীতি ও সুশাসন",
+   "collection": "মানবিক — পৌরনীতি ও সুশাসন",
+   "chapter": "বাংলাদেশের সংবিধান (১৯৭২)",
+   "topic": "সংবিধান প্রণয়ন",
+   "question": "বাংলাদেশের সংবিধান কার্যকর হয় কবে?",
+   "options": [
+    "৪ নভেম্বর ১৯৭২",
+    "২৬ মার্চ ১৯৭২",
+    "১৬ ডিসেম্বর ১৯৭২",
+    "১০ এপ্রিল ১৯৭২"
+   ],
+   "correctAnswer": 2,
+   "explanation": "গণপরিষদে গৃহীত হয় ৪ নভেম্বর এবং কার্যকর হয় প্রথম বিজয় দিবসে।",
+   "difficulty": "easy",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "পৌরনীতি ও সুশাসন",
+   "collection": "মানবিক — পৌরনীতি ও সুশাসন",
+   "chapter": "বাংলাদেশের সংবিধান (১৯৭২)",
+   "topic": "সংবিধান প্রণয়ন",
+   "question": "বাংলাদেশের সংবিধান প্রণয়ন কমিটির সভাপতি কে ছিলেন?",
+   "options": [
+    "আবু সাঈদ চৌধুরী",
+    "ড. কামাল হোসেন",
+    "তাজউদ্দীন আহমদ",
+    "সুরঞ্জিত সেনগুপ্ত"
+   ],
+   "correctAnswer": 1,
+   "explanation": "কমিটির সদস্য ছিলেন ৩৪ জন।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "পৌরনীতি ও সুশাসন",
+   "collection": "মানবিক — পৌরনীতি ও সুশাসন",
+   "chapter": "বাংলাদেশের সংবিধান (১৯৭২)",
+   "topic": "সংবিধানের কাঠামো",
+   "question": "১৯৭২ সালের সংবিধানে অনুচ্ছেদ কতটি?",
+   "options": [
+    "১১১টি",
+    "১৪২টি",
+    "১৫০টি",
+    "১৫৩টি"
+   ],
+   "correctAnswer": 3,
+   "explanation": "অনুচ্ছেদগুলো ১১টি ভাগে বিন্যস্ত।",
+   "difficulty": "easy",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "পৌরনীতি ও সুশাসন",
+   "collection": "মানবিক — পৌরনীতি ও সুশাসন",
+   "chapter": "বাংলাদেশের সংবিধান (১৯৭২)",
+   "topic": "সংবিধানের অনুচ্ছেদ",
+   "question": "বাংলাদেশের সংবিধানের কোন অনুচ্ছেদে ‘আইনের দৃষ্টিতে সমতা’র কথা আছে?",
+   "options": [
+    "২৭",
+    "৩১",
+    "৩৯",
+    "২৮"
+   ],
+   "correctAnswer": 0,
+   "explanation": "‘সকল নাগরিক আইনের দৃষ্টিতে সমান এবং আইনের সমান আশ্রয় লাভের অধিকারী।’",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "পৌরনীতি ও সুশাসন",
+   "collection": "মানবিক — পৌরনীতি ও সুশাসন",
+   "chapter": "বাংলাদেশের সংবিধান (১৯৭২)",
+   "topic": "সংবিধানের অনুচ্ছেদ",
+   "question": "চিন্তা, বিবেক ও বাকস্বাধীনতার কথা বাংলাদেশের সংবিধানের কোন অনুচ্ছেদে আছে?",
+   "options": [
+    "৪১",
+    "৩৯",
+    "৩৬",
+    "৩৭"
+   ],
+   "correctAnswer": 1,
+   "explanation": "৩৬ চলাফেরা, ৩৭ সমাবেশ এবং ৪১ ধর্মীয় স্বাধীনতা বিষয়ে।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "পৌরনীতি ও সুশাসন",
+   "collection": "মানবিক — পৌরনীতি ও সুশাসন",
+   "chapter": "বাংলাদেশের সংবিধান (১৯৭২)",
+   "topic": "সংবিধানের অনুচ্ছেদ",
+   "question": "বাংলাদেশের সংবিধানে ন্যায়পালের বিধান কোন অনুচ্ছেদে আছে?",
+   "options": [
+    "৬৫",
+    "১৩৭",
+    "৭৭",
+    "১১৭"
+   ],
+   "correctAnswer": 2,
+   "explanation": "৬৫ সংসদ প্রতিষ্ঠা, ১১৭ প্রশাসনিক ট্রাইব্যুনাল, ১৩৭ সরকারি কর্ম কমিশন বিষয়ে।",
+   "difficulty": "hard",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "পৌরনীতি ও সুশাসন",
+   "collection": "মানবিক — পৌরনীতি ও সুশাসন",
+   "chapter": "বাংলাদেশের সংবিধান (১৯৭২)",
+   "topic": "সংবিধানের অনুচ্ছেদ",
+   "question": "বাংলাদেশের সংবিধানের কোন ভাগে মৌলিক অধিকার বর্ণিত আছে?",
+   "options": [
+    "তৃতীয় ভাগ",
+    "পঞ্চম ভাগ",
+    "চতুর্থ ভাগ",
+    "দ্বিতীয় ভাগ"
+   ],
+   "correctAnswer": 0,
+   "explanation": "দ্বিতীয় ভাগে রাষ্ট্র পরিচালনার মূলনীতি, চতুর্থ ভাগে নির্বাহী বিভাগ, পঞ্চম ভাগে আইনসভা।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "পৌরনীতি ও সুশাসন",
+   "collection": "মানবিক — পৌরনীতি ও সুশাসন",
+   "chapter": "বাংলাদেশের সংবিধান (১৯৭২)",
+   "topic": "সংবিধান সংশোধনী",
+   "question": "কোন সংশোধনীর মাধ্যমে ১৯৯১ সালে সংসদীয় সরকারব্যবস্থা ফিরে আসে?",
+   "options": [
+    "একাদশ",
+    "চতুর্থ",
+    "দ্বাদশ",
+    "ত্রয়োদশ"
+   ],
+   "correctAnswer": 2,
+   "explanation": "চতুর্থ সংশোধনীতে (১৯৭৫) রাষ্ট্রপতিশাসিত ব্যবস্থা চালু হয়েছিল।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "পৌরনীতি ও সুশাসন",
+   "collection": "মানবিক — পৌরনীতি ও সুশাসন",
+   "chapter": "বাংলাদেশের সংবিধান (১৯৭২)",
+   "topic": "সংবিধান সংশোধনী",
+   "question": "১৯৯৬ সালে তত্ত্বাবধায়ক সরকারব্যবস্থা সংবিধানে যুক্ত হয় কোন সংশোধনীতে?",
+   "options": [
+    "চতুর্দশ",
+    "পঞ্চদশ",
+    "দ্বাদশ",
+    "ত্রয়োদশ"
+   ],
+   "correctAnswer": 3,
+   "explanation": "২০১১ সালের পঞ্চদশ সংশোধনীতে ব্যবস্থাটি বাদ দেওয়া হয়।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "পৌরনীতি ও সুশাসন",
+   "collection": "মানবিক — পৌরনীতি ও সুশাসন",
+   "chapter": "বাংলাদেশের সংবিধান (১৯৭২)",
+   "topic": "জাতীয় সংসদ",
+   "question": "১৯৭২ সালের সংবিধান অনুযায়ী জাতীয় সংসদের সরাসরি নির্বাচিত আসন কতটি?",
+   "options": [
+    "৩১৫",
+    "৩০০",
+    "৩৫০",
+    "৩৩০"
+   ],
+   "correctAnswer": 1,
+   "explanation": "একক আঞ্চলিক নির্বাচনী এলাকা থেকে প্রত্যক্ষ ভোটে ৩০০ জন নির্বাচিত হন।",
+   "difficulty": "easy",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "পৌরনীতি ও সুশাসন",
+   "collection": "মানবিক — পৌরনীতি ও সুশাসন",
+   "chapter": "বাংলাদেশের সংবিধান (১৯৭২)",
+   "topic": "বিচার বিভাগ",
+   "question": "বাংলাদেশের সুপ্রিম কোর্ট কোন দুটি বিভাগ নিয়ে গঠিত?",
+   "options": [
+    "হাইকোর্ট বিভাগ ও ট্রাইব্যুনাল",
+    "আপিল বিভাগ ও হাইকোর্ট বিভাগ",
+    "আপিল বিভাগ ও জেলা আদালত",
+    "দেওয়ানি ও ফৌজদারি বিভাগ"
+   ],
+   "correctAnswer": 1,
+   "explanation": "প্রধান বিচারপতি সুপ্রিম কোর্টের প্রধান।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "পৌরনীতি ও সুশাসন",
+   "collection": "মানবিক — পৌরনীতি ও সুশাসন",
+   "chapter": "বাংলাদেশের সংবিধান (১৯৭২)",
+   "topic": "স্থানীয় সরকার",
+   "question": "বাংলাদেশে পল্লি অঞ্চলের স্থানীয় সরকারের সর্বনিম্ন স্তর কোনটি?",
+   "options": [
+    "জেলা পরিষদ",
+    "পৌরসভা",
+    "উপজেলা পরিষদ",
+    "ইউনিয়ন পরিষদ"
+   ],
+   "correctAnswer": 3,
+   "explanation": "একজন চেয়ারম্যান, নয়জন সাধারণ সদস্য ও তিনজন সংরক্ষিত নারী সদস্য থাকেন।",
+   "difficulty": "easy",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  }
+ ]
+}

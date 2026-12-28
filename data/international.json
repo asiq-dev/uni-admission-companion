@@ -1,0 +1,1828 @@
+{
+ "questions": [
+  {
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "collection": "সাধারণ জ্ঞান — আন্তর্জাতিক",
+   "chapter": "জাতিসংঘ ও আন্তর্জাতিক সংস্থা",
+   "topic": "জাতিসংঘ",
+   "question": "জাতিসংঘ প্রতিষ্ঠিত হয় কবে?",
+   "options": [
+    "১০ ডিসেম্বর ১৯৪৮",
+    "২৬ জুন ১৯৪৫",
+    "১০ জানুয়ারি ১৯২০",
+    "২৪ অক্টোবর ১৯৪৫"
+   ],
+   "correctAnswer": 3,
+   "explanation": "সনদ স্বাক্ষরিত হয় ২৬ জুন, কার্যকর হয় ২৪ অক্টোবর ১৯৪৫।",
+   "difficulty": "easy",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "collection": "সাধারণ জ্ঞান — আন্তর্জাতিক",
+   "chapter": "জাতিসংঘ ও আন্তর্জাতিক সংস্থা",
+   "topic": "জাতিসংঘ",
+   "question": "বাংলাদেশ জাতিসংঘের কততম সদস্য?",
+   "options": [
+    "১৩৭তম",
+    "১৩৬তম",
+    "১৩৪তম",
+    "১২৬তম"
+   ],
+   "correctAnswer": 1,
+   "explanation": "১৭ সেপ্টেম্বর ১৯৭৪ সদস্যপদ লাভ করে।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "collection": "সাধারণ জ্ঞান — আন্তর্জাতিক",
+   "chapter": "জাতিসংঘ ও আন্তর্জাতিক সংস্থা",
+   "topic": "জাতিসংঘ",
+   "question": "জাতিসংঘ নিরাপত্তা পরিষদের স্থায়ী সদস্য কয়টি?",
+   "options": [
+    "৫টি",
+    "৭টি",
+    "১০টি",
+    "১৫টি"
+   ],
+   "correctAnswer": 0,
+   "explanation": "যুক্তরাষ্ট্র, যুক্তরাজ্য, ফ্রান্স, রাশিয়া ও চীন। অস্থায়ী সদস্য ১০টি।",
+   "difficulty": "easy",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "collection": "সাধারণ জ্ঞান — আন্তর্জাতিক",
+   "chapter": "জাতিসংঘ ও আন্তর্জাতিক সংস্থা",
+   "topic": "জাতিসংঘ",
+   "question": "নিরাপত্তা পরিষদের অস্থায়ী সদস্যদের মেয়াদ কত বছর?",
+   "options": [
+    "১ বছর",
+    "৩ বছর",
+    "২ বছর",
+    "৫ বছর"
+   ],
+   "correctAnswer": 2,
+   "explanation": "সাধারণ পরিষদ দুই বছরের জন্য অস্থায়ী সদস্য নির্বাচন করে।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "collection": "সাধারণ জ্ঞান — আন্তর্জাতিক",
+   "chapter": "জাতিসংঘ ও আন্তর্জাতিক সংস্থা",
+   "topic": "জাতিসংঘ",
+   "question": "জাতিসংঘের প্রথম মহাসচিব কে ছিলেন?",
+   "options": [
+    "কুর্ট ওয়াল্ডহেইম",
+    "ট্রিগভে লি",
+    "দাগ হ্যামারশোল্ড",
+    "উ থান্ট"
+   ],
+   "correctAnswer": 1,
+   "explanation": "নরওয়ের ট্রিগভে লি ১৯৪৬ থেকে ১৯৫২ সাল পর্যন্ত দায়িত্ব পালন করেন।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "collection": "সাধারণ জ্ঞান — আন্তর্জাতিক",
+   "chapter": "জাতিসংঘ ও আন্তর্জাতিক সংস্থা",
+   "topic": "জাতিসংঘ",
+   "question": "আন্তর্জাতিক বিচার আদালতের সদর দপ্তর কোথায়?",
+   "options": [
+    "নিউইয়র্ক",
+    "ভিয়েনা",
+    "দ্য হেগ",
+    "জেনেভা"
+   ],
+   "correctAnswer": 2,
+   "explanation": "এর বিচারক ১৫ জন এবং মেয়াদ ৯ বছর।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "collection": "সাধারণ জ্ঞান — আন্তর্জাতিক",
+   "chapter": "জাতিসংঘ ও আন্তর্জাতিক সংস্থা",
+   "topic": "জাতিসংঘ",
+   "question": "সর্বজনীন মানবাধিকার ঘোষণাপত্র গৃহীত হয় কবে?",
+   "options": [
+    "২০ নভেম্বর ১৯৮৯",
+    "৮ মার্চ ১৯৭৫",
+    "২৪ অক্টোবর ১৯৪৫",
+    "১০ ডিসেম্বর ১৯৪৮"
+   ],
+   "correctAnswer": 3,
+   "explanation": "এ কারণে ১০ ডিসেম্বর বিশ্ব মানবাধিকার দিবস। শিশু অধিকার সনদ গৃহীত হয় ২০ নভেম্বর ১৯৮৯।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "collection": "সাধারণ জ্ঞান — আন্তর্জাতিক",
+   "chapter": "জাতিসংঘ ও আন্তর্জাতিক সংস্থা",
+   "topic": "বিশেষায়িত সংস্থা",
+   "question": "ইউনেস্কোর সদর দপ্তর কোথায়?",
+   "options": [
+    "প্যারিস",
+    "লন্ডন",
+    "জেনেভা",
+    "রোম"
+   ],
+   "correctAnswer": 0,
+   "explanation": "WHO ও ILO জেনেভায়, FAO রোমে, IMO লন্ডনে।",
+   "difficulty": "easy",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "collection": "সাধারণ জ্ঞান — আন্তর্জাতিক",
+   "chapter": "জাতিসংঘ ও আন্তর্জাতিক সংস্থা",
+   "topic": "বিশেষায়িত সংস্থা",
+   "question": "বিশ্ব স্বাস্থ্য সংস্থার (WHO) সদর দপ্তর কোথায়?",
+   "options": [
+    "প্যারিস",
+    "ভিয়েনা",
+    "নিউইয়র্ক",
+    "জেনেভা"
+   ],
+   "correctAnswer": 3,
+   "explanation": "সংস্থাটি ৭ এপ্রিল ১৯৪৮ প্রতিষ্ঠিত হয়, দিনটি বিশ্ব স্বাস্থ্য দিবস।",
+   "difficulty": "easy",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "collection": "সাধারণ জ্ঞান — আন্তর্জাতিক",
+   "chapter": "জাতিসংঘ ও আন্তর্জাতিক সংস্থা",
+   "topic": "বিশেষায়িত সংস্থা",
+   "question": "খাদ্য ও কৃষি সংস্থার (FAO) সদর দপ্তর কোথায়?",
+   "options": [
+    "বার্ন",
+    "মাদ্রিদ",
+    "রোম",
+    "প্যারিস"
+   ],
+   "correctAnswer": 2,
+   "explanation": "রোমে বিশ্ব খাদ্য কর্মসূচি (WFP) ও ইফাদেরও (IFAD) সদর দপ্তর।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "collection": "সাধারণ জ্ঞান — আন্তর্জাতিক",
+   "chapter": "জাতিসংঘ ও আন্তর্জাতিক সংস্থা",
+   "topic": "বিশেষায়িত সংস্থা",
+   "question": "আন্তর্জাতিক শ্রম সংস্থা (ILO) কত সালে প্রতিষ্ঠিত হয়?",
+   "options": [
+    "১৯১৯",
+    "১৯৪৫",
+    "১৯৪৮",
+    "১৯৩৯"
+   ],
+   "correctAnswer": 0,
+   "explanation": "ভার্সাই চুক্তির অংশ হিসেবে গঠিত এবং ১৯৪৬ সালে জাতিসংঘের প্রথম বিশেষায়িত সংস্থা হয়।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "collection": "সাধারণ জ্ঞান — আন্তর্জাতিক",
+   "chapter": "জাতিসংঘ ও আন্তর্জাতিক সংস্থা",
+   "topic": "অর্থনৈতিক সংস্থা",
+   "question": "বিশ্বব্যাংকের সদর দপ্তর কোথায়?",
+   "options": [
+    "নিউইয়র্ক",
+    "ওয়াশিংটন ডিসি",
+    "লন্ডন",
+    "জেনেভা"
+   ],
+   "correctAnswer": 1,
+   "explanation": "আইএমএফের সদর দপ্তরও ওয়াশিংটন ডিসিতে। দুটির জন্ম ১৯৪৪ সালের ব্রেটন উডস সম্মেলনে।",
+   "difficulty": "easy",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "collection": "সাধারণ জ্ঞান — আন্তর্জাতিক",
+   "chapter": "জাতিসংঘ ও আন্তর্জাতিক সংস্থা",
+   "topic": "অর্থনৈতিক সংস্থা",
+   "question": "এশীয় উন্নয়ন ব্যাংকের (ADB) সদর দপ্তর কোথায়?",
+   "options": [
+    "ব্যাংকক",
+    "ম্যানিলা",
+    "বেইজিং",
+    "টোকিও"
+   ],
+   "correctAnswer": 1,
+   "explanation": "১৯৬৬ সালে প্রতিষ্ঠিত। AIIB-এর সদর দপ্তর বেইজিং।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "collection": "সাধারণ জ্ঞান — আন্তর্জাতিক",
+   "chapter": "জাতিসংঘ ও আন্তর্জাতিক সংস্থা",
+   "topic": "অর্থনৈতিক সংস্থা",
+   "question": "বিশ্ব বাণিজ্য সংস্থা (WTO) কার্যক্রম শুরু করে কত সালে?",
+   "options": [
+    "১৯৯১",
+    "২০০০",
+    "১৯৪৭",
+    "১৯৯৫"
+   ],
+   "correctAnswer": 3,
+   "explanation": "GATT-এর উত্তরসূরি হিসেবে ১ জানুয়ারি ১৯৯৫ যাত্রা শুরু করে।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "collection": "সাধারণ জ্ঞান — আন্তর্জাতিক",
+   "chapter": "আঞ্চলিক জোট",
+   "topic": "সার্ক",
+   "question": "সার্কের সদর দপ্তর কোথায়?",
+   "options": [
+    "কাঠমান্ডু",
+    "নয়াদিল্লি",
+    "ঢাকা",
+    "কলম্বো"
+   ],
+   "correctAnswer": 0,
+   "explanation": "৮ ডিসেম্বর ১৯৮৫ ঢাকায় প্রতিষ্ঠিত, সচিবালয় নেপালের কাঠমান্ডুতে।",
+   "difficulty": "easy",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "collection": "সাধারণ জ্ঞান — আন্তর্জাতিক",
+   "chapter": "আঞ্চলিক জোট",
+   "topic": "সার্ক",
+   "question": "সার্কের অষ্টম সদস্য কোন দেশ?",
+   "options": [
+    "মিয়ানমার",
+    "মালদ্বীপ",
+    "আফগানিস্তান",
+    "ভুটান"
+   ],
+   "correctAnswer": 2,
+   "explanation": "২০০৭ সালে আফগানিস্তান যোগ দেয়।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "collection": "সাধারণ জ্ঞান — আন্তর্জাতিক",
+   "chapter": "আঞ্চলিক জোট",
+   "topic": "আঞ্চলিক জোট",
+   "question": "বিমসটেকের স্থায়ী সচিবালয় কোথায়?",
+   "options": [
+    "কলম্বো",
+    "ব্যাংকক",
+    "ঢাকা",
+    "কাঠমান্ডু"
+   ],
+   "correctAnswer": 2,
+   "explanation": "১৯৯৭ সালের ব্যাংকক ঘোষণায় জোটের জন্ম, সচিবালয় ঢাকায় চালু হয় ২০১৪ সালে।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "collection": "সাধারণ জ্ঞান — আন্তর্জাতিক",
+   "chapter": "আঞ্চলিক জোট",
+   "topic": "আঞ্চলিক জোট",
+   "question": "আসিয়ানের সদর দপ্তর কোথায়?",
+   "options": [
+    "জাকার্তা",
+    "কুয়ালালামপুর",
+    "সিঙ্গাপুর",
+    "ব্যাংকক"
+   ],
+   "correctAnswer": 0,
+   "explanation": "৮ আগস্ট ১৯৬৭ ব্যাংকক ঘোষণার মাধ্যমে প্রতিষ্ঠিত।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "collection": "সাধারণ জ্ঞান — আন্তর্জাতিক",
+   "chapter": "আঞ্চলিক জোট",
+   "topic": "আঞ্চলিক জোট",
+   "question": "২০২৫ সালের অক্টোবরে আসিয়ানের ১১তম সদস্য হয় কোন দেশ?",
+   "options": [
+    "ফিজি",
+    "পূর্ব তিমুর",
+    "পাপুয়া নিউগিনি",
+    "মঙ্গোলিয়া"
+   ],
+   "correctAnswer": 1,
+   "explanation": "কুয়ালালামপুর শীর্ষ সম্মেলনে তিমুর-লেস্তে সদস্যপদ পায়।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "collection": "সাধারণ জ্ঞান — আন্তর্জাতিক",
+   "chapter": "আঞ্চলিক জোট",
+   "topic": "আঞ্চলিক জোট",
+   "question": "ইউরোপীয় ইউনিয়নের সদর দপ্তর হিসেবে কোন শহর পরিচিত?",
+   "options": [
+    "প্যারিস",
+    "বার্লিন",
+    "রোম",
+    "ব্রাসেলস"
+   ],
+   "correctAnswer": 3,
+   "explanation": "ন্যাটোর সদর দপ্তরও বেলজিয়ামের ব্রাসেলসে।",
+   "difficulty": "easy",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "collection": "সাধারণ জ্ঞান — আন্তর্জাতিক",
+   "chapter": "আঞ্চলিক জোট",
+   "topic": "আঞ্চলিক জোট",
+   "question": "যুক্তরাজ্য আনুষ্ঠানিকভাবে ইউরোপীয় ইউনিয়ন ত্যাগ করে কবে?",
+   "options": [
+    "২৩ জুন ২০১৬",
+    "২৯ মার্চ ২০১৭",
+    "৩১ ডিসেম্বর ২০২১",
+    "৩১ জানুয়ারি ২০২০"
+   ],
+   "correctAnswer": 3,
+   "explanation": "২০১৬ সালে গণভোট হয়, ২০২০ সালে ব্রেক্সিট কার্যকর হয়।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "collection": "সাধারণ জ্ঞান — আন্তর্জাতিক",
+   "chapter": "আঞ্চলিক জোট",
+   "topic": "সামরিক জোট",
+   "question": "ন্যাটো প্রতিষ্ঠিত হয় কত সালে?",
+   "options": [
+    "১৯৫৫",
+    "১৯৬১",
+    "১৯৪৯",
+    "১৯৪৫"
+   ],
+   "correctAnswer": 2,
+   "explanation": "৪ এপ্রিল ১৯৪৯ ওয়াশিংটনে চুক্তি হয়। ওয়ারশ জোট হয় ১৯৫৫ সালে।",
+   "difficulty": "easy",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "collection": "সাধারণ জ্ঞান — আন্তর্জাতিক",
+   "chapter": "আঞ্চলিক জোট",
+   "topic": "সামরিক জোট",
+   "question": "ন্যাটোর ৩২তম সদস্য কোন দেশ?",
+   "options": [
+    "ফিনল্যান্ড",
+    "সুইডেন",
+    "ইউক্রেন",
+    "জর্জিয়া"
+   ],
+   "correctAnswer": 1,
+   "explanation": "ফিনল্যান্ড ২০২৩ সালে ৩১তম এবং সুইডেন মার্চ ২০২৪-এ ৩২তম সদস্য হয়।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "collection": "সাধারণ জ্ঞান — আন্তর্জাতিক",
+   "chapter": "আঞ্চলিক জোট",
+   "topic": "মুসলিম বিশ্ব",
+   "question": "ইসলামী সহযোগিতা সংস্থার (OIC) সদর দপ্তর কোথায়?",
+   "options": [
+    "জেদ্দা",
+    "কায়রো",
+    "ইস্তাম্বুল",
+    "রিয়াদ"
+   ],
+   "correctAnswer": 0,
+   "explanation": "১৯৬৯ সালে প্রতিষ্ঠিত। বাংলাদেশ সদস্য হয় ১৯৭৪ সালে।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "collection": "সাধারণ জ্ঞান — আন্তর্জাতিক",
+   "chapter": "আঞ্চলিক জোট",
+   "topic": "মুসলিম বিশ্ব",
+   "question": "আরব লীগের সদর দপ্তর কোথায়?",
+   "options": [
+    "দামেস্ক",
+    "বৈরুত",
+    "বাগদাদ",
+    "কায়রো"
+   ],
+   "correctAnswer": 3,
+   "explanation": "২২ মার্চ ১৯৪৫ প্রতিষ্ঠিত।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "collection": "সাধারণ জ্ঞান — আন্তর্জাতিক",
+   "chapter": "আঞ্চলিক জোট",
+   "topic": "তেল রপ্তানিকারক জোট",
+   "question": "ওপেকের সদর দপ্তর কোথায়?",
+   "options": [
+    "ভিয়েনা",
+    "বাগদাদ",
+    "জেনেভা",
+    "রিয়াদ"
+   ],
+   "correctAnswer": 0,
+   "explanation": "১৯৬০ সালে বাগদাদ সম্মেলনে প্রতিষ্ঠিত, ১৯৬৫ সাল থেকে সদর দপ্তর ভিয়েনায়।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "collection": "সাধারণ জ্ঞান — আন্তর্জাতিক",
+   "chapter": "বিশ্ব ইতিহাস",
+   "topic": "বিপ্লব",
+   "question": "ফরাসি বিপ্লব শুরু হয় কত সালে?",
+   "options": [
+    "১৯১৭",
+    "১৭৮৯",
+    "১৮১৫",
+    "১৭৭৬"
+   ],
+   "correctAnswer": 1,
+   "explanation": "১৪ জুলাই বাস্তিল দুর্গের পতন হয়। স্লোগান ছিল সাম্য, মৈত্রী ও স্বাধীনতা।",
+   "difficulty": "easy",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "collection": "সাধারণ জ্ঞান — আন্তর্জাতিক",
+   "chapter": "বিশ্ব ইতিহাস",
+   "topic": "বিপ্লব",
+   "question": "রুশ অক্টোবর বিপ্লবের নেতা কে ছিলেন?",
+   "options": [
+    "লিওন ট্রটস্কি",
+    "জোসেফ স্ট্যালিন",
+    "ভ্লাদিমির লেনিন",
+    "মিখাইল গর্বাচেভ"
+   ],
+   "correctAnswer": 2,
+   "explanation": "১৯১৭ সালে লেনিনের নেতৃত্বে বলশেভিকরা ক্ষমতা নেয়।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "collection": "সাধারণ জ্ঞান — আন্তর্জাতিক",
+   "chapter": "বিশ্ব ইতিহাস",
+   "topic": "বিপ্লব",
+   "question": "আমেরিকার স্বাধীনতার ঘোষণাপত্রের প্রধান রচয়িতা কে?",
+   "options": [
+    "বেঞ্জামিন ফ্রাঙ্কলিন",
+    "আব্রাহাম লিংকন",
+    "জর্জ ওয়াশিংটন",
+    "টমাস জেফারসন"
+   ],
+   "correctAnswer": 3,
+   "explanation": "৪ জুলাই ১৭৭৬ ঘোষণাপত্র গৃহীত হয়। জর্জ ওয়াশিংটন প্রথম প্রেসিডেন্ট।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "collection": "সাধারণ জ্ঞান — আন্তর্জাতিক",
+   "chapter": "বিশ্ব ইতিহাস",
+   "topic": "বিশ্বযুদ্ধ",
+   "question": "প্রথম বিশ্বযুদ্ধ শুরু হয় কত সালে?",
+   "options": [
+    "১৯১৯",
+    "১৯৩৯",
+    "১৯১৪",
+    "১৯১৮"
+   ],
+   "correctAnswer": 2,
+   "explanation": "অস্ট্রিয়ার যুবরাজ ফ্রানৎস ফার্দিনান্দ হত্যার পর জুলাই মাসে যুদ্ধ শুরু হয়।",
+   "difficulty": "easy",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "collection": "সাধারণ জ্ঞান — আন্তর্জাতিক",
+   "chapter": "বিশ্ব ইতিহাস",
+   "topic": "বিশ্বযুদ্ধ",
+   "question": "প্রথম বিশ্বযুদ্ধের পর জার্মানির সঙ্গে মিত্রশক্তির কোন চুক্তি হয়?",
+   "options": [
+    "ভার্সাই চুক্তি",
+    "মিউনিখ চুক্তি",
+    "সেভ্র চুক্তি",
+    "লোকার্নো চুক্তি"
+   ],
+   "correctAnswer": 0,
+   "explanation": "২৮ জুন ১৯১৯ স্বাক্ষরিত। সেভ্র চুক্তি ছিল অটোমান সাম্রাজ্যের সঙ্গে।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "collection": "সাধারণ জ্ঞান — আন্তর্জাতিক",
+   "chapter": "বিশ্ব ইতিহাস",
+   "topic": "বিশ্বযুদ্ধ",
+   "question": "দ্বিতীয় বিশ্বযুদ্ধে প্রথম পারমাণবিক বোমা ফেলা হয় কোন শহরে?",
+   "options": [
+    "টোকিও",
+    "হিরোশিমা",
+    "ওসাকা",
+    "নাগাসাকি"
+   ],
+   "correctAnswer": 1,
+   "explanation": "৬ আগস্ট ১৯৪৫ হিরোশিমায় এবং ৯ আগস্ট নাগাসাকিতে।",
+   "difficulty": "easy",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "collection": "সাধারণ জ্ঞান — আন্তর্জাতিক",
+   "chapter": "বিশ্ব ইতিহাস",
+   "topic": "স্নায়ুযুদ্ধ",
+   "question": "বার্লিন প্রাচীরের পতন হয় কত সালে?",
+   "options": [
+    "১৯৮৫",
+    "১৯৯১",
+    "১৯৮৯",
+    "১৯৬১"
+   ],
+   "correctAnswer": 2,
+   "explanation": "১৯৬১ সালে নির্মিত প্রাচীর ৯ নভেম্বর ১৯৮৯ উন্মুক্ত হয়। ১৯৯১ সালে সোভিয়েত ইউনিয়ন ভেঙে যায়।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "collection": "সাধারণ জ্ঞান — আন্তর্জাতিক",
+   "chapter": "বিশ্ব ইতিহাস",
+   "topic": "স্নায়ুযুদ্ধ",
+   "question": "‘গ্লাসনস্ত’ ও ‘পেরেস্ত্রোইকা’ নীতির প্রবক্তা কে?",
+   "options": [
+    "মিখাইল গর্বাচেভ",
+    "নিকিতা ক্রুশ্চেভ",
+    "লিওনিদ ব্রেজনেভ",
+    "বরিস ইয়েলৎসিন"
+   ],
+   "correctAnswer": 0,
+   "explanation": "গ্লাসনস্ত অর্থ উন্মুক্ততা, পেরেস্ত্রোইকা অর্থ পুনর্গঠন।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "collection": "সাধারণ জ্ঞান — আন্তর্জাতিক",
+   "chapter": "বিশ্ব ইতিহাস",
+   "topic": "নেতৃত্ব",
+   "question": "দক্ষিণ আফ্রিকার প্রথম কৃষ্ণাঙ্গ রাষ্ট্রপতি কে?",
+   "options": [
+    "এফ ডব্লিউ ডি ক্লার্ক",
+    "নেলসন ম্যান্ডেলা",
+    "থাবো এমবেকি",
+    "ডেসমন্ড টুটু"
+   ],
+   "correctAnswer": 1,
+   "explanation": "বর্ণবাদবিরোধী নেতা ম্যান্ডেলা ১৯৯৪ সালে দায়িত্ব নেন।",
+   "difficulty": "easy",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "collection": "সাধারণ জ্ঞান — আন্তর্জাতিক",
+   "chapter": "বিশ্ব ইতিহাস",
+   "topic": "নেতৃত্ব",
+   "question": "আধুনিক তুরস্কের প্রতিষ্ঠাতা কে?",
+   "options": [
+    "ইসমত ইনোনু",
+    "আনোয়ার পাশা",
+    "জামাল আবদেল নাসের",
+    "মোস্তফা কামাল আতাতুর্ক"
+   ],
+   "correctAnswer": 3,
+   "explanation": "১৯২৩ সালে তুরস্ক প্রজাতন্ত্র প্রতিষ্ঠিত হয়।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "collection": "সাধারণ জ্ঞান — আন্তর্জাতিক",
+   "chapter": "বিশ্ব ইতিহাস",
+   "topic": "প্রাচীন সভ্যতা",
+   "question": "মেসোপটেমীয় সভ্যতা কোন দুই নদীর মধ্যবর্তী অঞ্চলে গড়ে ওঠে?",
+   "options": [
+    "সিন্ধু ও গঙ্গা",
+    "হোয়াংহো ও ইয়াংজি",
+    "নীল ও কঙ্গো",
+    "টাইগ্রিস ও ইউফ্রেটিস"
+   ],
+   "correctAnswer": 3,
+   "explanation": "অঞ্চলটির বড় অংশ বর্তমান ইরাকে।",
+   "difficulty": "easy",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "collection": "সাধারণ জ্ঞান — আন্তর্জাতিক",
+   "chapter": "বিশ্ব ইতিহাস",
+   "topic": "প্রাচীন সভ্যতা",
+   "question": "কিউনিফর্ম লিপি উদ্ভাবন করে কারা?",
+   "options": [
+    "মিশরীয়রা",
+    "গ্রিকরা",
+    "সুমেরীয়রা",
+    "ফিনিশীয়রা"
+   ],
+   "correctAnswer": 2,
+   "explanation": "কাদামাটির ফলকে কীলকাকার চিহ্নে লেখা হতো। মিশরীয়দের লিপি হায়ারোগ্লিফিক।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "collection": "সাধারণ জ্ঞান — আন্তর্জাতিক",
+   "chapter": "ভূ-রাজনীতি ও ভৌগোলিক পরিচিতি",
+   "topic": "প্রণালি ও খাল",
+   "question": "সুয়েজ খাল কোন দুই সাগরকে যুক্ত করেছে?",
+   "options": [
+    "ভূমধ্যসাগর ও লোহিত সাগর",
+    "আটলান্টিক ও প্রশান্ত মহাসাগর",
+    "কৃষ্ণসাগর ও ভূমধ্যসাগর",
+    "আরব সাগর ও লোহিত সাগর"
+   ],
+   "correctAnswer": 0,
+   "explanation": "১৮৬৯ সালে চালু; ১৯৫৬ সালে মিশরের প্রেসিডেন্ট নাসের জাতীয়করণ করেন।",
+   "difficulty": "easy",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "collection": "সাধারণ জ্ঞান — আন্তর্জাতিক",
+   "chapter": "ভূ-রাজনীতি ও ভৌগোলিক পরিচিতি",
+   "topic": "প্রণালি ও খাল",
+   "question": "হরমুজ প্রণালি কোন দুটি জলভাগকে যুক্ত করেছে?",
+   "options": [
+    "লোহিত সাগর ও এডেন উপসাগর",
+    "পারস্য উপসাগর ও ওমান উপসাগর",
+    "বঙ্গোপসাগর ও দক্ষিণ চীন সাগর",
+    "ভূমধ্যসাগর ও আটলান্টিক"
+   ],
+   "correctAnswer": 1,
+   "explanation": "লোহিত সাগর ও এডেন উপসাগরকে যুক্ত করেছে বাব-এল-মান্দেব প্রণালি।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "collection": "সাধারণ জ্ঞান — আন্তর্জাতিক",
+   "chapter": "ভূ-রাজনীতি ও ভৌগোলিক পরিচিতি",
+   "topic": "প্রণালি ও খাল",
+   "question": "জিব্রাল্টার প্রণালি কোন দুই মহাদেশকে পৃথক করেছে?",
+   "options": [
+    "এশিয়া ও ইউরোপ",
+    "এশিয়া ও উত্তর আমেরিকা",
+    "এশিয়া ও আফ্রিকা",
+    "আফ্রিকা ও ইউরোপ"
+   ],
+   "correctAnswer": 3,
+   "explanation": "বসফরাস এশিয়া ও ইউরোপকে, বেরিং প্রণালি এশিয়া ও উত্তর আমেরিকাকে পৃথক করেছে।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "collection": "সাধারণ জ্ঞান — আন্তর্জাতিক",
+   "chapter": "ভূ-রাজনীতি ও ভৌগোলিক পরিচিতি",
+   "topic": "সীমারেখা",
+   "question": "ভারত ও চীনের মধ্যকার সীমারেখা কোনটি?",
+   "options": [
+    "ডুরান্ড লাইন",
+    "র‍্যাডক্লিফ লাইন",
+    "ম্যাকমোহন লাইন",
+    "৩৮° অক্ষরেখা"
+   ],
+   "correctAnswer": 2,
+   "explanation": "ডুরান্ড লাইন পাকিস্তান-আফগানিস্তান এবং র‍্যাডক্লিফ লাইন ভারত-পাকিস্তান সীমানা।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "collection": "সাধারণ জ্ঞান — আন্তর্জাতিক",
+   "chapter": "ভূ-রাজনীতি ও ভৌগোলিক পরিচিতি",
+   "topic": "দেশ ও রাজধানী",
+   "question": "অস্ট্রেলিয়ার রাজধানী কোনটি?",
+   "options": [
+    "সিডনি",
+    "ক্যানবেরা",
+    "পার্থ",
+    "মেলবোর্ন"
+   ],
+   "correctAnswer": 1,
+   "explanation": "সিডনি বৃহত্তম শহর হলেও রাজধানী ক্যানবেরা।",
+   "difficulty": "easy",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "collection": "সাধারণ জ্ঞান — আন্তর্জাতিক",
+   "chapter": "ভূ-রাজনীতি ও ভৌগোলিক পরিচিতি",
+   "topic": "দেশ ও রাজধানী",
+   "question": "কানাডার রাজধানী কোনটি?",
+   "options": [
+    "অটোয়া",
+    "ভ্যাঙ্কুভার",
+    "টরন্টো",
+    "মন্ট্রিয়ল"
+   ],
+   "correctAnswer": 0,
+   "explanation": "টরন্টো বৃহত্তম শহর।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "collection": "সাধারণ জ্ঞান — আন্তর্জাতিক",
+   "chapter": "ভূ-রাজনীতি ও ভৌগোলিক পরিচিতি",
+   "topic": "মুদ্রা",
+   "question": "জাপানের মুদ্রার নাম কী?",
+   "options": [
+    "ইয়েন",
+    "ওয়ন",
+    "রিঙ্গিত",
+    "ইউয়ান"
+   ],
+   "correctAnswer": 0,
+   "explanation": "ইউয়ান চীনের, ওয়ন কোরিয়ার, রিঙ্গিত মালয়েশিয়ার।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "collection": "সাধারণ জ্ঞান — আন্তর্জাতিক",
+   "chapter": "ভূ-রাজনীতি ও ভৌগোলিক পরিচিতি",
+   "topic": "উপনাম",
+   "question": "‘নিশীথ সূর্যের দেশ’ বলা হয় কোন দেশকে?",
+   "options": [
+    "জাপান",
+    "ফিনল্যান্ড",
+    "নরওয়ে",
+    "আইসল্যান্ড"
+   ],
+   "correctAnswer": 2,
+   "explanation": "গ্রীষ্মে উত্তরাঞ্চলে মধ্যরাতেও সূর্য দেখা যায়। জাপান সূর্যোদয়ের দেশ।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "collection": "সাধারণ জ্ঞান — আন্তর্জাতিক",
+   "chapter": "ভূ-রাজনীতি ও ভৌগোলিক পরিচিতি",
+   "topic": "পার্লামেন্ট",
+   "question": "জাপানের পার্লামেন্টের নাম কী?",
+   "options": [
+    "নেসেট",
+    "মজলিস",
+    "কংগ্রেস",
+    "ডায়েট"
+   ],
+   "correctAnswer": 3,
+   "explanation": "নেসেট ইসরায়েলের, মজলিস ইরান ও মালদ্বীপের, কংগ্রেস যুক্তরাষ্ট্রের আইনসভা।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "collection": "সাধারণ জ্ঞান — আন্তর্জাতিক",
+   "chapter": "ভূ-রাজনীতি ও ভৌগোলিক পরিচিতি",
+   "topic": "সংবাদ সংস্থা",
+   "question": "‘রয়টার্স’ কোন দেশভিত্তিক সংবাদ সংস্থা হিসেবে প্রতিষ্ঠিত হয়?",
+   "options": [
+    "জার্মানি",
+    "যুক্তরাজ্য",
+    "ফ্রান্স",
+    "যুক্তরাষ্ট্র"
+   ],
+   "correctAnswer": 1,
+   "explanation": "১৮৫১ সালে লন্ডনে প্রতিষ্ঠিত। ফ্রান্সের সংবাদ সংস্থা AFP।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "collection": "সাধারণ জ্ঞান — আন্তর্জাতিক",
+   "chapter": "ভূ-রাজনীতি ও ভৌগোলিক পরিচিতি",
+   "topic": "পরিবেশ",
+   "question": "কিয়োটো প্রটোকলের মূল লক্ষ্য কী ছিল?",
+   "options": [
+    "বিপজ্জনক বর্জ্য নিয়ন্ত্রণ",
+    "গ্রিনহাউস গ্যাস নিঃসরণ কমানো",
+    "ওজোনস্তর রক্ষা",
+    "জীববৈচিত্র্য সংরক্ষণ"
+   ],
+   "correctAnswer": 1,
+   "explanation": "১৯৯৭ সালে গৃহীত। ওজোনস্তর রক্ষার চুক্তি মন্ট্রিল প্রটোকল (১৯৮৭)।",
+   "difficulty": "easy",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "collection": "সাধারণ জ্ঞান — আন্তর্জাতিক",
+   "chapter": "ভূ-রাজনীতি ও ভৌগোলিক পরিচিতি",
+   "topic": "পরিবেশ",
+   "question": "জলবায়ু বিষয়ক প্যারিস চুক্তি কত সালে গৃহীত হয়?",
+   "options": [
+    "২০১৫",
+    "১৯৯৭",
+    "১৯৯২",
+    "২০২১"
+   ],
+   "correctAnswer": 0,
+   "explanation": "COP21 সম্মেলনে গৃহীত; লক্ষ্য তাপমাত্রা বৃদ্ধি ২° সেলসিয়াসের অনেক নিচে রাখা।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "collection": "সাধারণ জ্ঞান — আন্তর্জাতিক",
+   "chapter": "ভূ-রাজনীতি ও ভৌগোলিক পরিচিতি",
+   "topic": "পরিবেশ",
+   "question": "জলাভূমি সংরক্ষণবিষয়ক রামসার কনভেনশন কোন দেশে স্বাক্ষরিত হয়?",
+   "options": [
+    "ইরাক",
+    "তুরস্ক",
+    "ইরান",
+    "মিশর"
+   ],
+   "correctAnswer": 2,
+   "explanation": "১৯৭১ সালে ইরানের রামসার শহরে। বাংলাদেশের সুন্দরবন ও টাঙ্গুয়ার হাওর রামসার এলাকা।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "collection": "সাধারণ জ্ঞান — আন্তর্জাতিক",
+   "chapter": "সাম্প্রতিক বিশ্ব (২৮ ডিসেম্বর ২০২৬ পর্যন্ত)",
+   "topic": "নোবেল ২০২৬",
+   "question": "২০২৬ সালে সাহিত্যে নোবেল পুরস্কার পান কে?",
+   "options": [
+    "আনি এরনো",
+    "লাসলো ক্রাসনাহোরকাই",
+    "হান কাং",
+    "অ্যান কারসন"
+   ],
+   "correctAnswer": 3,
+   "explanation": "কানাডীয় কবি, প্রাবন্ধিক ও অনুবাদক। হান কাং পান ২০২৪ সালে, ক্রাসনাহোরকাই ২০২৫ সালে।\n\nতথ্যসূত্র: https://time.com/article/2026/10/05/nobel-prize-2026-winners/",
+   "difficulty": "easy",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "collection": "সাধারণ জ্ঞান — আন্তর্জাতিক",
+   "chapter": "সাম্প্রতিক বিশ্ব (২৮ ডিসেম্বর ২০২৬ পর্যন্ত)",
+   "topic": "নোবেল ২০২৬",
+   "question": "২০২৬ সালে শান্তিতে নোবেলজয়ী নাভি পিল্লাই কোন দেশের নাগরিক?",
+   "options": [
+    "ভারত",
+    "শ্রীলঙ্কা",
+    "কেনিয়া",
+    "দক্ষিণ আফ্রিকা"
+   ],
+   "correctAnswer": 3,
+   "explanation": "তিনি আইনজ্ঞ এবং জাতিসংঘের সাবেক মানবাধিকারবিষয়ক হাইকমিশনার।\n\nতথ্যসূত্র: https://time.com/article/2026/10/05/nobel-prize-2026-winners/",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "collection": "সাধারণ জ্ঞান — আন্তর্জাতিক",
+   "chapter": "সাম্প্রতিক বিশ্ব (২৮ ডিসেম্বর ২০২৬ পর্যন্ত)",
+   "topic": "ক্রীড়া",
+   "question": "২০২৬ সালের ফিফা বিশ্বকাপ জেতে কোন দেশ?",
+   "options": [
+    "ফ্রান্স",
+    "ব্রাজিল",
+    "স্পেন",
+    "আর্জেন্টিনা"
+   ],
+   "correctAnswer": 2,
+   "explanation": "ফাইনালে অতিরিক্ত সময়ে আর্জেন্টিনাকে ১-০ গোলে হারায়।\n\nতথ্যসূত্র: https://en.wikipedia.org/wiki/2026",
+   "difficulty": "easy",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "collection": "সাধারণ জ্ঞান — আন্তর্জাতিক",
+   "chapter": "সাম্প্রতিক বিশ্ব (২৮ ডিসেম্বর ২০২৬ পর্যন্ত)",
+   "topic": "ক্রীড়া",
+   "question": "২০২৬ সালের ফিফা বিশ্বকাপের আয়োজক কোন তিন দেশ?",
+   "options": [
+    "স্পেন, পর্তুগাল ও মরক্কো",
+    "যুক্তরাষ্ট্র, কানাডা ও মেক্সিকো",
+    "ব্রাজিল, আর্জেন্টিনা ও উরুগুয়ে",
+    "কাতার, সৌদি আরব ও আমিরাত"
+   ],
+   "correctAnswer": 1,
+   "explanation": "৪৮ দলের প্রথম বিশ্বকাপ। স্পেন, পর্তুগাল ও মরক্কো ২০৩০ সালের আয়োজক।\n\nতথ্যসূত্র: https://en.wikipedia.org/wiki/2026",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "collection": "সাধারণ জ্ঞান — আন্তর্জাতিক",
+   "chapter": "সাম্প্রতিক বিশ্ব (২৮ ডিসেম্বর ২০২৬ পর্যন্ত)",
+   "topic": "আন্তর্জাতিক সংস্থা",
+   "question": "১ জানুয়ারি ২০২৬ ইউরো মুদ্রা চালু করে ইউরোজোনের ২১তম সদস্য হয় কোন দেশ?",
+   "options": [
+    "বুলগেরিয়া",
+    "ক্রোয়েশিয়া",
+    "পোল্যান্ড",
+    "রোমানিয়া"
+   ],
+   "correctAnswer": 0,
+   "explanation": "ক্রোয়েশিয়া ২০২৩ সালে ২০তম সদস্য হয়েছিল।\n\nতথ্যসূত্র: https://en.wikipedia.org/wiki/2026",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "আন্তর্জাতিক বিষয়াবলি",
+   "collection": "সাধারণ জ্ঞান — আন্তর্জাতিক",
+   "chapter": "সাম্প্রতিক বিশ্ব (২৮ ডিসেম্বর ২০২৬ পর্যন্ত)",
+   "topic": "আন্তর্জাতিক সংস্থা",
+   "question": "২০২৬ সালের ডিসেম্বরে জাতিসংঘের তত্ত্বাবধায়ক মহাসচিব হিসেবে অনুমোদন পান কে?",
+   "options": [
+    "রেবেকা গ্রিনস্প্যান",
+    "আমিনা মোহাম্মদ",
+    "ক্যাথরিন পোলার্ড",
+    "মিশেল ব্যাশেলেট"
+   ],
+   "correctAnswer": 2,
+   "explanation": "গায়ানার এই কূটনীতিক ১ জানুয়ারি ২০২৭ থেকে দুই মাসের জন্য দায়িত্ব নেবেন, কারণ স্থায়ী মহাসচিব নিয়ে নিরাপত্তা পরিষদ একমত হয়নি।\n\nতথ্যসূত্র: https://www.pbs.org/newshour/world/united-nations-approves-caretaker-secretary-general-after-failing-to-pick-a-leader-for-the-first-time-since-1961",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  }
+ ]
+}

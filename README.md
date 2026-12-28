@@ -4,19 +4,19 @@ A personal, frontend-only offline study app for one Bangladeshi university admis
 
 ## Start studying
 
-**NU and GST Humanities** are the default admission targets. Open **Question bank** and load **এইচএসসি আইসিটি · বাংলা অনুশীলন** (108 questions) or **সাধারণ জ্ঞান · বাংলাদেশ** (78 questions). Both collections include original Bangla practice questions with explanations and linked references. [Question sources](QUESTION_SOURCES.md)
+The app includes **586 original practice questions** for NU and GST Humanities: Bangla, English, Bangladesh and international affairs, civics, economics, history, geography, sociology, social work, logic and ICT. Every question has an explanation in Bangla. They were written by Claude, an AI model, and have not been reviewed by a teacher. [Coverage](SUBJECT_COVERAGE.md) · [Sources and checks](QUESTION_SOURCES.md)
 
-**Past papers by year** shows NU and GST Humanities across 2017–2026. It includes three NU 2025 excerpts and nine GST 2023 excerpts with publisher verification labels. Load a selection to read the explanations, practise or create a custom test. [Coverage and year labels](PAST_PAPERS.md)
+**Past papers by year** links to NU and GST papers on their publisher's website. Papers you import yourself work offline. [Past papers](PAST_PAPERS.md)
 
 1. Serve this folder over HTTP locally or HTTPS on an ordinary static host.
-2. Open the app and wait for **Ready for offline study**. This confirms that the application files, fonts, icons, and testing bank have been cached.
+2. Open the app and wait for **Ready for offline study**. This confirms that the application files, fonts, icons, and question collections have been cached.
 3. Open **Practice → Question bank** (also available from Home and Profile).
-4. Load the collections you want. The bank shows the number of questions available and saved for each collection. The separate 16-question testing sample is under **Add your own questions**. Repeat imports skip duplicates. [Subject coverage](SUBJECT_COVERAGE.md)
+4. Load the collections you want. The bank shows the number of questions available and saved for each collection. Repeat imports skip duplicates. [Subject coverage](SUBJECT_COVERAGE.md)
 5. Browse a saved collection and choose **Practise collection** or **Create a test**. You can also select the collection directly in Practice or Examinations.
 
-A fresh dashboard shows zero attempts, zero completed tests, and an empty accuracy value. There are no fictional progress statistics. Samples are labeled original testing examples, not historical university questions. If you answer sample questions, those actual attempts count in your saved progress.
+A fresh dashboard shows zero attempts, zero completed tests, and an empty accuracy value. There are no fictional progress statistics.
 
-After an app update downloads, close all app tabs and windows, then reopen online. Wait for **Ready for offline study** before loading new collections. The app bundles **12,809 study questions plus 16 testing samples**. Previously saved JU-only and retired world geography and U.S. history/government questions stay in exports and full backups. Saved test results, bookmarks and progress stay in the local database. If a large export produces several parts, download and import each part. A hosted copy needs a new deployment of the static package. [Reuse notices](THIRD_PARTY_NOTICES.md)
+After an app update downloads, close all app tabs and windows, then reopen online. Wait for **Ready for offline study** before loading new collections. Questions from the collections bundled before 28 December 2026 no longer appear in study screens. They stay in exports and full backups. Saved test results, bookmarks and progress stay in the local database. If a large export produces several parts, download and import each part. A hosted copy needs a new deployment of the static package. [Reuse notices](THIRD_PARTY_NOTICES.md)
 
 ## Run locally
 
@@ -62,7 +62,7 @@ Upload these static site files with [Netlify Drop](https://app.netlify.com/drop)
 ## Install on Android using Chrome
 
 1. Open the production HTTPS address in regular **Chrome**, outside private/incognito mode or an in-app browser.
-2. Stay online until **Ready for offline study** appears. Import your real bank in **Practice → Question bank** (the bundled sample is for testing only).
+2. Stay online until **Ready for offline study** appears. Load collections in **Practice → Question bank**.
 3. Open **Settings** using the gear, or **Profile → Settings**. Under **Install on your phone**, tap **Install App** and accept Chrome's installation dialog.
 4. If Chrome has not supplied the prompt, follow the displayed instructions: **Chrome ⋮ menu → Add to Home screen → Install**. Wording varies; another browser may require its own Add to Home screen option. If the app is already installed, open its existing icon.
 5. Open **Admission Companion** from the home screen. It should launch without the normal browser address bar and show the same questions/progress.
@@ -76,7 +76,7 @@ A plain HTTP LAN address (such as `http://192.168...`) does not enable Android s
 
 After the first successful online setup, enable airplane mode, **also turn Wi-Fi off**, close the app, and open its home-screen icon again. Check Dashboard, answer a practice question, and finish a short model test. Close/reopen and check the new progress. Practice sessions are temporary, but recorded answers persist; an active model test resumes with its original deadline.
 
-All required scripts, styles, fonts, icons, and testing questions are cached locally. Already imported questions, dashboard statistics, bookmarks, mistake retries, model tests, local-file imports, and backup/export/restore work offline. New deployments and initial installation require internet access. No external runtime requests are made.
+All required scripts, styles, fonts, icons, and question collections are cached locally. Already imported questions, dashboard statistics, bookmarks, mistake retries, model tests, local-file imports, and backup/export/restore work offline. New deployments and initial installation require internet access. No external runtime requests are made.
 
 ## Full backup and restore
 
@@ -194,7 +194,7 @@ admission-companion/
 │       ├── analytics.js           # Derived real statistics
 │       ├── exams.js               # Pure scoring calculation
 │       └── theme.js
-├── data/sample-questions.json
+├── data/                          # Question collections and past-paper links
 ├── assets/
 │   ├── fonts/                     # Inter, Noto Sans Bengali, licenses
 │   ├── icons/                     # SVG and 192/512 PNG PWA icons
@@ -220,8 +220,3 @@ When changing app files, bump `CACHE` in **service-worker.js** only. Reopen onli
 See [TESTING.md](TESTING.md) for the actual browser checks, offline verification, and how to repeat them. The automated browser test is optional developer tooling; it is not an application dependency.
 
 Automated desktop checks pass for the documented flows; the physical Android checklist in TESTING.md remains required before relying on the phone. Verification used desktop Microsoft Edge at mobile/desktop sizes, not a physical Android device or Safari/Firefox. The exam clock relies on the device clock; this is a personal study tool, not a proctored examination system. Screen-reader testing and a full accessibility audit have not been performed.
-
-
-## Larger reading supplement
-
-The bundled collections include published MCQs, worked solutions, reading practice, source keys and selected admission excerpts. See [Subject coverage](SUBJECT_COVERAGE.md) for counts and provenance. Wait for the initial offline download before trying the app without an Internet connection.

@@ -1,0 +1,676 @@
+{
+ "questions": [
+  {
+   "subject": "সমাজকর্ম",
+   "collection": "মানবিক — সমাজকর্ম",
+   "chapter": "সমাজকর্মের ভিত্তি",
+   "topic": "ধারণা",
+   "question": "সমাজকর্মের মূল লক্ষ্য কোনটি?",
+   "options": [
+    "মানুষকে নিজের সমস্যা সমাধানে সক্ষম করা",
+    "আইন প্রয়োগ",
+    "মানুষকে নিয়মিত অর্থ দেওয়া",
+    "মুনাফা অর্জন"
+   ],
+   "correctAnswer": 0,
+   "explanation": "সমাজকর্ম সাহায্য করে যাতে মানুষ নিজের সামর্থ্য দিয়ে সমস্যার মোকাবিলা করতে পারে।",
+   "difficulty": "easy",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "সমাজকর্ম",
+   "collection": "মানবিক — সমাজকর্ম",
+   "chapter": "সমাজকর্মের ভিত্তি",
+   "topic": "ধারণা",
+   "question": "পেশাদার সমাজকর্মের সূচনা কোন দেশে বিকশিত ব্যবস্থার সঙ্গে সবচেয়ে বেশি যুক্ত?",
+   "options": [
+    "ভারত ও চীন",
+    "জাপান ও কোরিয়া",
+    "ইংল্যান্ড ও যুক্তরাষ্ট্র",
+    "মিশর ও তুরস্ক"
+   ],
+   "correctAnswer": 2,
+   "explanation": "ইংল্যান্ডের দরিদ্র আইন ও দান সংগঠন সমিতি থেকে যুক্তরাষ্ট্রে পেশাগত শিক্ষার বিকাশ ঘটে।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "সমাজকর্ম",
+   "collection": "মানবিক — সমাজকর্ম",
+   "chapter": "সমাজকর্মের ভিত্তি",
+   "topic": "ঐতিহাসিক পটভূমি",
+   "question": "ইংল্যান্ডে এলিজাবেথীয় দরিদ্র আইন প্রণীত হয় কত সালে?",
+   "options": [
+    "১৯৪২",
+    "১৩৪৯",
+    "১৮৩৪",
+    "১৬০১"
+   ],
+   "correctAnswer": 3,
+   "explanation": "রাষ্ট্রীয়ভাবে দরিদ্রদের দায়িত্ব নেওয়ার ভিত্তি তৈরি করে। আইনটি সংস্কার হয় ১৮৩৪ সালে।",
+   "difficulty": "easy",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "সমাজকর্ম",
+   "collection": "মানবিক — সমাজকর্ম",
+   "chapter": "সমাজকর্মের ভিত্তি",
+   "topic": "ঐতিহাসিক পটভূমি",
+   "question": "১৬০১ সালের দরিদ্র আইনে দরিদ্রদের কয়টি শ্রেণিতে ভাগ করা হয়?",
+   "options": [
+    "২টি",
+    "৩টি",
+    "৪টি",
+    "৫টি"
+   ],
+   "correctAnswer": 1,
+   "explanation": "সক্ষম দরিদ্র, অক্ষম দরিদ্র ও নির্ভরশীল শিশু।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "সমাজকর্ম",
+   "collection": "মানবিক — সমাজকর্ম",
+   "chapter": "সমাজকর্মের ভিত্তি",
+   "topic": "ঐতিহাসিক পটভূমি",
+   "question": "দান সংগঠন সমিতি (COS) প্রথম কোথায় প্রতিষ্ঠিত হয়?",
+   "options": [
+    "লন্ডন",
+    "বার্লিন",
+    "প্যারিস",
+    "নিউইয়র্ক"
+   ],
+   "correctAnswer": 0,
+   "explanation": "১৮৬৯ সালে লন্ডনে, ১৮৭৭ সালে যুক্তরাষ্ট্রের বাফেলোতে।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "সমাজকর্ম",
+   "collection": "মানবিক — সমাজকর্ম",
+   "chapter": "সমাজকর্মের ভিত্তি",
+   "topic": "ঐতিহাসিক পটভূমি",
+   "question": "বিভারিজ রিপোর্ট প্রকাশিত হয় কত সালে?",
+   "options": [
+    "১৯৩৫",
+    "১৯৪২",
+    "১৬০১",
+    "১৯০৫"
+   ],
+   "correctAnswer": 1,
+   "explanation": "এতে অভাব, রোগ, অজ্ঞতা, মলিনতা ও অলসতাকে ‘পঞ্চদৈত্য’ বলা হয়।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "সমাজকর্ম",
+   "collection": "মানবিক — সমাজকর্ম",
+   "chapter": "সমাজকর্মের ভিত্তি",
+   "topic": "ঐতিহাসিক পটভূমি",
+   "question": "যুক্তরাষ্ট্রের সামাজিক নিরাপত্তা আইন প্রণীত হয় কত সালে?",
+   "options": [
+    "১৯৬৪",
+    "১৯২৯",
+    "১৯৪২",
+    "১৯৩৫"
+   ],
+   "correctAnswer": 3,
+   "explanation": "মহামন্দার পর প্রেসিডেন্ট ফ্রাঙ্কলিন ডি রুজভেল্টের সময়।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "সমাজকর্ম",
+   "collection": "মানবিক — সমাজকর্ম",
+   "chapter": "সমাজকর্ম পদ্ধতি",
+   "topic": "পদ্ধতি",
+   "question": "সমাজকর্মের মৌলিক পদ্ধতি কয়টি?",
+   "options": [
+    "৬টি",
+    "২টি",
+    "৩টি",
+    "৪টি"
+   ],
+   "correctAnswer": 2,
+   "explanation": "ব্যক্তি সমাজকর্ম, দল সমাজকর্ম এবং সমষ্টি সংগঠন ও উন্নয়ন।",
+   "difficulty": "easy",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "সমাজকর্ম",
+   "collection": "মানবিক — সমাজকর্ম",
+   "chapter": "সমাজকর্ম পদ্ধতি",
+   "topic": "পদ্ধতি",
+   "question": "কোনটি সমাজকর্মের সহায়ক পদ্ধতি?",
+   "options": [
+    "সামাজিক কার্যক্রম",
+    "সমষ্টি সংগঠন",
+    "ব্যক্তি সমাজকর্ম",
+    "দল সমাজকর্ম"
+   ],
+   "correctAnswer": 0,
+   "explanation": "সহায়ক পদ্ধতি তিনটি: সমাজকল্যাণ প্রশাসন, সামাজিক গবেষণা ও সামাজিক কার্যক্রম।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "সমাজকর্ম",
+   "collection": "মানবিক — সমাজকর্ম",
+   "chapter": "সমাজকর্ম পদ্ধতি",
+   "topic": "ব্যক্তি সমাজকর্ম",
+   "question": "‘Social Diagnosis’ (১৯১৭) গ্রন্থের লেখক কে?",
+   "options": [
+    "গর্ডন হ্যামিলটন",
+    "জেন অ্যাডামস",
+    "এইচ এইচ পার্লম্যান",
+    "মেরি রিচমন্ড"
+   ],
+   "correctAnswer": 3,
+   "explanation": "ব্যক্তি সমাজকর্মের প্রথম পদ্ধতিগত গ্রন্থ হিসেবে পরিচিত।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "সমাজকর্ম",
+   "collection": "মানবিক — সমাজকর্ম",
+   "chapter": "সমাজকর্ম পদ্ধতি",
+   "topic": "ব্যক্তি সমাজকর্ম",
+   "question": "ব্যক্তি সমাজকর্মের ‘4P’ উপাদান (Person, Problem, Place, Process) কে উপস্থাপন করেন?",
+   "options": [
+    "ফেলিক্স বিয়েস্টেক",
+    "এইচ এইচ পার্লম্যান",
+    "ফ্লোরেন্স হলিস",
+    "মেরি রিচমন্ড"
+   ],
+   "correctAnswer": 1,
+   "explanation": "১৯৫৭ সালের ‘Social Casework: A Problem-solving Process’ গ্রন্থে।",
+   "difficulty": "hard",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "সমাজকর্ম",
+   "collection": "মানবিক — সমাজকর্ম",
+   "chapter": "সমাজকর্ম পদ্ধতি",
+   "topic": "ব্যক্তি সমাজকর্ম",
+   "question": "সাহায্যার্থী ও সমাজকর্মীর মধ্যকার পেশাগত সম্পর্ককে কী বলে?",
+   "options": [
+    "অভিযোজন",
+    "ভর্তুকি",
+    "র‍্যাপো",
+    "অনুকল্প"
+   ],
+   "correctAnswer": 2,
+   "explanation": "আস্থা ও সহযোগিতার এ সম্পর্ক তথ্য পাওয়া ও সমাধানের জন্য জরুরি।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "সমাজকর্ম",
+   "collection": "মানবিক — সমাজকর্ম",
+   "chapter": "সমাজকর্ম পদ্ধতি",
+   "topic": "মূল্যবোধ",
+   "question": "সাহায্যার্থীর সিদ্ধান্ত তার নিজের নেওয়ার অধিকারকে সমাজকর্মে কী বলে?",
+   "options": [
+    "গোপনীয়তা",
+    "জবাবদিহি",
+    "গ্রহণ নীতি",
+    "আত্মনিয়ন্ত্রণ"
+   ],
+   "correctAnswer": 3,
+   "explanation": "সমাজকর্মী বিকল্প তুলে ধরেন, সিদ্ধান্ত চাপিয়ে দেন না।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "সমাজকর্ম",
+   "collection": "মানবিক — সমাজকর্ম",
+   "chapter": "সমাজকর্ম পদ্ধতি",
+   "topic": "মূল্যবোধ",
+   "question": "সাহায্যার্থীর দেওয়া তথ্য অন্যের কাছে প্রকাশ না করা সমাজকর্মের কোন নীতি?",
+   "options": [
+    "মূল্যায়নের নীতি",
+    "গোপনীয়তার নীতি",
+    "সমন্বয়ের নীতি",
+    "অংশগ্রহণের নীতি"
+   ],
+   "correctAnswer": 1,
+   "explanation": "এতে সাহায্যার্থীর আস্থা বজায় থাকে।",
+   "difficulty": "easy",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "সমাজকর্ম",
+   "collection": "মানবিক — সমাজকর্ম",
+   "chapter": "বাংলাদেশে সমাজকল্যাণ",
+   "topic": "সমাজসংস্কারক",
+   "question": "বিধবাবিবাহ আইন (১৮৫৬) প্রণয়নে প্রধান ভূমিকা কার?",
+   "options": [
+    "রাজা রামমোহন রায়",
+    "সৈয়দ আমীর আলী",
+    "ঈশ্বরচন্দ্র বিদ্যাসাগর",
+    "হাজী মুহম্মদ মুহসীন"
+   ],
+   "correctAnswer": 2,
+   "explanation": "রামমোহন রায়ের প্রধান অবদান সতীদাহ প্রথা বিলোপে।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "সমাজকর্ম",
+   "collection": "মানবিক — সমাজকর্ম",
+   "chapter": "বাংলাদেশে সমাজকল্যাণ",
+   "topic": "সমাজসংস্কারক",
+   "question": "ভাগলপুরের পর কলকাতায় ১৯১১ সালে সাখাওয়াত মেমোরিয়াল গার্লস স্কুল চালু করেন কে?",
+   "options": [
+    "বেগম রোকেয়া",
+    "কামিনী রায়",
+    "নবাব ফয়জুন্নেসা",
+    "সুফিয়া কামাল"
+   ],
+   "correctAnswer": 0,
+   "explanation": "স্বামীর নামে প্রতিষ্ঠিত স্কুলটি মুসলিম মেয়েদের শিক্ষায় পথ দেখায়।",
+   "difficulty": "easy",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "সমাজকর্ম",
+   "collection": "মানবিক — সমাজকর্ম",
+   "chapter": "বাংলাদেশে সমাজকল্যাণ",
+   "topic": "প্রতিষ্ঠান",
+   "question": "দুস্থ ও এতিমদের আশ্রয়, শিক্ষা ও ভরণপোষণের সনাতন সমাজকল্যাণ প্রতিষ্ঠান কোনটি?",
+   "options": [
+    "সরাইখানা",
+    "ধর্মগোলা",
+    "লঙ্গরখানা",
+    "এতিমখানা"
+   ],
+   "correctAnswer": 3,
+   "explanation": "ধর্মগোলা শস্যভান্ডার, সরাইখানা পথিকের আশ্রয়, লঙ্গরখানায় খাবার বিতরণ হয়।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "সমাজকর্ম",
+   "collection": "মানবিক — সমাজকর্ম",
+   "chapter": "বাংলাদেশে সমাজকল্যাণ",
+   "topic": "সনাতন সমাজকল্যাণ",
+   "question": "দুর্ভিক্ষের সময় কৃষকদের সাহায্যের জন্য গড়া শস্যভান্ডারকে কী বলা হতো?",
+   "options": [
+    "দেবোত্তর",
+    "ধর্মগোলা",
+    "ওয়াক্‌ফ",
+    "বায়তুল মাল"
+   ],
+   "correctAnswer": 1,
+   "explanation": "ফসলের সময় শস্য জমিয়ে অভাবের সময় ধার দেওয়া হতো।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "সমাজকর্ম",
+   "collection": "মানবিক — সমাজকর্ম",
+   "chapter": "বাংলাদেশে সমাজকল্যাণ",
+   "topic": "সামাজিক আইন",
+   "question": "মুসলিম পারিবারিক আইন অধ্যাদেশ জারি হয় কত সালে?",
+   "options": [
+    "১৯৮০",
+    "১৯২৯",
+    "১৯৬১",
+    "১৯৭৪"
+   ],
+   "correctAnswer": 2,
+   "explanation": "বহুবিবাহ নিয়ন্ত্রণ, তালাকের নিয়ম ও উত্তরাধিকার বিষয়ে বিধান আছে।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "সমাজকর্ম",
+   "collection": "মানবিক — সমাজকর্ম",
+   "chapter": "বাংলাদেশে সমাজকল্যাণ",
+   "topic": "সামাজিক আইন",
+   "question": "বাংলাদেশের শিশু আইন, ২০১৩ অনুযায়ী কত বছরের কম বয়সী ব্যক্তি শিশু?",
+   "options": [
+    "১৮",
+    "২১",
+    "১৪",
+    "১৬"
+   ],
+   "correctAnswer": 0,
+   "explanation": "অনূর্ধ্ব ১৮ বছর বয়সী সবাই এ আইনে শিশু হিসেবে গণ্য।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  },
+  {
+   "subject": "সমাজকর্ম",
+   "collection": "মানবিক — সমাজকর্ম",
+   "chapter": "বাংলাদেশে সমাজকল্যাণ",
+   "topic": "কর্মসূচি",
+   "question": "বাংলাদেশে বয়স্ক ভাতা কর্মসূচি বাস্তবায়ন করে কোন অধিদপ্তর?",
+   "options": [
+    "মহিলাবিষয়ক অধিদপ্তর",
+    "সমাজসেবা অধিদপ্তর",
+    "সমবায় অধিদপ্তর",
+    "যুব উন্নয়ন অধিদপ্তর"
+   ],
+   "correctAnswer": 1,
+   "explanation": "কর্মসূচিটি ১৯৯৭-৯৮ অর্থবছরে চালু হয়, এটি সমাজকল্যাণ মন্ত্রণালয়ের অধীন।",
+   "difficulty": "medium",
+   "source": "এই অ্যাপের জন্য Claude-এর লেখা অনুশীলনী। বিগত বছরের প্রশ্ন নয়, বিশেষজ্ঞ দিয়ে যাচাই করা হয়নি।",
+   "language": "bn",
+   "admissionTargets": [
+    {
+     "targetId": "nu",
+     "unit": "",
+     "group": "Humanities"
+    },
+    {
+     "targetId": "gst",
+     "unit": "",
+     "group": "Humanities"
+    }
+   ],
+   "previousYears": [],
+   "examYear": null
+  }
+ ]
+}

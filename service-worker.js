@@ -1,12 +1,12 @@
 // Bump this name whenever app-shell files change. IndexedDB is not affected.
-const CACHE = 'admission-companion-v18';
+const CACHE = 'admission-companion-v19';
 const FILES = [
+  'data/past-papers.json', 'data/sample-questions.json',
+  'data/bangla.json', 'data/english.json', 'data/bangladesh.json', 'data/international.json', 'data/civics.json', 'data/economics.json', 'data/history.json', 'data/geography.json', 'data/sociology.json', 'data/social-work.json', 'data/logic.json', 'data/ict.json',
   'css/exam.css', 'js/exam-session.js',
   'js/components/bank-collections.js',
-  'data/belebele-reading.json', 'data/somajgyaan-study.json', 'js/services/study-notices.js',
-  'data/bangladesh-hsc-ict.json', 'data/bangladesh-general-knowledge.json',
-  'data/source-material/belebele-LICENSE_CC-BY-SA4.0', 'data/source-material/somajgyaan-dataset-card.md',
-  'js/past-papers.js', 'data/past-papers.json', 'PAST_PAPERS.md',
+  'js/services/study-notices.js',
+  'js/past-papers.js', 'PAST_PAPERS.md',
   './', 'index.html', 'QUESTION_BANK.md', 'ADMISSION_TARGETS.md', 'QUESTION_SOURCES.md', 'manifest.json', 'css/styles.css', 'css/study.css',
   'js/theme-init.js', 'js/app.js', 'js/practice.js', 'js/examinations.js', 'js/bank.js',
   'js/components/admission-controls.js', 'js/components/question-filters.js', 'js/components/icons.js', 'js/components/navigation.js', 'js/components/ui.js',
@@ -14,15 +14,9 @@ const FILES = [
   'js/services/subjects.js', 'js/services/admissions.js', 'js/services/install.js', 'js/services/backup.js',
   'js/services/bank-notices.js', 'THIRD_PARTY_NOTICES.md',
   'js/services/subject-notices.js', 'js/services/question-export.js',
-  'data/satt-humanities.json', 'data/satt-humanities-audit.json',
-  'data/science-practice.json', 'data/science-practice-audit.json', 'data/mental-arithmetic.json', 'data/mental-arithmetic-audit.json',
-  'data/sociology-practice.json', 'data/sociology-practice-audit.json', 'data/ict-practice.json', 'data/ict-practice-audit.json',
-  'data/source-material/sciq-LICENSE.txt', 'data/source-material/gsm8k-LICENSE', 'SUBJECT_COVERAGE.md',
-  'data/bluck-bangla.json', 'data/bluck-bangla-audit.json', 'data/bangladesh-affairs.json', 'data/bangladesh-affairs-audit.json',
-  'data/english-vocabulary.json', 'data/english-vocabulary-audit.json',
-  'data/source-material/wordnet-LICENSE.txt',
+  'SUBJECT_COVERAGE.md',
   'assets/vendor/bootstrap.min.css', 'assets/fonts/Inter.ttf', 'assets/fonts/NotoSansBengali.ttf',
-  'assets/icons/icon.svg', 'assets/icons/icon-192.png', 'assets/icons/icon-512.png', 'data/sample-questions.json', 'data/sourced-practice.json', 'data/sourced-practice-audit.json', 'data/licensed-reading.json', 'data/licensed-reading-audit.json', 'data/source-material/bangla-mcq-attribution.txt',
+  'assets/icons/icon.svg', 'assets/icons/icon-192.png', 'assets/icons/icon-512.png',
 ];
 self.addEventListener('install', event => {
   event.waitUntil((async () => {
@@ -58,4 +52,3 @@ self.addEventListener('fetch', event => {
     return (await cache.match(event.request, {ignoreSearch:true})) || fetch(event.request);
   })());
 });
-
