@@ -1,9 +1,9 @@
 // Bump this name whenever app-shell files change. IndexedDB is not affected.
-const CACHE = 'admission-companion-v19';
+const CACHE = 'admission-companion-v20';
 const FILES = [
   'data/past-papers.json', 'data/sample-questions.json',
   'data/bangla.json', 'data/english.json', 'data/bangladesh.json', 'data/international.json', 'data/civics.json', 'data/economics.json', 'data/history.json', 'data/geography.json', 'data/sociology.json', 'data/social-work.json', 'data/logic.json', 'data/ict.json',
-  'css/exam.css', 'js/exam-session.js',
+  'css/exam.css', 'js/exam-session.js', 'js/guide.js', 'js/services/bundled.js', 'js/services/exam-presets.js',
   'js/components/bank-collections.js',
   'js/services/study-notices.js',
   'js/past-papers.js', 'PAST_PAPERS.md',

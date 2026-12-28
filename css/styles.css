@@ -176,7 +176,7 @@ h3 {
   padding:22px 24px
 }
 .pill {
-  font-size:10px;
+  font-size:12px;
   font-weight:600;
   line-height:1.5;
   display:inline-flex;
@@ -187,7 +187,7 @@ h3 {
   color:var(--brand)
 }
 .mini-label,.eyebrow {
-  font-size:10px;
+  font-size:12px;
   font-weight:650;
   letter-spacing:1.5px;
   color:var(--brand)
@@ -257,18 +257,18 @@ h3 {
   color:var(--brand);
   margin:30px 8px 34px;
   padding:9px 11px;
-  font-size:9px;
+  font-size:11px;
   letter-spacing:1.1px;
   font-weight:650;
   border-radius:6px
 }
 .workspace-tag>span:last-child {
   margin-left:auto;
-  font-size:11px;
+  font-size:12px;
   letter-spacing:0
 }
 .nav-label {
-  font-size:9px;
+  font-size:11px;
   font-weight:600;
   letter-spacing:1.7px;
   color:var(--muted);
@@ -329,14 +329,14 @@ h3 {
   margin-bottom:10px
 }
 .encouragement>span {
-  font-size:10px;
+  font-size:12px;
   color:var(--muted)
 }
 .local-label {
   border-top:1px solid var(--line);
   padding:20px 10px 0;
   margin-top:16px;
-  font-size:10px;
+  font-size:12px;
   color:var(--muted);
   display:flex;
   align-items:center;
@@ -356,7 +356,7 @@ h3 {
   background:var(--surface)
 }
 .breadcrumb-label {
-  font-size:11px;
+  font-size:12px;
   color:var(--muted)
 }
 .breadcrumb-label span {
@@ -373,7 +373,7 @@ h3 {
   gap:20px
 }
 .phase-tag {
-  font-size:9px;
+  font-size:11px;
   color:var(--brand);
   font-weight:650;
   letter-spacing:.8px
@@ -446,7 +446,7 @@ main:focus {
   display:flex;
   align-items:center;
   gap:8px;
-  font-size:11px;
+  font-size:12px;
   color:var(--muted);
   white-space:nowrap;
   align-self:flex-end;
@@ -465,7 +465,7 @@ main:focus {
   border-radius:8px;
   background:var(--surface);
   color:var(--muted);
-  font-size:10px;
+  font-size:12px;
   margin-bottom:22px
 }
 .demo-notice>.icon {
@@ -508,7 +508,7 @@ main:focus {
   display:flex;
   align-items:center;
   gap:7px;
-  font-size:9px;
+  font-size:11px;
   letter-spacing:1.7px;
   font-weight:650;
   color:#57785c;
@@ -530,7 +530,7 @@ main:focus {
 }
 .hero-content .btn {
   padding:10px 16px;
-  font-size:11px
+  font-size:12px
 }
 .hero-art {
   position:relative;
@@ -631,7 +631,7 @@ main:focus {
   position:absolute;
   bottom:20px;
   left:50px;
-  font-size:9px;
+  font-size:11px;
   letter-spacing:.25px;
   color:#7e9278
 }
@@ -689,7 +689,7 @@ main:focus {
   justify-content:space-between;
   gap:8px;
   color:var(--muted);
-  font-size:11px
+  font-size:12px
 }
 .stat-icon {
   width:34px;
@@ -734,7 +734,7 @@ main:focus {
   font-weight:500
 }
 .stat-card p {
-  font-size:9px;
+  font-size:11px;
   color:var(--muted);
   margin:0;
   display:flex;
@@ -792,11 +792,11 @@ main:focus {
   font-weight:400
 }
 .target-ring span {
-  font-size:10px;
+  font-size:12px;
   color:var(--muted)
 }
 .target-copy .mini-label {
-  font-size:8px;
+  font-size:11px;
   letter-spacing:.9px
 }
 .target-copy h3 {
@@ -805,12 +805,12 @@ main:focus {
   margin:7px 0
 }
 .target-copy p {
-  font-size:11px;
+  font-size:12px;
   color:var(--muted);
   margin:0 0 10px
 }
 .target-copy .text-link {
-  font-size:10px
+  font-size:12px
 }
 .target-footer {
   border-top:1px solid var(--line);
@@ -818,7 +818,7 @@ main:focus {
   display:flex;
   gap:8px;
   color:var(--muted);
-  font-size:10px
+  font-size:12px
 }
 .target-footer .icon {
   height:14px;
@@ -830,7 +830,7 @@ main:focus {
   padding:23px 26px
 }
 .focus-panel .mini-label {
-  font-size:8px;
+  font-size:11px;
   letter-spacing:1.3px
 }
 .focus-panel h2 {
@@ -839,7 +839,7 @@ main:focus {
   margin:9px 0 10px
 }
 .focus-panel p {
-  font-size:11px;
+  font-size:12px;
   color:var(--muted);
   line-height:1.7;
   margin-bottom:15px
@@ -851,7 +851,7 @@ main:focus {
   border-top:1px solid var(--line);
   padding-top:10px;
   margin-top:10px;
-  font-size:11px;
+  font-size:12px;
   color:var(--text);
   font-weight:550
 }
@@ -877,7 +877,7 @@ main:focus {
   margin-bottom:17px
 }
 .section-heading p {
-  font-size:11px;
+  font-size:12px;
   color:var(--muted);
   margin:5px 0 0
 }
@@ -920,11 +920,11 @@ main:focus {
   color:var(--muted);
   font-family:'Noto Sans Bengali',sans-serif;
   font-weight:400;
-  font-size:10px;
+  font-size:12px;
   margin-left:4px
 }
 .subject-card p {
-  font-size:10px;
+  font-size:12px;
   color:var(--muted);
   margin-bottom:20px
 }
@@ -951,7 +951,7 @@ main:focus {
   align-items:center;
   justify-content:space-between;
   margin-top:11px;
-  font-size:9px;
+  font-size:11px;
   color:var(--muted)
 }
 .subject-bottom a {
@@ -980,11 +980,11 @@ main:focus {
   border:0
 }
 .activity-copy h3 {
-  font-size:11px;
+  font-size:12px;
   margin:0 0 4px
 }
 .activity-copy p {
-  font-size:10px;
+  font-size:12px;
   color:var(--muted);
   margin:0
 }
@@ -994,12 +994,12 @@ main:focus {
 }
 .activity-result strong {
   display:block;
-  font-size:11px;
+  font-size:12px;
   font-weight:550
 }
 .activity-result span {
   display:block;
-  font-size:9px;
+  font-size:11px;
   color:var(--muted);
   margin-top:3px
 }
@@ -1010,7 +1010,7 @@ main:focus {
   display:flex;
   justify-content:space-between;
   gap:15px;
-  font-size:9px;
+  font-size:11px;
   color:var(--muted)
 }
 .feature-note {
@@ -1128,7 +1128,7 @@ main:focus {
   flex-direction:column;
   text-align:center;
   gap:10px;
-  font-size:11px;
+  font-size:12px;
   color:var(--muted)
 }
 .bar-track {
@@ -1164,7 +1164,7 @@ main:focus {
   margin:10px 0 20px
 }
 .profile-note {
-  font-size:11px;
+  font-size:12px;
   color:var(--muted);
   border-top:1px solid var(--line);
   padding-top:22px;
@@ -1197,7 +1197,7 @@ main:focus {
   color:var(--muted)
 }
 .form-text {
-  font-size:11px;
+  font-size:12px;
   color:var(--muted)
 }
 .setting-row {
@@ -1391,14 +1391,14 @@ main:focus {
     padding:16px
   }
   .stat-top {
-    font-size:10px
+    font-size:12px
   }
   .stat-icon {
     width:29px;
     height:29px
   }
   .stat-card p {
-    font-size:8px
+    font-size:11px
   }
   .target-body {
     gap:16px;
@@ -1443,13 +1443,13 @@ main:focus {
     font-size:15px
   }
   .workspace-tag {
-    font-size:8px;
+    font-size:11px;
     margin-left:4px;
     margin-right:4px;
     gap:5px
   }
   .workspace-tag>span:last-child {
-    font-size:9px
+    font-size:11px
   }
   .nav-item {
     font-size:12px;
@@ -1462,10 +1462,10 @@ main:focus {
     font-size:13px
   }
   .encouragement>span {
-    font-size:9px
+    font-size:11px
   }
   .local-label {
-    font-size:8px
+    font-size:11px
   }
   .topbar {
     padding:0 22px
@@ -1486,7 +1486,7 @@ main:focus {
     font-size:12px
   }
   .stat-card p {
-    font-size:10px
+    font-size:12px
   }
   .dashboard-grid {
     grid-template-columns:1fr
@@ -1511,7 +1511,7 @@ main:focus {
     font-size:29px
   }
   .hero-label {
-    font-size:8px;
+    font-size:11px;
     letter-spacing:1px
   }
   .hero-art {
@@ -1529,7 +1529,7 @@ main:focus {
     font-size:12px
   }
   .subject-card p {
-    font-size:9px
+    font-size:11px
   }
   .subject-symbol {
     width:35px;
@@ -1537,7 +1537,7 @@ main:focus {
     font-size:19px
   }
   .subject-bottom {
-    font-size:8px
+    font-size:11px
   }
   .profile-layout {
     grid-template-columns:1fr
@@ -1551,7 +1551,7 @@ main:focus {
   }
   .theme-choice .btn {
     padding:7px 9px;
-    font-size:11px
+    font-size:12px
   }
   .setting-row {
     flex-wrap:wrap
@@ -1576,7 +1576,7 @@ main:focus {
     padding:0 20px
   }
   .breadcrumb-label {
-    font-size:10px
+    font-size:12px
   }
   .breadcrumb-label>span {
     margin:0 8px
@@ -1605,7 +1605,7 @@ main:focus {
     gap:4px;
     padding:6px 14px;
     margin:0;
-    font-size:9px;
+    font-size:11px;
     line-height:1.3;
     min-width:53px;
     border-radius:9px
@@ -1629,7 +1629,7 @@ main:focus {
     letter-spacing:-.7px
   }
   .eyebrow {
-    font-size:8px
+    font-size:11px
   }
   .subtitle {
     font-size:12px;
@@ -1639,7 +1639,7 @@ main:focus {
     font-size:23px
   }
   .demo-notice {
-    font-size:9px;
+    font-size:11px;
     align-items:flex-start;
     gap:8px;
     padding:10px 12px;
@@ -1653,7 +1653,7 @@ main:focus {
   }
   .demo-notice>a {
     margin-left:23px;
-    font-size:9px
+    font-size:11px
   }
   .hero-card {
     min-height:245px;
@@ -1666,13 +1666,13 @@ main:focus {
     font-size:29px
   }
   .hero-label {
-    font-size:7px;
+    font-size:11px;
     letter-spacing:1px;
     max-width:170px;
     line-height:1.6
   }
   .hero-content p {
-    font-size:10px;
+    font-size:12px;
     max-width:180px;
     line-height:1.9
   }
@@ -1691,14 +1691,14 @@ main:focus {
     padding:15px 17px
   }
   .stat-top {
-    font-size:10px
+    font-size:12px
   }
   .stat-card>strong {
     font-size:28px;
     margin-top:9px
   }
   .stat-card p {
-    font-size:8px
+    font-size:11px
   }
   .stat-icon {
     width:29px;
@@ -1724,14 +1724,14 @@ main:focus {
     font-size:13px
   }
   .target-copy p {
-    font-size:10px
+    font-size:12px
   }
   .target-copy .mini-label {
-    font-size:7px
+    font-size:11px
   }
   .target-footer {
     padding:12px 20px;
-    font-size:9px
+    font-size:11px
   }
   .focus-panel {
     padding:22px
@@ -1751,10 +1751,10 @@ main:focus {
     font-size:16px
   }
   .section-heading p {
-    font-size:10px
+    font-size:12px
   }
   .section-heading>.text-link {
-    font-size:10px;
+    font-size:12px;
     white-space:nowrap
   }
   .subject-grid {
@@ -1777,14 +1777,14 @@ main:focus {
   .subject-card h3>span {
     display:inline;
     margin-left:7px;
-    font-size:11px
+    font-size:12px
   }
   .subject-card p {
-    font-size:11px;
+    font-size:12px;
     margin-bottom:18px
   }
   .subject-bottom {
-    font-size:10px
+    font-size:12px
   }
   .subject-section {
     margin-bottom:24px
@@ -1795,20 +1795,20 @@ main:focus {
     padding:16px 0
   }
   .activity-copy h3 {
-    font-size:10px
+    font-size:12px
   }
   .activity-copy p {
-    font-size:9px
+    font-size:11px
   }
   .activity-result strong {
-    font-size:10px
+    font-size:12px
   }
   .activity-result span {
-    font-size:8px
+    font-size:11px
   }
   .page-footer {
     padding:0 20px 100px;
-    font-size:8px
+    font-size:11px
   }
   .page-footer>span:last-child {
     display:none
@@ -1817,10 +1817,10 @@ main:focus {
     left:50%;
     bottom:90px;
     width:max-content;
-    font-size:11px
+    font-size:12px
   }
   .feature-note {
-    font-size:11px;
+    font-size:12px;
     padding:16px
   }
   .exam-intro {
@@ -1857,7 +1857,7 @@ main:focus {
     gap:16px
   }
   .setting-row p {
-    font-size:11px
+    font-size:12px
   }
   .setting-row>div:first-child {
     flex-basis:100%;
@@ -1873,7 +1873,7 @@ main:focus {
     font-size:16px
   }
   .panel-heading .pill {
-    font-size:8px;
+    font-size:11px;
     max-width:125px;
     text-align:center
   }
@@ -1881,7 +1881,7 @@ main:focus {
     padding:25px 0
   }
   .phase-info p {
-    font-size:11px
+    font-size:12px
   }
   .empty-state {
     padding:32px 20px
@@ -1904,7 +1904,7 @@ main:focus {
     margin-left:-90px
   }
   .hero-label {
-    font-size:7px
+    font-size:11px
   }
   .hero-content h2 {
     font-size:27px
@@ -1925,10 +1925,10 @@ main:focus {
     font-size:12px
   }
   .target-copy p {
-    font-size:9px
+    font-size:11px
   }
   .target-copy .mini-label {
-    font-size:6px
+    font-size:11px
   }
   .bottom-nav .nav-item {
     padding:6px 12px
@@ -1937,13 +1937,13 @@ main:focus {
     padding:13px
   }
   .stat-top {
-    font-size:9px
+    font-size:11px
   }
   .activity-result strong {
-    font-size:9px
+    font-size:11px
   }
   .activity-copy h3 {
-    font-size:9px
+    font-size:11px
   }
 }
 @media(prefers-reduced-motion:reduce) {

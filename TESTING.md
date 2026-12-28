@@ -2,6 +2,18 @@
 
 > The sections below are the record of checks on versions before 28 December 2026. The question collections and the `tests/` and `tools/` scripts they mention are not in this repository.
 
+## Easier tests and guide (28 December 2026)
+
+Checked in headless Chromium at 320, 390, 800 and 1280 pixels wide with a temporary script. These checks passed:
+
+- All 586 questions load on first open. A failed load shows a retry button that works.
+- The Quick, NU, GST B, one-subject and custom tests start, save, resume, expire and submit. Review marks survive a reload.
+- The submit dialog goes to the first unanswered question, and the result filters work.
+- Practice sessions stop at the chosen length and show a score.
+- A full backup with an active test restores. The guide opens offline in Bangla and English.
+
+A physical phone was not used.
+
 ## Question bank replacement (28 December 2026)
 
 Checked in headless Chromium with a temporary script, using a separate browser profile. The script opened the previous version, saved some of its questions, then updated to this version. These checks passed:

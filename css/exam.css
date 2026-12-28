@@ -30,7 +30,7 @@
   color: var(--brand);
   padding: 6px 14px;
 }
-.exam-clock span { display: block; color: var(--muted); font-size: 11px; line-height: 1.3; }
+.exam-clock span { display: block; color: var(--muted); font-size: 12px; line-height: 1.3; }
 #exam-timer { display: block; font-size: 23px; font-variant-numeric: tabular-nums; line-height: 1.3; }
 .exam-clock-urgent { background: #fdf0e6; border-color: #efd1be; color: #8e3f20; }
 [data-bs-theme=dark] .exam-clock-urgent { background: #3b2c22; border-color: #75543e; color: #ffc8a5; }
@@ -178,7 +178,7 @@
   background: currentColor;
 }
 .question-number.current { border-color: var(--brand); box-shadow: inset 0 0 0 1px var(--brand); font-weight: 700; }
-.exam-map-key { display: flex; flex-wrap: wrap; gap: 8px 15px; margin-top: 14px; color: var(--muted); font-size: 11px; }
+.exam-map-key { display: flex; flex-wrap: wrap; gap: 8px 15px; margin-top: 14px; color: var(--muted); font-size: 12px; }
 .exam-map-key span { display: inline-flex; align-items: center; gap: 6px; }
 .exam-map-key span::before {
   content: '';
@@ -188,7 +188,7 @@
   border: 1px solid var(--brand);
   border-radius: 3px;
 }
-.exam-map-key span:last-child::before { width: 6px; height: 6px; margin-inline: 2px; background: var(--brand); border-radius: 50%; }
+.exam-map-key .key-answered::before { width: 6px; height: 6px; margin-inline: 2px; background: var(--brand); border-radius: 50%; }
 
 .exam-actions {
   position: fixed;
@@ -278,10 +278,44 @@
   .exam-choices .answer-option { grid-template-columns: 30px minmax(0, 1fr) 19px; gap: 8px; padding: 9px 10px; }
   .exam-actions-inner { flex-wrap: wrap; gap: 5px 8px; }
   .exam-actions .btn { padding-inline: 10px; }
-  #exam-leave-note { order: 1; flex-basis: 100%; font-size: 10px; }
+  #exam-leave-note { order: 1; flex-basis: 100%; font-size: 12px; }
   .exam-result-heading { margin-bottom: 16px; }
   .exam-resume-card .btn { margin-left: 0; }
 }
 @media (max-width: 380px) {
   .exam-move .icon { display: none; }
 }
+
+/* Ready-made tests, review marks and result filters */
+.preset-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); gap: 16px; }
+.preset-card { display: flex; flex-direction: column; padding: 20px; }
+.preset-card h2 { font-size: 19px; margin-bottom: 6px; }
+.preset-card > .muted { flex-grow: 1; margin-bottom: 12px; }
+.preset-card .btn { min-height: 44px; }
+.preset-facts { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 16px; padding: 0; list-style: none; }
+.preset-facts li { padding: 4px 9px; border-radius: 6px; background: var(--soft); color: var(--brand); font-size: 12px; font-weight: 600; }
+.custom-test > summary, .more-options > summary { min-height: 44px; padding: 10px 0; color: var(--brand); font-weight: 600; cursor: pointer; }
+.custom-test > summary { font-size: 16px; }
+.exam-intro-dialog { width: min(520px, calc(100% - 32px)); }
+.exam-intro-dialog .preset-facts { margin-top: 12px; }
+.exam-rules { margin: 14px 0; padding-left: 20px; font-size: 15px; line-height: 1.8; }
+.exam-rules li + li { margin-top: 6px; }
+.exam-answer-tools { display: flex; flex-wrap: wrap; gap: 4px 18px; }
+#flag-question { min-height: 36px; }
+#flag-question[aria-pressed="true"] { color: #a4521f; }
+#flag-question[aria-pressed="true"] .icon { fill: currentColor; }
+.question-number.flagged::before, .exam-map-key .key-flagged::before {
+  content: '';
+  width: 8px;
+  height: 8px;
+  border: 0;
+  border-radius: 2px;
+  background: #c4672f;
+}
+.question-number.flagged::before { position: absolute; top: 4px; right: 4px; }
+[data-bs-theme=dark] #flag-question[aria-pressed="true"] { color: #ffc8a5; }
+.review-filters button { min-height: 40px; padding: 9px 13px; border: 1px solid var(--line); border-radius: 8px; background: var(--surface); color: var(--brand); font-size: 13px; }
+.review-filters button[aria-pressed="true"] { border-color: var(--brand); background: var(--soft); font-weight: 700; }
+.review-filters button:disabled { color: var(--muted); opacity: .6; }
+.result-subjects { max-width: 420px; margin: 10px 0 0; padding: 0; list-style: none; }
+.result-subjects li { display: flex; justify-content: space-between; gap: 12px; padding: 7px 0; border-bottom: 1px solid var(--line); }

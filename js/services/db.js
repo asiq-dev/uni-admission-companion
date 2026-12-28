@@ -84,7 +84,7 @@ export async function startExam(exam) {
   return id;
 }
 
-export async function saveExamStep(id, index, answer) {
+export async function saveExamStep(id, index, answer, flagged) {
   const selectedAt = Date.now();
   let saved;
   await transact(['settings'], 'readwrite', tx => {
@@ -97,6 +97,10 @@ export async function saveExamStep(id, index, answer) {
       if (selectedAt >= active.deadline) return;
       active.index = index;
       if (answer !== undefined) active.answers[index] = answer;
+      if (flagged !== undefined) {
+        active.flags ||= Array(active.questions.length).fill(false);
+        active.flags[index] = flagged;
+      }
       store.put({ id:'activeExam', value:active });
     };
   });

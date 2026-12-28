@@ -35,7 +35,7 @@ export function mountBank(container, initialQuestions, admissions = DEFAULT_ADMI
       <div class="section-heading">
         <div>
           <h2 id="bank-collections-title">Question collections</h2>
-          <p>Load a collection to use its questions offline.</p>
+          <p>These collections load by themselves. Browse one to practise it or make a test.</p>
         </div>
         <div class="button-row">
           <button type="button" class="btn btn-outline-primary" id="bank-jump-to-saved">Browse saved questions</button>
@@ -161,9 +161,10 @@ export function mountBank(container, initialQuestions, admissions = DEFAULT_ADMI
     for (const question of questions) saved.set(question.collection, (saved.get(question.collection) || 0) + 1);
     const archived = savedCount - questions.length;
     container.querySelector('#bank-library-count').textContent = `${questions.length.toLocaleString()} ready to study · ${bundledCount.toLocaleString()} bundled study questions${archived ? ' · ' + archived.toLocaleString() + ' older questions in exports and backups' : ''}`;
-    for (const {id, collection} of COLLECTIONS) {
+    for (const {id, collection, count:bundled} of COLLECTIONS) {
       const count = saved.get(collection);
       container.querySelector(`[data-pack-saved="${id}"]`).textContent = count ? ` · ${count.toLocaleString()} saved` : '';
+      container.querySelector('#' + id).hidden = count >= bundled;
     }
     for (const button of browseButtons) button.hidden = !saved.has(button.dataset.browseCollection);
   };

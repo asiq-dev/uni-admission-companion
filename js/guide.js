@@ -1,0 +1,122 @@
+import { icon } from './components/icons.js';
+
+const KEY = 'admission-companion-guide-language';
+let language;
+export function guideLanguage() {
+  if (!language) { try { language = localStorage.getItem(KEY); } catch { /* Storage may be blocked. */ } }
+  return language === 'en' ? 'en' : 'bn';
+}
+function setGuideLanguage(value) {
+  language = value;
+  try { localStorage.setItem(KEY, value); } catch { /* The choice still applies until the app closes. */ }
+}
+
+const EXAM_RULES = {
+  bn: [
+    'একটি উত্তর বেছে নিতে সেটিতে চাপ দিন। উত্তর নিজে থেকেই সেভ হয়, আর যেকোনো সময় বদলানো যায়।',
+    '<b>Next</b> ও <b>Previous</b> দিয়ে প্রশ্ন বদলান। <b>Questions</b> থেকে যেকোনো প্রশ্নে সরাসরি যেতে পারবেন।',
+    'নিশ্চিত না হলে <b>Mark for review</b> চাপুন, পরে ফিরে এসে দেখুন।',
+    'শেষ হলে <b>Submit test</b> চাপুন। সময় ফুরিয়ে গেলে সেভ করা উত্তরগুলো নিজে থেকেই জমা হয়।',
+    'অ্যাপ থেকে বের হলেও সময় চলতে থাকে।',
+  ],
+  en: [
+    'Tap an answer to choose it. It saves by itself, and you can change it at any time.',
+    'Use <b>Next</b> and <b>Previous</b> to move. Open <b>Questions</b> to jump to any question.',
+    'Not sure? Tap <b>Mark for review</b> and come back to it later.',
+    'Tap <b>Submit test</b> when you finish. If time runs out, your saved answers are submitted for you.',
+    'The clock keeps running if you leave the app.',
+  ],
+};
+
+const GUIDE = {
+  bn: {
+    title:'অ্যাপটি যেভাবে ব্যবহার করবেন',
+    intro:'তিনটি ধাপ: অনুশীলন করুন, পরীক্ষা দিন, ভুলগুলো আবার দেখুন।',
+    steps: [
+      ['book', 'অনুশীলন করুন', 'নিচের মেনু থেকে <b>Practice</b> খুলুন, বিষয় বেছে নিয়ে <b>Start practice</b> চাপুন। প্রতিটি উত্তরের পরই সঠিক উত্তর ও ব্যাখ্যা দেখা যায়। এখানে কোনো সময়সীমা নেই।', 'practice', 'Practice খুলুন'],
+      ['exam', 'পরীক্ষা দিন', '<b>Exams</b> খুলে একটি তৈরি পরীক্ষা বেছে নিন। প্রথমবার <b>Quick test</b> দিন: ১০টি প্রশ্ন, ১০ মিনিট। এরপর NU বা GST-এর ১০০ প্রশ্নের পূর্ণ পরীক্ষা দিতে পারেন।', 'examinations', 'Exams খুলুন'],
+      ['target', 'ভুলগুলো আবার দেখুন', 'ভুল হওয়া প্রশ্নগুলো নিজে থেকেই <b>Mistake book</b>-এ জমা হয়। আবার সঠিক উত্তর দিলে প্রশ্নটি সেখান থেকে সরে যায়।', 'mistakes', 'Mistake book খুলুন'],
+      ['chart', 'অগ্রগতি দেখুন', '<b>Progress</b>-এ প্রতিটি বিষয়ের ফল, দুর্বল বিষয় আর আগের সব পরীক্ষার উত্তর দেখতে পাবেন।', 'progress', 'Progress খুলুন'],
+    ],
+    rules:'পরীক্ষা চলার সময়',
+    faqTitle:'সাধারণ প্রশ্ন',
+    faq: [
+      ['পরীক্ষার মাঝখানে বের হয়ে গেলে কী হবে?', 'উত্তরগুলো সেভ থাকে। <b>Exams</b> খুলে <b>Resume test</b> চাপলে একই প্রশ্নে ফিরে যাবেন। তবে সময় থামে না।'],
+      ['ভুল উত্তরে নম্বর কাটা যায়?', 'GST পরীক্ষায় প্রতিটি ভুলের জন্য ০.২৫ নম্বর কাটা যায়। NU পরীক্ষা ও Quick test-এ কাটা যায় না। পরীক্ষা শুরুর আগেই নিয়মটি দেখানো হয়।'],
+      ['ইন্টারনেট ছাড়া চলবে?', 'হ্যাঁ। একবার অনলাইনে খুলে <b>Ready for offline study</b> লেখাটি আসা পর্যন্ত অপেক্ষা করুন। এরপর ইন্টারনেট ছাড়াই অনুশীলন ও পরীক্ষা দেওয়া যাবে।'],
+      ['নিজের মতো পরীক্ষা বানানো যায়?', '<b>Exams</b> পাতার নিচে <b>Make your own test</b> খুলুন। বিষয়, প্রশ্নসংখ্যা, সময় ও নম্বর নিজে ঠিক করতে পারবেন।'],
+      ['ফোন বদলালে আমার ফলাফল থাকবে?', 'সব তথ্য শুধু এই ফোন বা কম্পিউটারে থাকে। <b>Settings → Download full backup</b> দিয়ে ফাইলটি রাখুন, নতুন ফোনে সেখান থেকেই ফিরিয়ে আনুন।'],
+      ['প্রশ্নগুলো কি আগের বছরের আসল প্রশ্ন?', 'না। এগুলো Claude নামের AI-এর লেখা অনুশীলনী প্রশ্ন, কোনো শিক্ষক যাচাই করেননি। আসল প্রশ্নপত্রের লিংক আছে <a href="#/past-papers">Past papers</a> পাতায়।'],
+    ],
+  },
+  en: {
+    title:'How to use this app',
+    intro:'Three steps: practise, take a test, then go over your mistakes.',
+    steps: [
+      ['book', 'Practise', 'Open <b>Practice</b> from the menu, choose a subject and tap <b>Start practice</b>. You see the right answer and an explanation after each question. There is no time limit.', 'practice', 'Open Practice'],
+      ['exam', 'Take a test', 'Open <b>Exams</b> and choose a ready-made test. Start with <b>Quick test</b>: 10 questions in 10 minutes. Then try a full 100-question NU or GST test.', 'examinations', 'Open Exams'],
+      ['target', 'Go over your mistakes', 'Questions you get wrong go into your <b>Mistake book</b>. Answer one correctly later and it leaves the book.', 'mistakes', 'Open Mistake book'],
+      ['chart', 'See your progress', '<b>Progress</b> shows your results by subject, your weak subjects and the answers from every past test.', 'progress', 'Open Progress'],
+    ],
+    rules:'During a test',
+    faqTitle:'Common questions',
+    faq: [
+      ['What if I leave in the middle of a test?', 'Your answers stay saved. Open <b>Exams</b> and tap <b>Resume test</b> to return to the same question. The clock does not stop.'],
+      ['Do I lose marks for wrong answers?', 'The GST test takes away 0.25 marks for each wrong answer. The NU test and Quick test do not. You see the rule before each test starts.'],
+      ['Does it work without internet?', 'Yes. Open it online once and wait for <b>Ready for offline study</b>. After that, practice and tests work offline.'],
+      ['Can I make my own test?', 'Open <b>Make your own test</b> at the bottom of <b>Exams</b>. You choose the subject, number of questions, time and marks.'],
+      ['Will I keep my results if I change phones?', 'Everything is stored only on this device. Use <b>Settings → Download full backup</b>, then restore that file on the new phone.'],
+      ['Are these real past exam questions?', 'No. They are practice questions written by Claude, an AI model, and no teacher has reviewed them. Links to real papers are in <a href="#/past-papers">Past papers</a>.'],
+    ],
+  },
+};
+
+const languageSwitch = lang => `
+  <div class="theme-choice guide-language" role="group" aria-label="Guide language">
+    <button type="button" class="btn ${lang === 'bn' ? 'selected' : ''}" data-guide-language="bn" lang="bn" aria-pressed="${lang === 'bn'}">বাংলা</button>
+    <button type="button" class="btn ${lang === 'en' ? 'selected' : ''}" data-guide-language="en" lang="en" aria-pressed="${lang === 'en'}">English</button>
+  </div>`;
+
+function bindLanguage(container, redraw) {
+  for (const button of container.querySelectorAll('[data-guide-language]')) button.addEventListener('click', () => {
+    setGuideLanguage(button.dataset.guideLanguage);
+    redraw();
+    container.querySelector(`[data-guide-language="${guideLanguage()}"]`).focus();
+  });
+}
+
+export function mountExamRules(container) {
+  const draw = () => {
+    const lang = guideLanguage();
+    container.innerHTML = `${languageSwitch(lang)}<ul class="exam-rules" lang="${lang}">${EXAM_RULES[lang].map(rule => `<li>${rule}</li>`).join('')}</ul>`;
+    bindLanguage(container, draw);
+  };
+  draw();
+}
+
+export function mountGuide(container) {
+  const draw = () => {
+    const lang = guideLanguage();
+    const guide = GUIDE[lang];
+    container.innerHTML = `
+      <div class="exam-result-heading">
+        <div lang="${lang}"><h1>${guide.title}</h1><p class="subtitle">${guide.intro}</p></div>
+        ${languageSwitch(lang)}
+      </div>
+      <div lang="${lang}">
+        <ol class="guide-steps">
+          ${guide.steps.map(([glyph, title, text, route, action]) => `
+            <li class="panel guide-step">
+              <span class="exam-resume-icon">${icon(glyph)}</span>
+              <div><h2>${title}</h2><p>${text}</p><a class="text-link" href="#/${route}">${action} ${icon('arrow')}</a></div>
+            </li>`).join('')}
+        </ol>
+        <section class="panel p-4 mt-4"><h2>${guide.rules}</h2><ul class="exam-rules">${EXAM_RULES[lang].map(rule => `<li>${rule}</li>`).join('')}</ul></section>
+        <section class="panel p-4 mt-4 guide-faq"><h2>${guide.faqTitle}</h2>
+          ${guide.faq.map(([question, answer]) => `<details><summary>${question}</summary><p>${answer}</p></details>`).join('')}
+        </section>
+      </div>`;
+    bindLanguage(container, draw);
+  };
+  draw();
+}

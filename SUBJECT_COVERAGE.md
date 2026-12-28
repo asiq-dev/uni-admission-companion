@@ -24,11 +24,11 @@ The app includes **586 practice questions** for NU and GST Humanities. Each has 
 | NU (2024–25 rules) | 20 | 20 | 20 | 40 | No deduction |
 | GST B unit (2025–26 rules) | 35 | 35 | 30 | within general knowledge | −0.25 |
 
-Both tests are 100 MCQs in one hour. Check the new circular each session. Sources are in [QUESTION_SOURCES.md](QUESTION_SOURCES.md).
+Both tests are 100 MCQs in one hour. The ready-made NU and GST B tests in **Examinations** use these totals and marking. The split inside general knowledge and the Humanities subjects is the app's own choice. Check the new circular each session. Sources are in [QUESTION_SOURCES.md](QUESTION_SOURCES.md).
 
 ## Study offline
 
 1. After an update, reopen the app online and wait for **Ready for offline study**.
-2. In **Question bank**, load the collections you want.
-3. Choose **Browse → Practise collection** or **Create a test**.
+2. Questions load by themselves. Choose **Practice** or **Examinations**.
+3. To study one collection, open **Question bank** and choose **Browse → Practise collection** or **Create a test**.
 4. Use **Settings → Download full backup** regularly.

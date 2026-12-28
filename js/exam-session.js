@@ -46,6 +46,7 @@ export async function mountExamSession(container, requestedId, isCurrent) {
           ${icon('clock')}
           <div><span>Time left</span><strong id="exam-timer" role="timer" aria-label="Time remaining"></strong></div>
         </div>
+        <p class="visually-hidden" id="exam-time-warning" role="status"></p>
       </div>
     </header>
     <div class="exam-width exam-content">
@@ -61,7 +62,10 @@ export async function mountExamSession(container, requestedId, isCurrent) {
           <div id="exam-question-body"></div>
           <div class="exam-answer-actions">
             <p id="exam-status" role="status">Select one answer.</p>
-            <button class="text-link" type="button" id="clear-answer">Clear answer</button>
+            <div class="exam-answer-tools">
+              <button class="text-link" type="button" id="flag-question" aria-pressed="false">${icon('flag')} <span>Mark for review</span></button>
+              <button class="text-link" type="button" id="clear-answer">Clear answer</button>
+            </div>
           </div>
         </section>
         <aside class="panel exam-map" aria-label="Question navigator">
@@ -73,7 +77,7 @@ export async function mountExamSession(container, requestedId, isCurrent) {
             <div class="exam-nav" role="group" aria-label="Go to question">
               ${active.questions.map((_, index) => `<button class="question-number" type="button" data-index="${index}">${index + 1}</button>`).join('')}
             </div>
-            <div class="exam-map-key"><span>Current</span><span>Answered</span></div>
+            <div class="exam-map-key"><span>Current</span><span class="key-answered">Answered</span><span class="key-flagged">Marked for review</span></div>
           </div>
         </aside>
       </div>
@@ -82,9 +86,9 @@ export async function mountExamSession(container, requestedId, isCurrent) {
       <div class="exam-width exam-actions-inner">
         <div class="exam-move">
           <button class="btn btn-outline-primary" type="button" data-move="-1">${icon('arrow','exam-back-arrow')} Previous</button>
-          <button class="btn btn-outline-primary" type="button" data-move="1">Next ${icon('arrow')}</button>
+          <button class="btn btn-outline-primary" type="button" data-move="1"></button>
         </div>
-        <p id="exam-leave-note">Answers are saved on this device. The timer keeps running if you leave.</p>
+        <p id="exam-leave-note">Answers save by themselves. Leaving does not stop the clock.</p>
         <button class="btn btn-primary" type="button" id="exam-submit">Submit test</button>
       </div>
     </footer>
@@ -93,7 +97,7 @@ export async function mountExamSession(container, requestedId, isCurrent) {
       <p class="muted mt-2" id="exam-confirm-message"></p>
       <p class="exam-submit-error" id="exam-submit-error" role="alert"></p>
       <div class="button-row">
-        <button class="btn btn-outline-primary" type="button" id="cancel-submit" autofocus>Keep answering</button>
+        <button class="btn btn-outline-primary" type="button" id="cancel-submit" autofocus></button>
         <button class="btn btn-primary" type="button" id="confirm-submit">Submit now</button>
       </div>
     </dialog>`;
@@ -106,6 +110,10 @@ export async function mountExamSession(container, requestedId, isCurrent) {
   const prevButton = container.querySelector('[data-move="-1"]');
   const nextButton = container.querySelector('[data-move="1"]');
   const clearAnswer = container.querySelector('#clear-answer');
+  const flagButton = container.querySelector('#flag-question');
+  const timeWarning = container.querySelector('#exam-time-warning');
+  // Warn in the last five minutes, or the last minute of a short test.
+  const warnAt = active.durationMinutes > 10 ? 300 : 60;
   const mapToggle = container.querySelector('#exam-map-toggle');
   const dialog = container.querySelector('#submit-confirm');
   const confirm = container.querySelector('#confirm-submit');
@@ -113,6 +121,7 @@ export async function mountExamSession(container, requestedId, isCurrent) {
   let busy = false;
   let submitting = false;
   let submitFailed = false;
+  let reviewIndex = -1;
 
   function drawQuestion() {
     const question = active.questions[active.index];
@@ -144,13 +153,15 @@ export async function mountExamSession(container, requestedId, isCurrent) {
     let answered = 0;
     active.answers.forEach((answer, index) => {
       if (answer !== null) answered++;
-      if (previous && previous.answers[index] === answer && index !== previous.index && index !== active.index) return;
+      if (previous && previous.answers[index] === answer && Boolean(previous.flags?.[index]) === Boolean(active.flags?.[index]) && index !== previous.index && index !== active.index) return;
       const button = steps[index];
       button.classList.toggle('answered', answer !== null);
+      const flagged = Boolean(active.flags?.[index]);
+      button.classList.toggle('flagged', flagged);
       button.classList.toggle('current', index === active.index);
       if (index === active.index) button.setAttribute('aria-current','step');
       else button.removeAttribute('aria-current');
-      button.setAttribute('aria-label', `Question ${index + 1}, ${answer === null ? 'unanswered' : 'answered'}`);
+      button.setAttribute('aria-label', `Question ${index + 1}, ${answer === null ? 'unanswered' : 'answered'}${flagged ? ', marked for review' : ''}`);
     });
     const selected = active.answers[active.index];
     for (const option of questionBody.querySelectorAll('[data-exam-choice]')) {
@@ -160,17 +171,19 @@ export async function mountExamSession(container, requestedId, isCurrent) {
     }
     clearAnswer.disabled = selected === null;
     prevButton.disabled = active.index === 0;
-    nextButton.disabled = active.index === total - 1;
+    nextButton.innerHTML = active.index === total - 1 ? `Finish ${icon('check')}` : `Next ${icon('arrow')}`;
+    const flagged = Boolean(active.flags?.[active.index]);
+    flagButton.setAttribute('aria-pressed', String(flagged));
     container.querySelector('#exam-progress-label').textContent = `${answered} of ${total} answered`;
     container.querySelector('#exam-progress').value = answered;
   }
 
-  async function updateStep(index, answer) {
+  async function updateStep(index, answer, flagged) {
     if (!isCurrent() || busy || submitting) return;
     if (Date.now() >= active.deadline) { tick(); return; }
     busy = true;
     try {
-      const saved = await saveExamStep(id, index, answer);
+      const saved = await saveExamStep(id, index, answer, flagged);
       if (!isCurrent()) return;
       if (!saved) {
         const existing = await get('exams', id);
@@ -183,6 +196,7 @@ export async function mountExamSession(container, requestedId, isCurrent) {
       if (moved) drawQuestion();
       updateControls(previous);
       if (answer !== undefined) status.textContent = active.answers[index] === null ? 'Answer cleared.' : 'Answer saved.';
+      else if (flagged !== undefined) status.textContent = flagged ? 'Marked for review.' : 'Review mark removed.';
       else status.textContent = active.answers[active.index] === null ? 'Select one answer.' : 'Answer saved.';
       if (answer === null && !moved) questionBody.querySelector('[data-exam-choice]')?.focus({preventScroll:true});
       if (moved) {
@@ -225,7 +239,9 @@ export async function mountExamSession(container, requestedId, isCurrent) {
     const minutes = String(Math.floor(seconds / 60)).padStart(2, '0');
     const displayed = `${minutes}:${String(seconds % 60).padStart(2, '0')}`;
     if (timerText.textContent !== displayed) timerText.textContent = displayed;
-    clock.classList.toggle('exam-clock-urgent', seconds <= 60);
+    const urgent = seconds <= warnAt;
+    if (urgent && !clock.classList.contains('exam-clock-urgent')) timeWarning.textContent = seconds > 60 ? 'Less than 5 minutes left.' : 'Less than 1 minute left.';
+    clock.classList.toggle('exam-clock-urgent', urgent);
     if (!seconds && !submitFailed) submit();
   }
 
@@ -237,7 +253,10 @@ export async function mountExamSession(container, requestedId, isCurrent) {
     else { mapToggle.setAttribute('aria-expanded','false'); questionBody.querySelector('h2').focus(); }
   });
   prevButton.addEventListener('click', () => updateStep(active.index - 1));
-  nextButton.addEventListener('click', () => updateStep(active.index + 1));
+  nextButton.addEventListener('click', () => {
+    if (active.index === total - 1) openSubmit(); else updateStep(active.index + 1);
+  });
+  flagButton.addEventListener('click', () => updateStep(active.index, undefined, !active.flags?.[active.index]));
   questionBody.addEventListener('click', event => {
     const button = event.target.closest('[data-exam-choice]');
     if (button) updateStep(active.index, Number(button.dataset.examChoice));
@@ -246,17 +265,28 @@ export async function mountExamSession(container, requestedId, isCurrent) {
   mapToggle.addEventListener('click', () => {
     mapToggle.setAttribute('aria-expanded', String(mapToggle.getAttribute('aria-expanded') === 'false'));
   });
-  container.querySelector('#exam-submit').addEventListener('click', () => {
+  function openSubmit() {
     if (busy || submitting) return;
     const unanswered = active.answers.filter(answer => answer === null).length;
-    dialog.querySelector('#exam-confirm-message').textContent = unanswered
-      ? `${unanswered} unanswered question${unanswered === 1 ? '' : 's'}. You can review your answers and score after submitting.`
-      : 'All questions are answered. You can review your answers and score after submitting.';
+    const flagged = active.questions.filter((_, index) => active.flags?.[index]).length;
+    // Offer the first question that still needs attention.
+    reviewIndex = active.answers.indexOf(null);
+    if (reviewIndex < 0 && flagged) reviewIndex = active.flags.indexOf(true);
+    dialog.querySelector('#exam-confirm-message').textContent = [
+      unanswered ? `You have ${unanswered} unanswered question${unanswered === 1 ? '' : 's'}.` : 'All questions are answered.',
+      flagged ? `${flagged} marked for review.` : '',
+      'You cannot change answers after you submit.',
+    ].filter(Boolean).join(' ');
+    dialog.querySelector('#cancel-submit').textContent = reviewIndex < 0 ? 'Keep checking' : `Go to question ${reviewIndex + 1}`;
     submitError.textContent = '';
     dialog.showModal();
-  });
+  }
+  container.querySelector('#exam-submit').addEventListener('click', openSubmit);
   confirm.addEventListener('click', submit);
-  dialog.querySelector('#cancel-submit').addEventListener('click', () => dialog.close());
+  dialog.querySelector('#cancel-submit').addEventListener('click', () => {
+    dialog.close();
+    if (reviewIndex >= 0 && reviewIndex !== active.index) updateStep(reviewIndex);
+  });
 
   drawQuestion();
   updateControls();
