@@ -1,5 +1,6 @@
 import { validateQuestionLinks, cleanLinks, mergedLinks } from './admissions.js';
 import { all, transact } from './db.js';
+import { digits, number } from './i18n.js';
 import { SUBJECTS } from './subjects.js';
 export { SUBJECTS } from './subjects.js';
 export const MAX_QUESTIONS = 10000;
@@ -14,26 +15,26 @@ export function shuffled(items) {
 }
 export async function validateQuestions(input, onProgress = () => {}) {
   const rows = Array.isArray(input) ? input : input?.questions;
-  if (!Array.isArray(rows) || !rows.length || rows.length > MAX_QUESTIONS) throw new Error(`Provide an array (or {"questions": [...]}) containing 1–${MAX_QUESTIONS} questions. Split larger banks into files.`);
+  if (!Array.isArray(rows) || !rows.length || rows.length > MAX_QUESTIONS) throw new Error(`ফাইলে ১–${number(MAX_QUESTIONS)}টি প্রশ্নের একটি array (বা {"questions": [...]}) দিন। প্রশ্ন বেশি হলে একাধিক ফাইলে ভাগ করুন।`);
   const errors = [];
   const valid = [];
   for (const [index, row] of rows.entries()) {
     if (index % 100 === 0) { onProgress({phase:'validation', completed:index, total:rows.length}); await yieldToUI(); }
     const before = errors.length;
-    const fail = message => errors.push(`Question ${index + 1}: ${message}`);
-    if (!row || typeof row !== 'object' || Array.isArray(row)) { fail('must be an object.'); continue; }
+    const fail = message => errors.push(`প্রশ্ন ${digits(index + 1)}: ${message}`);
+    if (!row || typeof row !== 'object' || Array.isArray(row)) { fail('একটি object হতে হবে।'); continue; }
     const subject = SUBJECTS.find(name => normalize(name) === normalize(String(row.subject ?? '')));
-    if (!subject) fail('subject must match one of the supported subjects.');
-    if (!text(row.question)) fail('question must be a non-empty string (max 3000 characters).');
-    if (!Array.isArray(row.options) || row.options.length !== 4 || !row.options.every(option => text(option, 1000)) || new Set(row.options.map(option => typeof option === 'string' ? normalize(option) : '')).size !== 4) fail('provide exactly four different non-empty options.');
-    if (!Number.isInteger(row.correctAnswer) || row.correctAnswer < 0 || row.correctAnswer > 3) fail('correctAnswer must be an integer from 0 to 3.');
-    if (!text(row.explanation, 5000)) fail('explanation must be a non-empty string (max 5000 characters).');
-    for (const field of ['chapter', 'topic', 'university', 'admissionUnit', 'collection']) if (row[field] != null && (typeof row[field] !== 'string' || row[field].length > 200)) fail(`${field} must be a string (max 200 characters).`);
-    if (row.source != null && (typeof row.source !== 'string' || row.source.length > 1000)) fail('source must be a string (max 1000 characters).');
-    if (row.language != null && !['bn','en','mixed'].includes(row.language)) fail('language must be bn, en, mixed, or null.');
-    if (row.examYear != null && (!Number.isInteger(row.examYear) || row.examYear < 1900 || row.examYear > 2100)) fail('examYear must be null or an integer from 1900 to 2100.');
-    if (row.difficulty != null && !['easy','medium','hard'].includes(row.difficulty)) fail('difficulty must be easy, medium, or hard.');
-    if (row.isSample != null && typeof row.isSample !== 'boolean') fail('isSample must be a boolean.');
+    if (!subject) fail('subject অ্যাপের বিষয়গুলোর একটি হতে হবে।');
+    if (!text(row.question)) fail('question ফাঁকা রাখা যাবে না (সর্বোচ্চ ৩০০০ অক্ষর)।');
+    if (!Array.isArray(row.options) || row.options.length !== 4 || !row.options.every(option => text(option, 1000)) || new Set(row.options.map(option => typeof option === 'string' ? normalize(option) : '')).size !== 4) fail('ঠিক চারটি আলাদা options দিন, কোনোটি ফাঁকা নয়।');
+    if (!Number.isInteger(row.correctAnswer) || row.correctAnswer < 0 || row.correctAnswer > 3) fail('correctAnswer ০ থেকে ৩-এর মধ্যে পূর্ণসংখ্যা হতে হবে।');
+    if (!text(row.explanation, 5000)) fail('explanation ফাঁকা রাখা যাবে না (সর্বোচ্চ ৫০০০ অক্ষর)।');
+    for (const field of ['chapter', 'topic', 'university', 'admissionUnit', 'collection']) if (row[field] != null && (typeof row[field] !== 'string' || row[field].length > 200)) fail(`${field} লেখা হতে হবে (সর্বোচ্চ ২০০ অক্ষর)।`);
+    if (row.source != null && (typeof row.source !== 'string' || row.source.length > 1000)) fail('source লেখা হতে হবে (সর্বোচ্চ ১০০০ অক্ষর)।');
+    if (row.language != null && !['bn','en','mixed'].includes(row.language)) fail('language-এর মান bn, en, mixed বা null হতে হবে।');
+    if (row.examYear != null && (!Number.isInteger(row.examYear) || row.examYear < 1900 || row.examYear > 2100)) fail('examYear null বা ১৯০০ থেকে ২১০০-এর মধ্যে পূর্ণসংখ্যা হতে হবে।');
+    if (row.difficulty != null && !['easy','medium','hard'].includes(row.difficulty)) fail('difficulty-এর মান easy, medium বা hard হতে হবে।');
+    if (row.isSample != null && typeof row.isSample !== 'boolean') fail('isSample-এর মান true বা false হতে হবে।');
     try { validateQuestionLinks(row); } catch (error) { fail(error.message); }
     if (errors.length !== before) continue;
     const fingerprint = normalize(subject) + '\n' + normalize(row.question);
@@ -46,7 +47,7 @@ export async function validateQuestions(input, onProgress = () => {}) {
   }
   onProgress({phase:'validation', completed:rows.length, total:rows.length});
   if (errors.length) {
-    const error = new Error(`${errors.slice(0, 12).join('\n')}${errors.length > 12 ? `\n…and ${errors.length - 12} more errors. Download the import report for all rows.` : ''}\nNothing was imported.`);
+    const error = new Error(`${errors.slice(0, 12).join('\n')}${errors.length > 12 ? `\n…আরও ${digits(errors.length - 12)}টি ভুল আছে। সব দেখতে ইমপোর্ট রিপোর্ট ডাউনলোড করুন।` : ''}\nকিছুই ইমপোর্ট হয়নি।`);
     error.issues = errors;
     throw error;
   }
@@ -91,7 +92,7 @@ export async function importQuestions(input, onProgress = () => {}) {
         const changed = JSON.stringify(updated) !== JSON.stringify(original);
         if (changed) reused.add(row.id);
         details.push({row:index + 1,kind:first ? 'within-file' : 'already-stored',...(first ? {firstRow:first.index + 1} : {}),conflict,reused:changed,
-          message:`Question ${index + 1}: same identity ${first ? `as question ${first.index + 1} in this file` : 'already stored'}; ${conflict ? 'options, answer, or explanation differ — no links or content changed' : changed ? 'added preparation/provenance links to the existing record' : 'existing content and metadata kept'}.`});
+          message:`প্রশ্ন ${digits(index + 1)}: ${first ? `এই ফাইলের প্রশ্ন ${digits(first.index + 1)}-এর সঙ্গে মিলে যায়` : 'আগে থেকেই সেভ করা আছে'}; ${conflict ? 'অপশন, উত্তর বা ব্যাখ্যা আলাদা, তাই কিছু বদলানো হয়নি' : changed ? 'আগের প্রশ্নে প্রস্তুতি বা সূত্রের সংযোগ যোগ হয়েছে' : 'আগের প্রশ্ন ও তথ্য একই আছে'}।`});
         if (changed) { const put = store.put(updated); put.onsuccess = () => next(index + 1); }
         else next(index + 1);
       };

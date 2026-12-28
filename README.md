@@ -14,6 +14,27 @@ The app includes **586 original practice questions** for NU and GST Humanities: 
 4. Choose **Take a test** for a ready-made test, or **Practise** to study without a time limit.
 5. Open **How to use** (the **?** at the top) for a guide in Bangla or English.
 
+### Interface language
+
+All menus, buttons and messages are in Bangla. English test questions, their chapter names and the licence texts stay in English. The guide also has an English version. These documents use English names for the main controls:
+
+| In this document | In the app |
+| --- | --- |
+| Take a test, Practise | পরীক্ষা দিন, অনুশীলন করুন |
+| Question bank, Mistake book, Bookmarks | প্রশ্নব্যাংক, ভুলের খাতা, বুকমার্ক |
+| Past papers by year | বিগত বছরের প্রশ্ন |
+| Progress, Profile, Settings | অগ্রগতি, প্রোফাইল, সেটিংস |
+| How to use | ব্যবহারের নিয়ম |
+| Make your own test, More options | নিজের পরীক্ষা বানান, আরও অপশন |
+| Ready for offline study | ইন্টারনেট ছাড়াই পড়া যাবে |
+| Install on your phone, Install App | ফোনে ইনস্টল করুন, অ্যাপ ইনস্টল করুন |
+| Request persistence | অনুরোধ করুন |
+| Download full backup | সম্পূর্ণ ব্যাকআপ ডাউনলোড করুন |
+| Restore a full backup, Validate backup | ব্যাকআপ ফিরিয়ে আনুন, ব্যাকআপ যাচাই করুন |
+| Replace data and restore | হ্যাঁ, ফিরিয়ে আনুন |
+
+Saved data and import files keep their original values, such as `English`, `ICT` and `Humanities`. `js/services/i18n.js` translates them for display.
+
 A fresh dashboard shows zero attempts, zero completed tests, and an empty accuracy value. There are no fictional progress statistics.
 
 After an app update downloads, close all app tabs and windows, then reopen online. New bundled questions load by themselves. Questions from the collections bundled before 28 December 2026 no longer appear in study screens. They stay in exports and full backups. Saved test results, bookmarks and progress stay in the local database. If a large export produces several parts, download and import each part. A hosted copy needs a new deployment of the static package. [Reuse notices](THIRD_PARTY_NOTICES.md)

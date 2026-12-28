@@ -15,7 +15,7 @@ export async function loadBundledQuestions(saved) {
   loading ||= (async () => {
     const packs = await Promise.all(missing.map(async ({file}) => {
       const response = await fetch(`data/${file}.json`);
-      if (!response.ok) throw new Error('Questions could not be loaded. Connect to the internet and reopen this page.');
+      if (!response.ok) throw new Error('প্রশ্ন লোড করা যায়নি। ইন্টারনেট চালু করে পাতাটি আবার খুলুন।');
       return (await response.json()).questions;
     }));
     const result = await importQuestions(packs.flat());

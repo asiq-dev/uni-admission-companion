@@ -16,7 +16,7 @@
   padding-top: env(safe-area-inset-top);
 }
 .exam-bar-inner { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding-block: 12px; }
-.exam-bar h1 { margin: 0; font-size: clamp(20px, 2.3vw, 28px); letter-spacing: -.6px; }
+.exam-bar h1 { margin: 0; font-size: clamp(20px, 2.3vw, 28px); }
 .exam-exit { min-height: 28px; margin-top: -3px; color: var(--muted); }
 .exam-exit .icon, .exam-back-arrow { transform: rotate(180deg); }
 
@@ -82,7 +82,7 @@
 .exam-question-position span { color: var(--muted); font-weight: 500; }
 .exam-question-subject { margin: 3px 0 0; color: var(--muted); font-size: 12px; }
 .exam-marking { margin: 0; padding: 4px 9px; border-radius: 6px; background: var(--soft); color: var(--brand); font-size: 12px; }
-.exam-question .question-text { margin-bottom: 20px; font-size: clamp(17px, 2vw, 23px); letter-spacing: 0; }
+.exam-question .question-text { margin-bottom: 20px; font-size: clamp(17px, 2vw, 23px); }
 .exam-question .question-text:focus { outline: none; }
 .exam-passage {
   margin-bottom: 18px;
@@ -236,7 +236,7 @@
 .exam-resume-card p { margin: 5px 0 0; }
 .exam-resume-card .btn { margin-left: auto; }
 .exam-resume-icon { display: grid; place-items: center; width: 46px; height: 46px; border-radius: 10px; background: var(--soft); color: var(--brand); }
-.exam-result-summary h2 { font-size: clamp(26px, 5vw, 42px); letter-spacing: -.04em; }
+.exam-result-summary h2 { font-size: clamp(26px, 5vw, 42px); }
 .exam-result-summary h2 span { color: var(--muted); font-weight: 500; font-size: .55em; }
 .exam-result-summary .result-counts { gap: clamp(16px, 4vw, 38px); }
 .exam-result-summary + .feature-note { margin-top: 12px; }

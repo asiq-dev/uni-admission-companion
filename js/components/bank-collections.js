@@ -1,7 +1,7 @@
 export const COLLECTION_GROUPS = {
-  language: 'Bangla and English',
-  knowledge: 'General knowledge',
-  subjects: 'Humanities subjects',
+  language: 'বাংলা ও ইংরেজি',
+  knowledge: 'সাধারণ জ্ঞান',
+  subjects: 'মানবিকের বিষয়',
 };
 
 export const COLLECTIONS = [
@@ -11,8 +11,8 @@ export const COLLECTIONS = [
     collection:'বাংলা — ভাষা ও সাহিত্য',
   },
   {
-    id:'load-english', file:'english', group:'language', title:'English',
-    count:128, note:'Grammar, transformation, prepositions, idioms, vocabulary, literature and short passages.',
+    id:'load-english', file:'english', group:'language', title:'ইংরেজি',
+    count:128, note:'ব্যাকরণ, বাক্য রূপান্তর, preposition, idiom, শব্দভান্ডার, সাহিত্য ও ছোট অনুচ্ছেদ।',
     collection:'English — Grammar, Vocabulary and Reading',
   },
   {
