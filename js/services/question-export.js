@@ -9,7 +9,7 @@ export function questionExportParts(questions, notices, maxBytes = MAX_IMPORT_BY
   let current = [], size = overhead;
   for (const question of questions) {
     const rowBytes = bytes(question);
-    if (rowBytes + overhead > maxBytes) throw new Error('A question is too large to export. Use a full backup.');
+    if (rowBytes + overhead > maxBytes) throw new Error('একটি প্রশ্ন এত বড় যে এক্সপোর্ট করা যাচ্ছে না। সম্পূর্ণ ব্যাকআপ ব্যবহার করুন।');
     if (current.length && (current.length >= maxQuestions || size + rowBytes + 1 > maxBytes)) {
       parts.push(notices ? {questions:current, notices} : {questions:current});
       current = []; size = overhead;

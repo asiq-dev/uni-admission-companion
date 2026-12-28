@@ -1,4 +1,5 @@
 import { setting, transact } from './db.js';
+import { digits, label } from './i18n.js';
 import { SUBJECTS } from './subjects.js';
 
 // Preparation categories only. No eligibility, unit names or exam rules are assumed.
@@ -46,25 +47,25 @@ const idOK = value => typeof value === 'string' && /^[a-z0-9][a-z0-9-]{0,59}$/.t
 const check = (condition, message) => { if (!condition) throw new Error(message); };
 const marksOK = value => Number.isFinite(value) && value >= 0 && value <= 100;
 export function validateMarking(exam) {
-  check(marksOK(exam.negative) && (exam.correctMarks == null || marksOK(exam.correctMarks) && exam.correctMarks > 0), 'Invalid test marking.');
-  if (exam.marking != null) check(Array.isArray(exam.marking) && exam.marking.length === exam.questions.length && exam.marking.every(mark => mark && marksOK(mark.correct) && mark.correct > 0 && marksOK(mark.wrong)), 'Invalid per-question marking.');
-  if (exam.admission != null) check(exam.admission && ['targetId','targetName','unit','group','patternId','patternName','session','source'].every(key => str(exam.admission[key],key === 'source' ? 1000 : 200)), 'Invalid saved admission context.');
+  check(marksOK(exam.negative) && (exam.correctMarks == null || marksOK(exam.correctMarks) && exam.correctMarks > 0), 'পরীক্ষার নম্বর দেওয়ার নিয়ম সঠিক নয়।');
+  if (exam.marking != null) check(Array.isArray(exam.marking) && exam.marking.length === exam.questions.length && exam.marking.every(mark => mark && marksOK(mark.correct) && mark.correct > 0 && marksOK(mark.wrong)), 'প্রশ্নভিত্তিক নম্বরের নিয়ম সঠিক নয়।');
+  if (exam.admission != null) check(exam.admission && ['targetId','targetName','unit','group','patternId','patternName','session','source'].every(key => str(exam.admission[key],key === 'source' ? 1000 : 200)), 'সেভ করা ভর্তি পরীক্ষার তথ্য সঠিক নয়।');
 }
 export function validateAdmissionConfig(config) {
-  check(config?.version === 1 && Array.isArray(config.targets) && config.targets.length >= 2 && config.targets.length <= 50 && Array.isArray(config.patterns) && config.patterns.length <= 200, 'Provide version 1, 2–50 targets, and up to 200 patterns.');
-  check(new Set(config.targets.map(target => target?.id)).size === config.targets.length, 'Target IDs must be unique.');
-  for (const target of config.targets) check(target && idOK(target.id) && nonempty(target.name) && ['units','groups'].every(key => Array.isArray(target[key]) && target[key].length <= 100 && target[key].every(nonempty) && new Set(target[key]).size === target[key].length), 'Each target needs id, name, units[] and groups[] with unique nonblank values.');
-  check(priorityIds.every(id => config.targets.some(target => target.id === id && !isRetiredName(target.name))), 'Keep the nu and gst target IDs; add more targets as needed.');
-  check(new Set(config.patterns.map(pattern => pattern?.id)).size === config.patterns.length, 'Pattern IDs must be unique.');
+  check(config?.version === 1 && Array.isArray(config.targets) && config.targets.length >= 2 && config.targets.length <= 50 && Array.isArray(config.patterns) && config.patterns.length <= 200, 'version 1, ২–৫০টি target ও সর্বোচ্চ ২০০টি pattern দিন।');
+  check(new Set(config.targets.map(target => target?.id)).size === config.targets.length, 'প্রতিটি target-এর ID আলাদা হতে হবে।');
+  for (const target of config.targets) check(target && idOK(target.id) && nonempty(target.name) && ['units','groups'].every(key => Array.isArray(target[key]) && target[key].length <= 100 && target[key].every(nonempty) && new Set(target[key]).size === target[key].length), 'প্রতিটি target-এ id, name, units[] ও groups[] লাগবে; মানগুলো আলাদা হবে এবং ফাঁকা রাখা যাবে না।');
+  check(priorityIds.every(id => config.targets.some(target => target.id === id && !isRetiredName(target.name))), 'nu ও gst target ID রাখুন; দরকার হলে আরও target যোগ করুন।');
+  check(new Set(config.patterns.map(pattern => pattern?.id)).size === config.patterns.length, 'প্রতিটি pattern-এর ID আলাদা হতে হবে।');
   for (const pattern of config.patterns) {
     const target = config.targets.find(target => target.id === pattern?.targetId);
-    check(pattern && idOK(pattern.id) && nonempty(pattern.name) && target && str(pattern.unit) && str(pattern.group) && str(pattern.session) && str(pattern.source,1000) && pattern.source.trim(), 'Every pattern needs id, name, targetId, unit, group, session and a source/reference (label personal patterns as personal).');
-    check((!pattern.unit || target.units.includes(pattern.unit)) && (!pattern.group || target.groups.includes(pattern.group)), 'Pattern unit/group must exist in its target configuration.');
-    check(Number.isInteger(pattern.durationMinutes) && pattern.durationMinutes >= 1 && pattern.durationMinutes <= 180 && marksOK(pattern.correctMarks) && pattern.correctMarks > 0 && marksOK(pattern.wrongPenalty), 'Pattern duration must be 1–180 minutes, positive correctMarks and nonnegative wrongPenalty (up to 100).');
-    check(Array.isArray(pattern.sections) && pattern.sections.length > 0 && pattern.sections.length <= 50, 'A pattern needs subject sections.');
-    check(new Set(pattern.sections.map(section => section?.subject)).size === pattern.sections.length, 'Use one section per subject.');
-    for (const section of pattern.sections) check(section && SUBJECTS.includes(section.subject) && Number.isInteger(section.count) && section.count > 0 && section.count <= 10000 && (section.correctMarks == null || marksOK(section.correctMarks) && section.correctMarks > 0) && (section.wrongPenalty == null || marksOK(section.wrongPenalty)), 'Sections need a supported subject, count and optional valid marking overrides.');
-    check(pattern.sections.reduce((sum, section) => sum + section.count,0) <= 10000, 'A pattern may contain at most 10,000 questions.');
+    check(pattern && idOK(pattern.id) && nonempty(pattern.name) && target && str(pattern.unit) && str(pattern.group) && str(pattern.session) && str(pattern.source,1000) && pattern.source.trim(), 'প্রতিটি pattern-এ id, name, targetId, unit, group, session ও source লাগবে (নিজের বানানো pattern হলে source-এ তা লিখুন)।');
+    check((!pattern.unit || target.units.includes(pattern.unit)) && (!pattern.group || target.groups.includes(pattern.group)), 'pattern-এর unit ও group তার target-এ থাকতে হবে।');
+    check(Number.isInteger(pattern.durationMinutes) && pattern.durationMinutes >= 1 && pattern.durationMinutes <= 180 && marksOK(pattern.correctMarks) && pattern.correctMarks > 0 && marksOK(pattern.wrongPenalty), 'pattern-এর সময় ১–১৮০ মিনিট, correctMarks শূন্যের বেশি এবং wrongPenalty শূন্য বা তার বেশি হতে হবে (সর্বোচ্চ ১০০)।');
+    check(Array.isArray(pattern.sections) && pattern.sections.length > 0 && pattern.sections.length <= 50, 'pattern-এ বিষয়ভিত্তিক sections লাগবে।');
+    check(new Set(pattern.sections.map(section => section?.subject)).size === pattern.sections.length, 'প্রতিটি বিষয়ের জন্য একটি section দিন।');
+    for (const section of pattern.sections) check(section && SUBJECTS.includes(section.subject) && Number.isInteger(section.count) && section.count > 0 && section.count <= 10000 && (section.correctMarks == null || marksOK(section.correctMarks) && section.correctMarks > 0) && (section.wrongPenalty == null || marksOK(section.wrongPenalty)), 'প্রতিটি section-এ সঠিক subject ও count লাগবে; আলাদা নম্বর দিলে তা সঠিক হতে হবে।');
+    check(pattern.sections.reduce((sum, section) => sum + section.count,0) <= 10000, 'একটি pattern-এ সর্বোচ্চ ১০,০০০টি প্রশ্ন থাকতে পারে।');
   }
   // Older configurations remain valid. Only currently offered targets appear in setup.
   const targets = config.targets.filter(target => !isRetiredTarget(target.id) && !isRetiredName(target.name));
@@ -78,12 +79,12 @@ export function validateAdmissionConfig(config) {
 export const admissionConfig = async () => validateAdmissionConfig(await setting('admissionConfig', DEFAULT_ADMISSIONS));
 
 export function validateQuestionLinks(row) {
-  check(row.common == null || typeof row.common === 'boolean', 'common must be a boolean.');
+  check(row.common == null || typeof row.common === 'boolean', 'common-এর মান true বা false হতে হবে।');
   for (const field of ['admissionTargets','previousYears']) {
-    check(row[field] == null || Array.isArray(row[field]) && row[field].length <= 100, `${field} must be an array with at most 100 entries.`);
+    check(row[field] == null || Array.isArray(row[field]) && row[field].length <= 100, `${field} একটি array হতে হবে, সর্বোচ্চ ১০০টি সংযোগসহ।`);
     for (const link of row[field] || []) {
-      check(link && idOK(link.targetId) && (link.unit == null || str(link.unit)) && (link.group == null || str(link.group)), `${field} entries need targetId and optional unit/group strings.`);
-      if (field === 'previousYears') check(Number.isInteger(link.examYear) && link.examYear >= 1900 && link.examYear <= 2100 && str(link.source,1000) && link.source.trim() && row.isSample !== true, 'previousYears requires examYear and a nonblank source; testing samples cannot claim previous-year provenance.');
+      check(link && idOK(link.targetId) && (link.unit == null || str(link.unit)) && (link.group == null || str(link.group)), `${field}-এর প্রতিটি সংযোগে targetId লাগবে; unit ও group ঐচ্ছিক লেখা।`);
+      if (field === 'previousYears') check(Number.isInteger(link.examYear) && link.examYear >= 1900 && link.examYear <= 2100 && str(link.source,1000) && link.source.trim() && row.isSample !== true, 'previousYears-এ examYear ও source লাগবে; নমুনা প্রশ্নকে বিগত বছরের প্রশ্ন বলা যাবে না।');
     }
   }
 }
@@ -137,7 +138,7 @@ export function generatePattern(pool, pattern) {
   const questions = [], marking = [];
   for (const section of pattern.sections) {
     const choices = unique.filter(question => question.subject === section.subject);
-    if (choices.length < section.count) throw new Error(`${section.subject}: pattern needs ${section.count} questions; only ${choices.length} match. Import/link more questions or change filters. No test was started.`);
+    if (choices.length < section.count) throw new Error(`${label(section.subject)}: ${digits(section.count)}টি প্রশ্ন দরকার, মিলেছে মাত্র ${digits(choices.length)}টি। আরও প্রশ্ন যোগ করুন বা ফিল্টার বদলান। পরীক্ষা শুরু হয়নি।`);
     for (let i=choices.length-1;i>0;i--) { const j=Math.floor(Math.random()*(i+1)); [choices[i],choices[j]]=[choices[j],choices[i]]; }
     questions.push(...choices.slice(0,section.count));
     marking.push(...Array.from({length:section.count},() => ({correct:section.correctMarks ?? pattern.correctMarks,wrong:section.wrongPenalty ?? pattern.wrongPenalty})));

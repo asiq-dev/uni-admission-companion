@@ -2,6 +2,17 @@
 
 > The sections below are the record of checks on versions before 28 December 2026. The question collections and the `tests/` and `tools/` scripts they mention are not in this repository.
 
+## Bangla interface (28 December 2026)
+
+Checked in headless Chromium at 320, 390 and 1280 pixels wide with a temporary script. These checks passed:
+
+- Every page was scanned for leftover English text. What remains is test content, names such as NU, GST and JSON, links to English documents, and the English guide.
+- Practice, the GST B test, resume, submit, expiry, results, import errors, backup and restore, dark theme and the offline guide work.
+- A backup from the English version restores, and its old tests show Bangla labels.
+- Stored subject and group values are unchanged, so filters and existing links still match.
+
+A physical phone was not used, and no person has reviewed the Bangla wording.
+
 ## Easier tests and guide (28 December 2026)
 
 Checked in headless Chromium at 320, 390, 800 and 1280 pixels wide with a temporary script. These checks passed:

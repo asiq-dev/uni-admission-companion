@@ -109,7 +109,7 @@ button.answer-option:hover:not(:disabled), .answer-option.selected { border-colo
 .first-steps { padding: 22px 24px; margin-bottom: 24px; }
 .first-steps ol { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 210px), 1fr)); gap: 16px; margin: 14px 0 0; padding: 0; list-style: none; counter-reset: step; }
 .first-steps li { position: relative; padding-left: 42px; counter-increment: step; }
-.first-steps li::before { content: counter(step); position: absolute; left: 0; top: 0; display: grid; place-items: center; width: 30px; height: 30px; border-radius: 50%; background: #126658; color: #fff; font-weight: 700; }
+.first-steps li::before { content: counter(step, bengali); position: absolute; left: 0; top: 0; display: grid; place-items: center; width: 30px; height: 30px; border-radius: 50%; background: #126658; color: #fff; font-weight: 700; }
 .first-steps li strong { display: block; font-size: 15px; }
 .first-steps li span { color: var(--muted); font-size: 14px; line-height: 1.7; }
 .guide-steps { display: grid; gap: 14px; margin: 0; padding: 0; list-style: none; }

@@ -4,7 +4,7 @@ export function refreshThemeControls() {
   const dark = currentTheme() === 'dark';
   document.querySelectorAll('[data-theme-toggle]').forEach(button => {
     button.innerHTML = icon(dark ? 'sun' : 'moon');
-    button.setAttribute('aria-label', `Switch to ${dark ? 'light' : 'dark'} theme`);
+    button.setAttribute('aria-label', dark ? 'হালকা থিম চালু করুন' : 'গাঢ় থিম চালু করুন');
   });
   document.querySelectorAll('[data-set-theme]').forEach(button => {
     const selected = button.dataset.setTheme === currentTheme();

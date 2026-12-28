@@ -2,6 +2,7 @@ import { finishExam, get, saveExamStep, setting } from './services/db.js';
 import { questionLanguage, questionParts } from './components/question-filters.js';
 import { icon } from './components/icons.js';
 import { escapeHTML as e } from './components/ui.js';
+import { digits, errorText, label } from './services/i18n.js';
 
 export const examSessionURL = id => `#/exam?id=${encodeURIComponent(id)}`;
 const examResultURL = id => `#/exam-result?id=${encodeURIComponent(id)}`;
@@ -19,9 +20,9 @@ export async function mountExamSession(container, requestedId, isCurrent) {
     container.innerHTML = `
       <div class="exam-width exam-content">
         <section class="panel p-4">
-          <h1>No active test here</h1>
-          <p class="muted mt-2">Open Examinations to start or resume a model test.</p>
-          <a class="btn btn-primary" href="#/examinations">Go to Examinations</a>
+          <h1>এখানে কোনো চলমান পরীক্ষা নেই</h1>
+          <p class="muted mt-2">পরীক্ষা শুরু করতে বা চালিয়ে যেতে পরীক্ষা পাতাটি খুলুন।</p>
+          <a class="btn btn-primary" href="#/examinations">পরীক্ষা পাতায় যান</a>
         </section>
       </div>`;
     return () => {};
@@ -30,21 +31,21 @@ export async function mountExamSession(container, requestedId, isCurrent) {
   const total = active.questions.length;
   const admission = active.admission;
   const context = admission && [
-    admission.scopeLabel || (admission.targetId ? admission.targetName : ''),
-    admission.unit, admission.group, admission.patternId ? admission.patternName : '',
+    admission.scopeLabel || (admission.targetId ? label(admission.targetName) : ''),
+    admission.unit, label(admission.group), admission.patternId ? label(admission.patternName) : '',
   ].filter(Boolean).join(' · ');
   container.innerHTML = `
     <header class="exam-bar">
       <div class="exam-width exam-bar-inner">
         <div>
           <a class="exam-exit text-link" id="exam-exit" href="#/examinations" aria-describedby="exam-leave-note">
-            ${icon('arrow')} Exit test
+            ${icon('arrow')} বের হন
           </a>
-          <h1>Model test</h1>
+          <h1>মডেল টেস্ট</h1>
         </div>
         <div class="exam-clock">
           ${icon('clock')}
-          <div><span>Time left</span><strong id="exam-timer" role="timer" aria-label="Time remaining"></strong></div>
+          <div><span>সময় বাকি</span><strong id="exam-timer" role="timer" aria-label="বাকি সময়"></strong></div>
         </div>
         <p class="visually-hidden" id="exam-time-warning" role="status"></p>
       </div>
@@ -61,23 +62,23 @@ export async function mountExamSession(container, requestedId, isCurrent) {
         <section class="panel exam-question" aria-labelledby="exam-question-text">
           <div id="exam-question-body"></div>
           <div class="exam-answer-actions">
-            <p id="exam-status" role="status">Select one answer.</p>
+            <p id="exam-status" role="status">একটি উত্তর বেছে নিন।</p>
             <div class="exam-answer-tools">
-              <button class="text-link" type="button" id="flag-question" aria-pressed="false">${icon('flag')} <span>Mark for review</span></button>
-              <button class="text-link" type="button" id="clear-answer">Clear answer</button>
+              <button class="text-link" type="button" id="flag-question" aria-pressed="false">${icon('flag')} <span>পরে দেখব</span></button>
+              <button class="text-link" type="button" id="clear-answer">উত্তর মুছুন</button>
             </div>
           </div>
         </section>
-        <aside class="panel exam-map" aria-label="Question navigator">
-          <h2>Question navigator</h2>
+        <aside class="panel exam-map" aria-label="প্রশ্নের তালিকা">
+          <h2>প্রশ্নের তালিকা</h2>
           <button class="exam-map-toggle" id="exam-map-toggle" type="button" aria-expanded="false" aria-controls="exam-map-content">
-            ${icon('exam')} Questions <span>${total}</span>
+            ${icon('exam')} সব প্রশ্ন <span>${digits(total)}</span>
           </button>
           <div class="exam-map-content" id="exam-map-content">
-            <div class="exam-nav" role="group" aria-label="Go to question">
-              ${active.questions.map((_, index) => `<button class="question-number" type="button" data-index="${index}">${index + 1}</button>`).join('')}
+            <div class="exam-nav" role="group" aria-label="প্রশ্নে যান">
+              ${active.questions.map((_, index) => `<button class="question-number" type="button" data-index="${index}">${digits(index + 1)}</button>`).join('')}
             </div>
-            <div class="exam-map-key"><span>Current</span><span class="key-answered">Answered</span><span class="key-flagged">Marked for review</span></div>
+            <div class="exam-map-key"><span>এখন যেটিতে আছেন</span><span class="key-answered">উত্তর দেওয়া</span><span class="key-flagged">পরে দেখব</span></div>
           </div>
         </aside>
       </div>
@@ -85,20 +86,20 @@ export async function mountExamSession(container, requestedId, isCurrent) {
     <footer class="exam-actions">
       <div class="exam-width exam-actions-inner">
         <div class="exam-move">
-          <button class="btn btn-outline-primary" type="button" data-move="-1">${icon('arrow','exam-back-arrow')} Previous</button>
+          <button class="btn btn-outline-primary" type="button" data-move="-1">${icon('arrow','exam-back-arrow')} আগের</button>
           <button class="btn btn-outline-primary" type="button" data-move="1"></button>
         </div>
-        <p id="exam-leave-note">Answers save by themselves. Leaving does not stop the clock.</p>
-        <button class="btn btn-primary" type="button" id="exam-submit">Submit test</button>
+        <p id="exam-leave-note">উত্তর নিজে থেকেই সেভ হয়। বের হলেও সময় থামে না।</p>
+        <button class="btn btn-primary" type="button" id="exam-submit">পরীক্ষা জমা দিন</button>
       </div>
     </footer>
     <dialog class="exam-confirm" id="submit-confirm" aria-labelledby="exam-confirm-title" aria-describedby="exam-confirm-message">
-      <h2 id="exam-confirm-title">Submit this test?</h2>
+      <h2 id="exam-confirm-title">পরীক্ষা জমা দেবেন?</h2>
       <p class="muted mt-2" id="exam-confirm-message"></p>
       <p class="exam-submit-error" id="exam-submit-error" role="alert"></p>
       <div class="button-row">
         <button class="btn btn-outline-primary" type="button" id="cancel-submit" autofocus></button>
-        <button class="btn btn-primary" type="button" id="confirm-submit">Submit now</button>
+        <button class="btn btn-primary" type="button" id="confirm-submit">এখনই জমা দিন</button>
       </div>
     </dialog>`;
 
@@ -131,14 +132,14 @@ export async function mountExamSession(container, requestedId, isCurrent) {
     questionBody.innerHTML = `
       <div class="exam-question-meta">
         <div>
-          <p class="exam-question-position">Question ${active.index + 1} <span>of ${total}</span></p>
-          <p class="exam-question-subject" lang="${questionLanguage(question)}">${e(question.subject)}${question.isSample ? ' · Testing sample' : ''}</p>
+          <p class="exam-question-position">প্রশ্ন ${digits(active.index + 1)} <span>/ ${digits(total)}</span></p>
+          <p class="exam-question-subject">${e(label(question.subject))}${question.isSample ? ' · নমুনা প্রশ্ন' : ''}</p>
         </div>
-        <p class="exam-marking">+${mark.correct} correct${mark.wrong ? ` / −${mark.wrong} wrong` : ''}</p>
+        <p class="exam-marking">সঠিক +${digits(mark.correct)}${mark.wrong ? ` / ভুল −${digits(mark.wrong)}` : ''}</p>
       </div>
       ${passage ? `<div class="exam-passage" lang="${lang}">${e(passage)}</div>` : ''}
       <h2 lang="${lang}" class="question-text" id="exam-question-text" tabindex="-1">${e(prompt)}</h2>
-      <div class="answer-options exam-choices" lang="${lang}" role="group" aria-label="Answer choices">
+      <div class="answer-options exam-choices" lang="${lang}" role="group" aria-label="উত্তরের অপশন">
         ${question.options.map((option, index) => `
           <button class="answer-option" type="button" data-exam-choice="${index}" aria-pressed="false">
             <span class="exam-choice-letter" aria-hidden="true">${String.fromCharCode(65 + index)}</span>
@@ -161,7 +162,7 @@ export async function mountExamSession(container, requestedId, isCurrent) {
       button.classList.toggle('current', index === active.index);
       if (index === active.index) button.setAttribute('aria-current','step');
       else button.removeAttribute('aria-current');
-      button.setAttribute('aria-label', `Question ${index + 1}, ${answer === null ? 'unanswered' : 'answered'}${flagged ? ', marked for review' : ''}`);
+      button.setAttribute('aria-label', `প্রশ্ন ${digits(index + 1)}, ${answer === null ? 'উত্তর দেওয়া হয়নি' : 'উত্তর দেওয়া হয়েছে'}${flagged ? ', পরে দেখব' : ''}`);
     });
     const selected = active.answers[active.index];
     for (const option of questionBody.querySelectorAll('[data-exam-choice]')) {
@@ -171,10 +172,10 @@ export async function mountExamSession(container, requestedId, isCurrent) {
     }
     clearAnswer.disabled = selected === null;
     prevButton.disabled = active.index === 0;
-    nextButton.innerHTML = active.index === total - 1 ? `Finish ${icon('check')}` : `Next ${icon('arrow')}`;
+    nextButton.innerHTML = active.index === total - 1 ? `শেষ করুন ${icon('check')}` : `পরের ${icon('arrow')}`;
     const flagged = Boolean(active.flags?.[active.index]);
     flagButton.setAttribute('aria-pressed', String(flagged));
-    container.querySelector('#exam-progress-label').textContent = `${answered} of ${total} answered`;
+    container.querySelector('#exam-progress-label').textContent = `${digits(total)}টির মধ্যে ${digits(answered)}টির উত্তর দিয়েছেন`;
     container.querySelector('#exam-progress').value = answered;
   }
 
@@ -195,9 +196,9 @@ export async function mountExamSession(container, requestedId, isCurrent) {
       const moved = previous.index !== active.index;
       if (moved) drawQuestion();
       updateControls(previous);
-      if (answer !== undefined) status.textContent = active.answers[index] === null ? 'Answer cleared.' : 'Answer saved.';
-      else if (flagged !== undefined) status.textContent = flagged ? 'Marked for review.' : 'Review mark removed.';
-      else status.textContent = active.answers[active.index] === null ? 'Select one answer.' : 'Answer saved.';
+      if (answer !== undefined) status.textContent = active.answers[index] === null ? 'উত্তর মুছে ফেলা হয়েছে।' : 'উত্তর সেভ হয়েছে।';
+      else if (flagged !== undefined) status.textContent = flagged ? 'পরে দেখার জন্য চিহ্ন দেওয়া হয়েছে।' : 'চিহ্ন সরানো হয়েছে।';
+      else status.textContent = active.answers[active.index] === null ? 'একটি উত্তর বেছে নিন।' : 'উত্তর সেভ হয়েছে।';
       if (answer === null && !moved) questionBody.querySelector('[data-exam-choice]')?.focus({preventScroll:true});
       if (moved) {
         mapToggle.setAttribute('aria-expanded','false');
@@ -205,7 +206,7 @@ export async function mountExamSession(container, requestedId, isCurrent) {
         questionBody.querySelector('h2').focus({preventScroll:true});
       }
     } catch (error) {
-      if (isCurrent()) status.textContent = `Could not save your change. ${error.message}`;
+      if (isCurrent()) status.textContent = `পরিবর্তনটি সেভ করা যায়নি। ${errorText(error)}`;
     } finally {
       busy = false;
       tick();
@@ -223,7 +224,7 @@ export async function mountExamSession(container, requestedId, isCurrent) {
     } catch (error) {
       submitFailed = Date.now() >= active.deadline;
       if (isCurrent()) {
-        const message = `Could not submit your saved answers. ${error.message} Try submitting again.`;
+        const message = `সেভ করা উত্তর জমা দেওয়া যায়নি। ${errorText(error)} আবার জমা দিন।`;
         status.textContent = message;
         if (dialog.open) submitError.textContent = message;
       }
@@ -237,10 +238,10 @@ export async function mountExamSession(container, requestedId, isCurrent) {
     if (!isCurrent()) return;
     const seconds = Math.max(0, Math.ceil((active.deadline - Date.now()) / 1000));
     const minutes = String(Math.floor(seconds / 60)).padStart(2, '0');
-    const displayed = `${minutes}:${String(seconds % 60).padStart(2, '0')}`;
+    const displayed = digits(`${minutes}:${String(seconds % 60).padStart(2, '0')}`);
     if (timerText.textContent !== displayed) timerText.textContent = displayed;
     const urgent = seconds <= warnAt;
-    if (urgent && !clock.classList.contains('exam-clock-urgent')) timeWarning.textContent = seconds > 60 ? 'Less than 5 minutes left.' : 'Less than 1 minute left.';
+    if (urgent && !clock.classList.contains('exam-clock-urgent')) timeWarning.textContent = seconds > 60 ? 'আর ৫ মিনিটের কম বাকি।' : 'আর ১ মিনিটের কম বাকি।';
     clock.classList.toggle('exam-clock-urgent', urgent);
     if (!seconds && !submitFailed) submit();
   }
@@ -273,11 +274,11 @@ export async function mountExamSession(container, requestedId, isCurrent) {
     reviewIndex = active.answers.indexOf(null);
     if (reviewIndex < 0 && flagged) reviewIndex = active.flags.indexOf(true);
     dialog.querySelector('#exam-confirm-message').textContent = [
-      unanswered ? `You have ${unanswered} unanswered question${unanswered === 1 ? '' : 's'}.` : 'All questions are answered.',
-      flagged ? `${flagged} marked for review.` : '',
-      'You cannot change answers after you submit.',
+      unanswered ? `${digits(unanswered)}টি প্রশ্নের উত্তর দেওয়া হয়নি।` : 'সব প্রশ্নের উত্তর দিয়েছেন।',
+      flagged ? `${digits(flagged)}টি প্রশ্ন পরে দেখার জন্য রেখেছেন।` : '',
+      'জমা দেওয়ার পর উত্তর বদলানো যাবে না।',
     ].filter(Boolean).join(' ');
-    dialog.querySelector('#cancel-submit').textContent = reviewIndex < 0 ? 'Keep checking' : `Go to question ${reviewIndex + 1}`;
+    dialog.querySelector('#cancel-submit').textContent = reviewIndex < 0 ? 'আরও দেখে নিই' : `প্রশ্ন ${digits(reviewIndex + 1)}-এ যান`;
     submitError.textContent = '';
     dialog.showModal();
   }
@@ -290,7 +291,7 @@ export async function mountExamSession(container, requestedId, isCurrent) {
 
   drawQuestion();
   updateControls();
-  if (active.answers[active.index] !== null) status.textContent = 'Answer saved.';
+  if (active.answers[active.index] !== null) status.textContent = 'উত্তর সেভ হয়েছে।';
   const interval = setInterval(tick, 500);
   document.addEventListener('visibilitychange', tick);
   tick();

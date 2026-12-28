@@ -17,7 +17,7 @@ export function openDB() {
       resolve(request.result);
     };
     request.onerror = () => { connection = null; reject(request.error); };
-    request.onblocked = () => { connection = null; reject(new Error('Close other Admission Companion tabs and reload to update the database.')); };
+    request.onblocked = () => { connection = null; reject(new Error('ডেটাবেজ হালনাগাদ করতে Admission Companion-এর অন্য ট্যাবগুলো বন্ধ করে পাতাটি আবার লোড করুন।')); };
   });
   return connection;
 }
@@ -29,8 +29,8 @@ export async function transact(stores, mode, work) {
     const tx = db.transaction(stores, mode);
     let value;
     tx.oncomplete = () => resolve(value);
-    tx.onerror = () => reject(tx.error || new Error('Could not save local data.'));
-    tx.onabort = () => reject(tx.error || new Error('The local transaction was cancelled.'));
+    tx.onerror = () => reject(tx.error || new Error('তথ্য সেভ করা যায়নি।'));
+    tx.onabort = () => reject(tx.error || new Error('তথ্য সেভ করার কাজটি বাতিল হয়েছে।'));
     try { value = work(tx); } catch (error) { tx.abort(); reject(error); }
   });
 }

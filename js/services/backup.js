@@ -7,7 +7,7 @@ import { SUBJECT_NOTICES } from './subject-notices.js';
 import { STUDY_NOTICES } from './study-notices.js';
 const STORES = ['questions', 'history', 'bookmarks', 'exams', 'progress', 'settings'];
 const digest = async data => Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256', new TextEncoder().encode(JSON.stringify(data)))), byte => byte.toString(16).padStart(2, '0')).join('');
-const check = condition => { if (!condition) throw new Error('Invalid or damaged backup. Nothing was restored.'); };
+const check = condition => { if (!condition) throw new Error('ব্যাকআপ ফাইলটি সঠিক নয় বা নষ্ট হয়ে গেছে। কিছুই ফিরিয়ে আনা হয়নি।'); };
 const text = value => typeof value === 'string';
 const number = value => typeof value === 'number' && Number.isFinite(value);
 const count = value => Number.isInteger(value) && value >= 0;

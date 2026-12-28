@@ -8,11 +8,11 @@ export function refreshInstall() {
   const status = document.querySelector('#install-status');
   if (!button || !status) return;
   button.hidden = isInstalled();
-  button.textContent = deferredPrompt ? 'Install App' : 'Installation instructions';
-  status.textContent = isInstalled() ? 'App installed. Open it from your home screen for offline study.' :
-    !window.isSecureContext ? 'Open the HTTPS address in Chrome to install and enable offline study.' :
-    deferredPrompt ? 'Install Admission Companion on your home screen. Wait for offline readiness before going offline.' :
-    'In Android Chrome, open the ⋮ menu → Add to Home screen → Install. If already installed, open its home-screen icon. In other browsers, look for Install or Add to Home screen, or open this address in Chrome.';
+  button.textContent = deferredPrompt ? 'অ্যাপ ইনস্টল করুন' : 'ইনস্টল করার নিয়ম';
+  status.textContent = isInstalled() ? 'অ্যাপ ইনস্টল হয়েছে। ইন্টারনেট ছাড়া পড়তে হোম স্ক্রিন থেকে খুলুন।' :
+    !window.isSecureContext ? 'ইনস্টল করতে ও ইন্টারনেট ছাড়া পড়তে HTTPS ঠিকানাটি Chrome-এ খুলুন।' :
+    deferredPrompt ? 'Admission Companion হোম স্ক্রিনে ইনস্টল করুন। ইন্টারনেট বন্ধ করার আগে “ইন্টারনেট ছাড়াই পড়া যাবে” লেখাটি আসা পর্যন্ত অপেক্ষা করুন।' :
+    'অ্যান্ড্রয়েডের Chrome-এ ⋮ মেনু → Add to Home screen → Install চাপুন। আগে ইনস্টল করা থাকলে হোম স্ক্রিনের আইকন থেকে খুলুন। অন্য ব্রাউজারে Install বা Add to Home screen খুঁজুন, অথবা এই ঠিকানা Chrome-এ খুলুন।';
 }
 window.addEventListener('beforeinstallprompt', event => {
   event.preventDefault();

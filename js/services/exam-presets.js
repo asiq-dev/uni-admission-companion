@@ -1,4 +1,5 @@
 import { targetMatches } from './admissions.js';
+import { label } from './i18n.js';
 import { shuffled } from './questions.js';
 
 const BANGLA = 'বাংলা';
@@ -11,20 +12,20 @@ const sections = (subjects, count) => subjects.map(subject => ({subject, count})
 // The split inside general knowledge and the Humanities subjects is this app's own choice.
 export const EXAM_PRESETS = [
   {
-    id:'quick', title:'Quick test', targetId:'', durationMinutes:10, correctMarks:1, wrongPenalty:0,
-    note:'A short mix of Bangla, English and general knowledge. Best for your first try.',
+    id:'quick', title:'ছোট পরীক্ষা', targetId:'', durationMinutes:10, correctMarks:1, wrongPenalty:0,
+    note:'বাংলা, ইংরেজি ও সাধারণ জ্ঞানের অল্প কিছু প্রশ্ন। প্রথমবারের জন্য সবচেয়ে ভালো।',
     sections:[...sections([BANGLA, ENGLISH], 3), ...sections(GENERAL, 2)],
   },
   {
-    id:'nu', title:'NU full test', targetId:'nu', durationMinutes:60, correctMarks:1, wrongPenalty:0,
-    session:'2024–25 rules',
-    note:'Bangla 20, English 20, general knowledge 20, Humanities subjects 40.',
+    id:'nu', title:'NU পূর্ণ পরীক্ষা', targetId:'nu', durationMinutes:60, correctMarks:1, wrongPenalty:0,
+    session:'২০২৪–২৫ সালের নিয়ম',
+    note:'বাংলা ২০, ইংরেজি ২০, সাধারণ জ্ঞান ২০, মানবিকের বিষয় ৪০।',
     sections:[...sections([BANGLA, ENGLISH], 20), ...sections(GENERAL, 10), ...sections(HUMANITIES, 5)],
   },
   {
-    id:'gst', title:'GST B unit full test', targetId:'gst', durationMinutes:60, correctMarks:1, wrongPenalty:0.25,
-    session:'2025–26 rules',
-    note:'Bangla 35, English 35, general knowledge 30.',
+    id:'gst', title:'GST B ইউনিট পূর্ণ পরীক্ষা', targetId:'gst', durationMinutes:60, correctMarks:1, wrongPenalty:0.25,
+    session:'২০২৫–২৬ সালের নিয়ম',
+    note:'বাংলা ৩৫, ইংরেজি ৩৫, সাধারণ জ্ঞান ৩০।',
     sections:[...sections([BANGLA, ENGLISH], 35), ...sections(GENERAL, 11), ...sections(HUMANITIES, 1)],
   },
 ];
@@ -34,8 +35,8 @@ export const presetTotal = preset => preset.sections.reduce((sum, section) => su
 export function subjectPreset(subject, available) {
   const count = Math.min(20, available);
   return {
-    id:'subject', title:`${subject} test`, targetId:'', durationMinutes:count, correctMarks:1, wrongPenalty:0,
-    note:`${subject} only.`, sections:[{subject, count}],
+    id:'subject', title:`${label(subject)} পরীক্ষা`, targetId:'', durationMinutes:count, correctMarks:1, wrongPenalty:0,
+    note:`শুধু ${label(subject)}।`, sections:[{subject, count}],
   };
 }
 
@@ -53,7 +54,7 @@ export function buildPresetExam(questions, preset, admissions) {
   const pool = presetPool(questions, preset, admissions);
   const selected = preset.sections.flatMap(({subject, count}) =>
     shuffled(pool.filter(question => question.subject === subject)).slice(0, count));
-  if (selected.length !== presetTotal(preset)) throw new Error('There are not enough saved questions for this test. Open Question bank to load them.');
+  if (selected.length !== presetTotal(preset)) throw new Error('এই পরীক্ষার জন্য যথেষ্ট প্রশ্ন সেভ করা নেই। প্রশ্নব্যাংক খুলে প্রশ্ন লোড করুন।');
   const startedAt = Date.now();
   return {
     id:crypto.randomUUID(), questions:selected, answers:Array(selected.length).fill(null), index:0,
@@ -61,7 +62,7 @@ export function buildPresetExam(questions, preset, admissions) {
     admission:{
       targetId:preset.targetId, targetName:admissions.targets.find(target => target.id === preset.targetId)?.name || '',
       unit:'', group:preset.targetId ? 'Humanities' : '', patternId:`preset-${preset.id}`, patternName:preset.title,
-      session:preset.session || '', source:'Practice test built by this app; not an official paper',
+      session:preset.session || '', source:'এই অ্যাপের বানানো অনুশীলনী পরীক্ষা, আসল প্রশ্নপত্র নয়',
     },
     durationMinutes:preset.durationMinutes, startedAt, deadline:startedAt + preset.durationMinutes * 60000,
   };

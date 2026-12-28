@@ -7,13 +7,13 @@
   "targets": [
     {
       "id": "nu",
-      "name": "National University (NU)",
-      "scope": "Regular affiliated-college honours Humanities admission."
+      "name": "জাতীয় বিশ্ববিদ্যালয় (NU)",
+      "scope": "অধিভুক্ত কলেজে অনার্স ভর্তি, মানবিক শাখা।"
     },
     {
       "id": "gst",
-      "name": "GST Integrated Admission",
-      "scope": "Humanities / B unit in the combined admission test."
+      "name": "গুচ্ছ (GST) সমন্বিত ভর্তি",
+      "scope": "সমন্বিত ভর্তি পরীক্ষার B ইউনিট (মানবিক)।"
     }
   ],
   "gaps": [
@@ -22,7 +22,7 @@
       "fromYear": 2017,
       "toYear": 2020,
       "status": "not-held",
-      "note": "GST did not yet exist as this combined admission test; its first examination was in 2021 for the 2020–21 session.",
+      "note": "তখনো গুচ্ছ ভর্তি পরীক্ষা চালু হয়নি। প্রথম পরীক্ষা হয় ২০২১ সালে, ২০২০–২১ শিক্ষাবর্ষের জন্য।",
       "sourceURL": "https://www.dhakatribune.com/bangladesh/education/242655/uniform-admission-test-application-process-begins"
     },
     {
@@ -30,19 +30,19 @@
       "fromYear": 2017,
       "toYear": 2024,
       "status": "not-held",
-      "note": "Regular affiliated-college honours admission used SSC/HSC results during this period; the test resumed in 2025 for 2024–25. This does not cover separate on-campus programmes.",
+      "note": "এ সময় অধিভুক্ত কলেজে অনার্স ভর্তি হতো SSC ও HSC-র ফল দেখে। ২০২৪–২৫ শিক্ষাবর্ষের জন্য ২০২৫ সালে আবার পরীক্ষা শুরু হয়। ক্যাম্পাসের আলাদা প্রোগ্রাম এই হিসাবের বাইরে।",
       "sourceURL": "https://www.jagonews24.com/en/education/news/83693"
     }
   ],
   "sources": [
     {
       "targetId": "nu",
-      "name": "Prothom Alo NU Humanities model test",
+      "name": "প্রথম আলো: NU মানবিক মডেল টেস্ট",
       "url": "https://www.prothomalo.com/education/examination/3i9180wukm"
     },
     {
       "targetId": "gst",
-      "name": "GST admissions",
+      "name": "GST ভর্তির ওয়েবসাইট",
       "url": "https://gstadmission.ac.bd/"
     }
   ],
@@ -54,11 +54,11 @@
       "session": "2024–25",
       "unit": "Humanities",
       "set": "",
-      "title": "NU Humanities 2025",
+      "title": "NU মানবিক ২০২৫",
       "questionIds": [],
       "sourceURL": "https://sattacademy.com/জাতীয়-বিশ্ববিদ্যালয়-মানবিক-ইউনিট-শিক্ষাবর্ষ-২০২৪-২০২৫-31-05-2025/english-78800/mcq-questions",
       "sourceName": "Satt Academy",
-      "note": "Opens on the publisher's website. Its terms do not allow copying the questions into this app."
+      "note": "প্রকাশকের ওয়েবসাইটে খুলবে। তাদের শর্ত অনুযায়ী প্রশ্নগুলো এই অ্যাপে কপি করা যায় না।"
     },
     {
       "id": "gst-2026",
@@ -67,11 +67,11 @@
       "session": "2025–26",
       "unit": "B",
       "set": "",
-      "title": "GST Humanities 2026",
+      "title": "GST মানবিক ২০২৬",
       "questionIds": [],
       "sourceURL": "https://sattacademy.com/গুচ্ছ-বিশ্ববিদ্যালয়-gst-b-ইউনিট-মানবিক-শাখা-শিক্ষাবর্ষ-২০২৫২০২৬-03042026/english-78800/mcq-questions",
       "sourceName": "Satt Academy",
-      "note": "Opens on the publisher's website. Its terms do not allow copying the questions into this app."
+      "note": "প্রকাশকের ওয়েবসাইটে খুলবে। তাদের শর্ত অনুযায়ী প্রশ্নগুলো এই অ্যাপে কপি করা যায় না।"
     },
     {
       "id": "gst-2025",
@@ -80,11 +80,11 @@
       "session": "2024–25",
       "unit": "B",
       "set": "",
-      "title": "GST Humanities 2025",
+      "title": "GST মানবিক ২০২৫",
       "questionIds": [],
       "sourceURL": "https://sattacademy.com/গুচ্ছ-বিশ্ববিদ্যালয়-gst-ইউনিট-b-মানবিক-শাখা-সেশন-২০২৪-২৫-02-05-2025/english-78800/mcq-questions",
       "sourceName": "Satt Academy",
-      "note": "Opens on the publisher's website. Its terms do not allow copying the questions into this app."
+      "note": "প্রকাশকের ওয়েবসাইটে খুলবে। তাদের শর্ত অনুযায়ী প্রশ্নগুলো এই অ্যাপে কপি করা যায় না।"
     },
     {
       "id": "gst-2023",
@@ -93,11 +93,11 @@
       "session": "2022–23",
       "unit": "B",
       "set": "",
-      "title": "GST Humanities 2023",
+      "title": "GST মানবিক ২০২৩",
       "questionIds": [],
       "sourceURL": "https://sattacademy.com/b-unit-মানবিক-২০২২-২০২৩-20-05-2023/english-78800/mcq-questions",
       "sourceName": "Satt Academy",
-      "note": "Opens on the publisher's website. Its terms do not allow copying the questions into this app."
+      "note": "প্রকাশকের ওয়েবসাইটে খুলবে। তাদের শর্ত অনুযায়ী প্রশ্নগুলো এই অ্যাপে কপি করা যায় না।"
     }
   ]
 }
